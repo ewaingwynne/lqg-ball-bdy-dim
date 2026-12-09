@@ -64,7 +64,7 @@ def main() -> None:
         if gen:
             db = db.replace("<!-- BEGIN PROOF DEPGRAPH GENERATED -->\n<!-- END PROOF DEPGRAPH GENERATED -->", gen.group(0))
     existing.write_text(db, encoding="utf-8")
-    cov = (f"# Proof-source coverage manifest — KPZ formulas for the Liouville quantum gravity metric\n\nCORPUS: {corpus}\n\n"
+    cov = (f"# Proof-source coverage manifest — The dimension of the boundary of a Liouville quantum gravity metric ball\n\nCORPUS: {corpus}\n\n"
            "Every theorem-like source unit, definition, reused display, citation, and candidate "
            "substantive proof paragraph receives exactly one disposition.\n\n## Inventory\n\n"
            + "\n\n".join(items) + "\n")

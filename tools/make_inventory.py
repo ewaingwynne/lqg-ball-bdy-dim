@@ -78,7 +78,7 @@ for i, raw in enumerate(lines, 1):
         add(f"inv:cite:L{i}:{m.group(1)}", "citation", f"[{m.group(1)}{', ' + loc if loc else ''}]")
 # statements whose label pdftotext splits across lines (checked by hand against the TeX)
 for iid, kind, ln, note in [("inv:theorem:1.2", "theorem", 327, "Theorem 1.2 (Metric thick point dimension), L327-L340"),
-                            ("inv:notation:5.4", "notation", 2253, "Notation 5.4 (the field h-tilde)"),
+                            ("inv:notation:5.4", "definition", 2253, "Notation 5.4 (the field h-tilde)"),
                             ("inv:lemma:6.12", "lemma", 3628, "Lemma 6.12 (label split over L3628-L3629)")]:
     if iid not in seen:
         seen.add(iid)
