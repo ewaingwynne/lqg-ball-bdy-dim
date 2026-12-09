@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that every fully qualified `LQGMetricKPZ.…` declaration named in RESULTS.md exists and depends only on
+"""Check that every fully qualified `LQGBallBdyDim.…` declaration named in RESULTS.md exists and depends only on
 the standard axioms (propext, Classical.choice, Quot.sound).
 
 Usage: python3 -I tools/check_results.py   (from the repository root; needs a built project)
@@ -11,10 +11,10 @@ ROOT = Path(__file__).resolve().parent.parent
 STD = {"propext", "Classical.choice", "Quot.sound"}
 DECL_RE = re.compile(r"^(?:private |protected )?(?:noncomputable )?(?:theorem|lemma|def|abbrev|structure|instance) ([^\s:({\[]+)")
 
-names = sorted(set(re.findall(r"`(LQGMetricKPZ\.[\w.'₀-₉]+)`", (ROOT / "RESULTS.md").read_text(encoding="utf-8"))))
+names = sorted(set(re.findall(r"`(LQGBallBdyDim\.[\w.'₀-₉]+)`", (ROOT / "RESULTS.md").read_text(encoding="utf-8"))))
 
 decl_module = {}
-for f in sorted((ROOT / "LQGMetricKPZ").rglob("*.lean")):
+for f in sorted((ROOT / "LQGBallBdyDim").rglob("*.lean")):
     mod = ".".join(f.relative_to(ROOT).with_suffix("").parts)
     ns = []
     for line in f.read_text(encoding="utf-8").splitlines():

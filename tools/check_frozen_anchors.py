@@ -33,8 +33,8 @@ SECTION = re.compile(
     r"^[ \t]*(?:@\[[^\]\n]*\][ \t]*)*((?:(?:public|private|noncomputable)\s+)*)"
     r"section(?:\s+[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)?[ \t]*$")
 END = re.compile(r"^[ \t]*end(?:\s+[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)?[ \t]*$")
-EXTERNAL_DIR = "LQGMetricKPZ/External"
-EXTERNAL_MODULE_PREFIX = "LQGMetricKPZ.External."
+EXTERNAL_DIR = "LQGBallBdyDim/External"
+EXTERNAL_MODULE_PREFIX = "LQGBallBdyDim.External."
 PLACEHOLDER = re.compile(r"\b(?:sorry|admit)\b")
 # Names bound by `(x y : T)`, `{x : T}`, `[x : T]`, `⦃x : T⦄` binders of a declaration header.
 BINDER_GROUP = re.compile(r"[({\[⦃]\s*([^\s:(){}\[\]⦃⦄][^:(){}\[\]⦃⦄]*?)\s*:")
@@ -684,7 +684,7 @@ class Guard:
             allowed |= self.reachable(definition, graph)
         for module, path in external.items():
             for imported in sorted(self.imports(path)):
-                if (imported == "LQGMetricKPZ" or imported.startswith("LQGMetricKPZ.")) and imported not in modules:
+                if (imported == "LQGBallBdyDim" or imported.startswith("LQGBallBdyDim.")) and imported not in modules:
                     self.fail(f"{module}: EXTERNAL file imports unknown project module {imported}")
             for reached in sorted(self.reachable(module, graph) - {module}):
                 if reached not in allowed:

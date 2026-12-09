@@ -38,7 +38,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import leanprobe  # noqa: E402
 import manifest_add as ma  # noqa: E402
 
-NS = "LQGMetricKPZ."
+NS = "LQGBallBdyDim."
 PROBE = r"""
 open Lean in
 #eval show CoreM Unit from do

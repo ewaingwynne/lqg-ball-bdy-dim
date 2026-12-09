@@ -1,7 +1,9 @@
 # Launch plan: Lean formalization of *The dimension of the boundary of a Liouville quantum gravity metric ball*
 
-Status: **DRAFT 2026-12-09, awaiting the author's answers to Q1–Q4 (§11).** Everything not listed in §11
-is an orchestrator default under the approval policy of §10 (veto any).
+Status: **ACCEPTED 2026-12-09.** The author took the recommended default on Q1–Q4 (§11): KPZ formalization as
+a Lake dependency (R1), literal esssup plus companions (R2), conditional √(8/3) values (R3), Thm 2.9 in
+scope (R4); recorded in `ERRATA.md`. Everything else is an orchestrator default under the approval policy
+of §10.
 Repository: private `https://github.com/ewaingwynne/lqg-ball-bdy-dim`, local `~/lqg-ball-bdy-dim`,
 default branch `master`.
 
@@ -225,7 +227,7 @@ packages need a non-vacuity lemma; audits check elaboration, not text; commits w
 - Never AUTO: externals, anything weaker than the literal source, scope changes.
 - Push to the private repo after each milestone commit. Never make it public without asking.
 
-## 11. Questions for the author
+## 11. Questions for the author (answered 2026-12-09: all defaults, R1–R4)
 
 - **Q1 — Reuse the KPZ formalization.** Default: Lake git dependency on the private
   `ewaingwynne/lqg-metric-kpz` @ `608463d`, with hard-linked build artifacts (keep `~/lqg-metric-kpz`

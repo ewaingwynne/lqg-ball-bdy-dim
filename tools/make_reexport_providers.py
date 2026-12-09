@@ -3,7 +3,7 @@
 
 Usage: python3 -I tools/make_reexport_providers.py   (prints the `tools/seal.py` arguments)
 
-Each provider `LQGMetricKPZ.Internal.Anchors.<name>` states `LQGMetricKPZ.Internal.<name>` with the type of
+Each provider `LQGBallBdyDim.Internal.Anchors.<name>` states `LQGBallBdyDim.Internal.<name>` with the type of
 the sealed dependency theorem (`type_of% @BipolarBusemann.<dep>`) and proves it by that theorem; prop_4_7 states the
 anchor's conclusion explicitly and proves it from the internal `lemma45` of the dependency.
 """
@@ -22,13 +22,13 @@ DEPS = {"prop_1_5": "thm_1_6", "prop_1_7_i": "thm_1_7_i", "prop_1_7_ii": "thm_1_
 
 
 def header(name: str, imports: list[str], doc: str) -> str:
-    return (BANNER + "module\n\n" + "\n".join(f"public import {i}" for i in imports) + "\n\n/-!\n# Provider for `LQGMetricKPZ."
-            + name + "`\n\n" + doc + "\n-/\n\npublic section\n\nnamespace LQGMetricKPZ.Internal\n\n")
+    return (BANNER + "module\n\n" + "\n".join(f"public import {i}" for i in imports) + "\n\n/-!\n# Provider for `LQGBallBdyDim."
+            + name + "`\n\n" + doc + "\n-/\n\npublic section\n\nnamespace LQGBallBdyDim.Internal\n\n")
 
 
 def anchor_args(name: str) -> str:
     """Names of the explicit binders `(a b : T)` of the frozen theorem, before its top-level colon."""
-    text = (ROOT / f"LQGMetricKPZ/Frozen/Anchors/{name}.lean").read_text(encoding="utf-8")
+    text = (ROOT / f"LQGBallBdyDim/Frozen/Anchors/{name}.lean").read_text(encoding="utf-8")
     stmt = text[text.index("\ntheorem " + name) + len("\ntheorem " + name):text.index("FROZEN_ANCHOR_PROOF_BEGIN")]
     names, depth, i = [], 0, 0
     while i < len(stmt):
@@ -52,22 +52,22 @@ def anchor_args(name: str) -> str:
 def main() -> None:
     args = []
     for name, dep in DEPS.items():
-        dest = ROOT / f"LQGMetricKPZ/Internal/Anchors/{name}.lean"
+        dest = ROOT / f"LQGBallBdyDim/Internal/Anchors/{name}.lean"
         text = header(name, ["Mathlib", "BipolarBusemann.Frozen.Anchors." + dep],
                       f"Re-export of the sealed `BipolarBusemann.{dep}` (the statements agree: ERRATA.md R4, AUTO-13).")
-        text += f"theorem {name} : type_of% @BipolarBusemann.{dep} := @BipolarBusemann.{dep}\n\nend LQGMetricKPZ.Internal\n"
+        text += f"theorem {name} : type_of% @BipolarBusemann.{dep} := @BipolarBusemann.{dep}\n\nend LQGBallBdyDim.Internal\n"
         dest.write_text(text, encoding="utf-8")
         args.append(f"thm.{name}.v1={anchor_args(name)}")
     name = "prop_4_7"
-    anchor = (ROOT / f"LQGMetricKPZ/Frozen/Anchors/{name}.lean").read_text(encoding="utf-8")
+    anchor = (ROOT / f"LQGBallBdyDim/Frozen/Anchors/{name}.lean").read_text(encoding="utf-8")
     stmt = anchor[anchor.index("theorem prop_4_7"):anchor.index("-- FROZEN_ANCHOR_PROOF_BEGIN")]
     stmt = stmt.rstrip()
     assert stmt.endswith(":=")
     imports = ["Mathlib", "BipolarBusemann.Frozen.Walk.Weights_lawZ", "BipolarBusemann.Internal.Section4.Lemma45Done2"]
     text = header(name, imports, "Proof from the internal `BipolarBusemann.Internal.Section4.lemma45` of the dependency.")
     text += ("open BipolarBusemann MeasureTheory ProbabilityTheory\n\n" + stmt.replace("theorem prop_4_7", "theorem prop_4_7", 1)
-             + "\n  ⟨(BipolarBusemann.Internal.Section4.lemma45 W xdp true k).1,\n   (BipolarBusemann.Internal.Section4.lemma45 W xdp true k).2.1⟩\n\nend LQGMetricKPZ.Internal\n")
-    (ROOT / f"LQGMetricKPZ/Internal/Anchors/{name}.lean").write_text(text, encoding="utf-8")
+             + "\n  ⟨(BipolarBusemann.Internal.Section4.lemma45 W xdp true k).1,\n   (BipolarBusemann.Internal.Section4.lemma45 W xdp true k).2.1⟩\n\nend LQGBallBdyDim.Internal\n")
+    (ROOT / f"LQGBallBdyDim/Internal/Anchors/{name}.lean").write_text(text, encoding="utf-8")
     args.append(f"thm.{name}.v1={anchor_args(name)}")
     print(" ".join(args))
 

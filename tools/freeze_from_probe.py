@@ -3,17 +3,17 @@
 
 Usage: python3 -I tools/freeze_from_probe.py PROBE.lean DEPS.txt SPEC.json [--dry-run]
 
-PROBE.lean: the exact approved probe (a plain file with one `namespace LQGMetricKPZ`, top-level
+PROBE.lean: the exact approved probe (a plain file with one `namespace LQGBallBdyDim`, top-level
   declarations each preceded by its docstring and optional `open Classical in` / attribute lines).
 DEPS.txt: lines `DEP <const> :: [<const>, …]` printed by the dependency probe (used constants of each
   declaration's type and value; theorem values are `sorry`, so only their types count).
 SPEC.json: {"header": [import lines (base/Mathlib)], optional per-decl "header" override, "opens": [lines after `noncomputable section`],
-  "decls": [{"name", "kind": "definition"|"theorem", "file" (module path under LQGMetricKPZ.Frozen),
+  "decls": [{"name", "kind": "definition"|"theorem", "file" (module path under LQGBallBdyDim.Frozen),
   "title", optional "opens" (per-declaration override of the global "opens")}]} in dependency order.
 
 Definitions: whole file frozen. Theorems: FROZEN_ANCHOR prefix/proof/suffix
 markers, body `by sorry`, and a private `import` of an empty provider module under
-LQGMetricKPZ.Internal (quarantined while the anchor is DRAFT_SORRY). Imports between frozen files
+LQGBallBdyDim.Internal (quarantined while the anchor is DRAFT_SORRY). Imports between frozen files
 are the owners of the used project constants (plain `import`). Refuses to overwrite files unless `--overwrite` is given.
 Run only by the orchestrator, after recorded author approval of the exact probe bytes.
 """
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NS = "LQGMetricKPZ"
+NS = "LQGBallBdyDim"
 BANNER = ("/-\nKPZ formulas for the Liouville quantum gravity metric (Gwynne–Pfeffer, arXiv:1905.11790):\n"
           "a Lean formalization.\n-/\n")
 DECL = re.compile(r"^(def|theorem|structure|abbrev|instance|inductive) (\S+)")

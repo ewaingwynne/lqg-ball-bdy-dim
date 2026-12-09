@@ -23,7 +23,7 @@ Status ledger: `STATUS.md`. Author rulings and errata: `ERRATA.md`. Copied code:
   `DistC`, `circleAvg`, `IsWholePlaneGFF`, `IsNormalizedWPGFF`, `IsGFFPlusCont`, `ContMetric`,
   `IsStrongLQGMetric`, `xiGamma`, `dGamma`, `Q`) and its proved theorems.
 - `.lake/packages/lqg-metric-kpz` = `ewaingwynne/lqg-metric-kpz` @ `608463d` (private, our own KPZ
-  formalization, arXiv:1905.11790; pending author ruling Q1). Reuse `LQGMetricKPZ.dimQ`,
+  formalization, arXiv:1905.11790; ruling R1). Reuse `LQGMetricKPZ.dimQ`,
   `LQGMetricKPZ.thickPts`, `DFGPS.IsCircleAvgVersion`, the sealed anchors (e.g. `prop_2_5`) and the
   internal/infrastructure lemmas (Frostman, energy method, circle-average moduli, diameter moments).
 - Never redefine an object a dependency already defines. Prefer narrow imports; measure a new import's

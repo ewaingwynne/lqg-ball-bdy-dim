@@ -1,6 +1,6 @@
 import re,sys,os
 H=os.path.expanduser('~')
-ROOTS={'LQGMetric':H+'/lqg-metric-kpz/.lake/packages/lean-formalizations','QuantumZipper':H+'/lqg-metric-kpz/.lake/packages/lean-formalizations','MathFin':H+'/lqg-metric-kpz/.lake/packages/lean-formalizations','BrownianMotion':H+'/lqg-metric-kpz/.lake/packages/lean-formalizations','LQGMetricKPZ':H+'/lqg-metric-kpz'}
+ROOTS={'LQGMetric':H+'/lqg-ball-bdy-dim/.lake/packages/lean-formalizations','QuantumZipper':H+'/lqg-ball-bdy-dim/.lake/packages/lean-formalizations','MathFin':H+'/lqg-ball-bdy-dim/.lake/packages/lean-formalizations','BrownianMotion':H+'/lqg-ball-bdy-dim/.lake/packages/lean-formalizations','LQGMetricKPZ':H+'/lqg-ball-bdy-dim/.lake/packages/lqg-metric-kpz','LQGBallBdyDim':H+'/lqg-ball-bdy-dim'}
 imp=re.compile(r'^\s*((public|meta)\s+)*import(\s+all)?\s+([A-Za-z0-9_.]+)')
 def path(m):
     r=m.split('.')[0]

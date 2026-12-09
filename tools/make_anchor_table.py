@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NS = "LQGMetricKPZ."
+NS = "LQGBallBdyDim."
 
 # Lean theorem name -> (graph node id, owning slice, source item)
 THEOREMS = {

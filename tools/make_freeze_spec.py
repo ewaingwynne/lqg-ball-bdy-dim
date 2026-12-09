@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Write the `tools/manifest_add.py` spec for every frozen declaration under LQGMetricKPZ/Frozen (M2-F).
+"""Write the `tools/manifest_add.py` spec for every frozen declaration under LQGBallBdyDim/Frozen (M2-F).
 
 Usage: python3 -I tools/make_freeze_spec.py OUT.json
 
 One entry per frozen file, in dependency order (imports among Frozen files).  ids `def.<Name>.v1` / `thm.<name>.v1`,
-`export` read from the declaration (namespace LQGMetricKPZ), `source_range` the first `paper.txt:L..` locator of
+`export` read from the declaration (namespace LQGBallBdyDim), `source_range` the first `paper.txt:L..` locator of
 the module docstring, `definition_closure` the transitive definition-anchor files reachable through imports
 (project Frozen/Defs only: the checker requires manifest definition anchors), split groups with at least two members
 use mode INDEPENDENT_BY_AUTHOR (the only multi-member mode the checker accepts), others NOT_SPLIT.
@@ -23,7 +23,7 @@ DECL = re.compile(r"^(?:noncomputable |private |protected |@\[[^\]]*\] )*(?:def|
 
 
 def module_path(mod: str) -> str | None:
-    if mod.startswith("LQGMetricKPZ.Frozen."):
+    if mod.startswith("LQGBallBdyDim.Frozen."):
         return mod.replace(".", "/") + ".lean"
     return None
 
@@ -41,7 +41,7 @@ def split_group(name: str) -> str | None:
 
 
 def main() -> None:
-    files = sorted(p for p in (ROOT / "LQGMetricKPZ/Frozen").rglob("*.lean"))
+    files = sorted(p for p in (ROOT / "LQGBallBdyDim/Frozen").rglob("*.lean"))
     info = {}
     for p in files:
         rel = str(p.relative_to(ROOT))
@@ -101,7 +101,7 @@ def main() -> None:
         item = {
             "id": ("thm." if is_thm else "def.") + name + ".v1",
             "kind": "theorem" if is_thm else "definition",
-            "export": "LQGMetricKPZ." + decls[0],
+            "export": "LQGBallBdyDim." + decls[0],
             "path": rel,
             "source_range": loc,
             "contract_id": "paper." + name,
@@ -114,8 +114,8 @@ def main() -> None:
             item["split_group"] = g
             item["split_mode"] = "INDEPENDENT_BY_AUTHOR"
         if is_thm:
-            item["implementation"] = {"module": f"LQGMetricKPZ.Internal.Anchors.{name}",
-                                      "export": f"LQGMetricKPZ.Internal.{name}"}
+            item["implementation"] = {"module": f"LQGBallBdyDim.Internal.Anchors.{name}",
+                                      "export": f"LQGBallBdyDim.Internal.{name}"}
         spec.append(item)
     Path(sys.argv[1]).write_text(json.dumps(spec, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(len(spec), "entries;", {g: n for g, n in groups.items()})

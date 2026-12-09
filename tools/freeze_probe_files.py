@@ -5,10 +5,10 @@ Usage: python3 -I tools/freeze_probe_files.py [--dry-run]
 
 Reads the byte snapshot `review/approvals/M1-M2-probes/{A,B}/{Defs,Anchors}/*.lean.txt` (author-approved, bundle
 sha256 in `BUNDLE_SHA256`), where every file is already a one-declaration module, and writes
-  LQGMetricKPZ/Frozen/Defs/<Name>.lean     banner + the snapshot file verbatim (whole-file frozen)
-  LQGMetricKPZ/Frozen/Anchors/<name>.lean  banner + FROZEN_ANCHOR_PREFIX/PROOF/SUFFIX markers around the
+  LQGBallBdyDim/Frozen/Defs/<Name>.lean     banner + the snapshot file verbatim (whole-file frozen)
+  LQGBallBdyDim/Frozen/Anchors/<name>.lean  banner + FROZEN_ANCHOR_PREFIX/PROOF/SUFFIX markers around the
                                                   snapshot, body `by sorry`, plus a private import of the provider
-  LQGMetricKPZ/Internal/Anchors/<name>.lean  empty provider (module docstring only)
+  LQGBallBdyDim/Internal/Anchors/<name>.lean  empty provider (module docstring only)
 The declaration text (docstring through the end of the body) is never altered; only the proof-region markers
 (`:=` newline marker `by sorry` marker) and the provider import are added.  Refuses to overwrite existing files.
 Also writes the manifest spec (dependency order) to the path given by `--spec PATH` if present.
@@ -47,7 +47,7 @@ def anchor_text(name: str, src: str) -> str:
         raise SystemExit(f"{name}: expected exactly one `:= by\\n  sorry` body")
     lines = src.split("\n")
     last = max(i for i, l in enumerate(lines) if l.startswith("public import "))
-    lines.insert(last + 1, f"import LQGMetricKPZ.Internal.Anchors.{name}")
+    lines.insert(last + 1, f"import LQGBallBdyDim.Internal.Anchors.{name}")
     src = "\n".join(lines)
     if not src.endswith("\n"):
         src += "\n"
@@ -55,8 +55,8 @@ def anchor_text(name: str, src: str) -> str:
 
 
 def provider_text(name: str) -> str:
-    return (BANNER + "module\n\n/-!\n# Provider for `LQGMetricKPZ." + name + "`\n\n"
-            f"Implementation module for the frozen anchor `LQGMetricKPZ/Frozen/Anchors/{name}.lean`.\n"
+    return (BANNER + "module\n\n/-!\n# Provider for `LQGBallBdyDim." + name + "`\n\n"
+            f"Implementation module for the frozen anchor `LQGBallBdyDim/Frozen/Anchors/{name}.lean`.\n"
             "Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.\n-/\n")
 
 
@@ -65,14 +65,14 @@ def main() -> None:
     n = {"Defs": 0, "Anchors": 0, "Internal": 0}
     for d, name, f in snapshot_files():
         src = f.read_text(encoding="utf-8")
-        path = ROOT / f"LQGMetricKPZ/Frozen/{d}/{name}.lean"
+        path = ROOT / f"LQGBallBdyDim/Frozen/{d}/{name}.lean"
         if d == "Defs":
             text = BANNER + ATTRIBUTION.get(name, "") + src
         else:
             text = anchor_text(name, src)
         outs = [(path, text)]
         if d == "Anchors":
-            outs.append((ROOT / f"LQGMetricKPZ/Internal/Anchors/{name}.lean", provider_text(name)))
+            outs.append((ROOT / f"LQGBallBdyDim/Internal/Anchors/{name}.lean", provider_text(name)))
         for p, t in outs:
             if p.exists():
                 raise SystemExit(f"refusing to overwrite {p}")

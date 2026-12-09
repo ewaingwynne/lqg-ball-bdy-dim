@@ -1,6 +1,6 @@
 # STATUS
 
-Phase: M0 (setup), 2026-12-09. Launch plan drafted; author questions Q1–Q4 pending.
+Phase: M0 (setup), 2026-12-09. Plan accepted (R1–R4). KPZ dependency wired (hard links, no rebuild); surveys S-A, S-B running.
 
 DRAFT_ANCHORS: 0
 UNREGISTERED_SORRIES: 0

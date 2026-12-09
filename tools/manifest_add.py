@@ -9,7 +9,7 @@ SPEC.json is a list of objects with the fields
   split_mode (optional, defaults to NOT_SPLIT), closure (list of definition-anchor paths),
 and, for theorems, implementation {module, export} (state DRAFT_SORRY).
 For an author-approved external input use kind "theorem" with "state": "EXTERNAL": the path must
-be under LQGMetricKPZ/External/, there must be NO implementation, and the entry is recorded with
+be under LQGBallBdyDim/External/, there must be NO implementation, and the entry is recorded with
 state EXTERNAL (body `by sorry` forever). "state" is otherwise optional and must not be given
 for definitions or for implemented theorems except as DRAFT_SORRY / SEALED-by-definition.
 
@@ -56,15 +56,15 @@ def main() -> None:
         if item["kind"] == "theorem" and state == "EXTERNAL":
             if "implementation" in item:
                 raise SystemExit(f"{item['id']}: EXTERNAL anchors must not have an implementation")
-            if not item["path"].startswith("LQGMetricKPZ/External/"):
-                raise SystemExit(f"{item['id']}: EXTERNAL anchors must live under LQGMetricKPZ/External/")
+            if not item["path"].startswith("LQGBallBdyDim/External/"):
+                raise SystemExit(f"{item['id']}: EXTERNAL anchors must live under LQGBallBdyDim/External/")
         else:
             if state not in (None, "DRAFT_SORRY" if item["kind"] == "theorem" else "SEALED"):
                 raise SystemExit(f"{item['id']}: unsupported state {state!r} for kind {item['kind']}")
             if item["kind"] == "theorem" and "implementation" not in item:
                 raise SystemExit(f"{item['id']}: theorem anchors need an implementation")
-            if item["path"].startswith("LQGMetricKPZ/External/"):
-                raise SystemExit(f"{item['id']}: only EXTERNAL theorems may live under LQGMetricKPZ/External/")
+            if item["path"].startswith("LQGBallBdyDim/External/"):
+                raise SystemExit(f"{item['id']}: only EXTERNAL theorems may live under LQGBallBdyDim/External/")
     taken = {(key, a[key]) for a in data["anchors"] for key in ("id", "path", "export")}
     for item in spec:
         for key in ("id", "path", "export"):

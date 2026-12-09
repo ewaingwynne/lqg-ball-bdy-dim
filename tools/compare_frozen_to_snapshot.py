@@ -20,7 +20,7 @@ def decl_block(text: str) -> str:
     """Docstring-through-body block: everything from the `@[expose] public section` line to the final `end` line."""
     i = text.index("@[expose] public section")
     block = text[i:]
-    return block[:block.rindex("\nend LQGMetricKPZ")]
+    return block[:block.rindex("\nend LQGBallBdyDim")]
 
 
 def main() -> int:
@@ -30,14 +30,14 @@ def main() -> int:
             for f in sorted((SNAP / part / d).glob("*.lean.txt")):
                 name = f.name[:-len(".lean.txt")]
                 snap = f.read_text(encoding="utf-8")
-                path = ROOT / f"LQGMetricKPZ/Frozen/{d}/{name}.lean"
+                path = ROOT / f"LQGBallBdyDim/Frozen/{d}/{name}.lean"
                 frozen = path.read_text(encoding="utf-8")
                 if d == "Anchors":
                     frozen = re.sub(r"\n?-- FROZEN_ANCHOR_SUFFIX_END\n$", "\n", frozen)
                     frozen = frozen.replace("-- FROZEN_ANCHOR_PREFIX_BEGIN\n", "", 1)
                     frozen, k = re.subn(r":=\n-- FROZEN_ANCHOR_PROOF_BEGIN\n  by [^\n]*\n-- FROZEN_ANCHOR_PROOF_END\n"
                                         r"-- FROZEN_ANCHOR_SUFFIX_BEGIN\n", ":= by\n  sorry\n", frozen)
-                    frozen = frozen.replace(f"import LQGMetricKPZ.Internal.Anchors.{name}\n", "", 1)
+                    frozen = frozen.replace(f"import LQGBallBdyDim.Internal.Anchors.{name}\n", "", 1)
                     if k != 1:
                         print("MARKERS", name); bad += 1; continue
                 # strip banner (and attribution comments) before `module`
