@@ -20,7 +20,26 @@ Answered 2026-12-09 (one question set, PLAN.md §11); the author took every reco
 - AUTO-1 (2026-12-09): non-module project, base pins `v4.34.0-rc2` / Mathlib `a4c8ef0a` (the base and the
   KPZ formalization are not modular; same as the KPZ campaign).
 
+- AUTO-2 (2026-12-09): T^α is KPZ `thickPts` of a continuous circle-average version `H`
+  (`DFGPS.IsCircleAvgVersion`), anchors quantify over every such `H` (follows KPZ AUTO-3).
+- AUTO-3 (2026-12-09): the scale sequence of §4 is shifted to ε₀ = 1/3, ε_j = 1/(100 (j+18)!) (S2-F1: with
+  ε_j = 1/(100 j!) the annuli of E_{z,j} are empty or too thin for j ≤ 18). Internal definition only.
+- AUTO-4 (2026-12-09): condition 6 of E_{z,j} is weakened by the factor exp(ξ A (log(ε_{j−1}/ε_j))^{3/4}) (repair
+  R-a of S2-F2: the proof of Prop 4.8 does not give condition 6 as printed); absorbed in Lemma 4.15 and §5.
+  Internal definition only.
+- AUTO-5 (2026-12-09): Lemma 2.5 is proved with near-minimizing paths and weighted lengths instead of
+  geodesics (S1-20); the region A is a round closed annulus.
+- AUTO-6 (2026-12-09): the Hölder event 𝓗^ε (PDF (2.23)) is read in sup form over B_ε(z), z ∈ V (S1-25: empty
+  as printed since D_h(u,u) = 0).
+- AUTO-7 (2026-12-09): Lemma 6.1's shift is ξ⁻¹ log(δ/C²) φ with the bump φ (S4-01: as printed a constant,
+  laws mutually singular); φ supported away from ∂𝔻 (S4-02).
+- AUTO-8 (2026-12-09): Prop 5.20's reduction to large s uses h + ξ⁻¹ log(2S/s) (S3: sign error); the
+  two-point estimates are stated for m ≥ 5 with 𝒵_n ⊂ B_{ε_6}(z₀) (S3, Lemma 5.13 disjointness).
+
 ## Source errata
+
+Full lists with locators: `review/source-audit/S1.md`–`S4.md` (S1: 42 findings, S2: 39, S3: 26, S4: 32).
+Repairs that change no source statement are applied in the proofs and logged above or in the audits.
 
 - Bibliography: [MWW16] is arXiv:1401.0217 (not 1401.0218); [DS11] is arXiv:0808.1560 (not 1206.0212).
   Pinned sources use the correct IDs.
