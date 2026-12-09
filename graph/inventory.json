@@ -1,0 +1,3521 @@
+[
+ {
+  "id": "inv:heading:L169",
+  "kind": "heading",
+  "start": 169,
+  "end": 169,
+  "note": "1.2 Hausdorff dimension of an LQG metric ball boundary",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.3",
+  "kind": "display",
+  "start": 172,
+  "end": 172,
+  "note": "1.3",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.4",
+  "kind": "display",
+  "start": 180,
+  "end": 180,
+  "note": "1.4",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L186:MP10",
+  "kind": "citation",
+  "start": 186,
+  "end": 186,
+  "note": "[MP10, Chapter 4]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.5",
+  "kind": "display",
+  "start": 199,
+  "end": 199,
+  "note": "1.5",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.1",
+  "kind": "theorem",
+  "start": 203,
+  "end": 203,
+  "note": "Theorem 1.1. For each s > 0, we have (in the notation (1.3))",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.6",
+  "kind": "display",
+  "start": 205,
+  "end": 205,
+  "note": "1.6",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:1",
+  "kind": "figure",
+  "start": 268,
+  "end": 268,
+  "note": "Figure 1: Top Left. Graph of known upper and lower bounds for the essential supremum of th",
+  "slice": "A",
+  "excluded": "Figure 1 and caption (exposition)"
+ },
+ {
+  "id": "inv:cite:L271:DG18",
+  "kind": "citation",
+  "start": 271,
+  "end": 271,
+  "note": "[DG18, GP19a, Ang19]",
+  "slice": "A",
+  "excluded": "Figure 1 and caption (exposition)"
+ },
+ {
+  "id": "inv:cite:L286:DG18",
+  "kind": "citation",
+  "start": 286,
+  "end": 286,
+  "note": "[DG18, GP19a, Ang19]",
+  "slice": "A",
+  "excluded": "numerical bounds (1.7)/(1.8) from known d_gamma estimates (exposition; not a root)"
+ },
+ {
+  "id": "inv:eq:1.7",
+  "kind": "display",
+  "start": 288,
+  "end": 288,
+  "note": "1.7",
+  "slice": "A",
+  "excluded": "numerical bounds (1.7)/(1.8) from known d_gamma estimates (exposition; not a root)"
+ },
+ {
+  "id": "inv:eq:1.8",
+  "kind": "display",
+  "start": 292,
+  "end": 292,
+  "note": "1.8",
+  "slice": "A",
+  "excluded": "numerical bounds (1.7)/(1.8) from known d_gamma estimates (exposition; not a root)"
+ },
+ {
+  "id": "inv:cite:L295:GP19b",
+  "kind": "citation",
+  "start": 295,
+  "end": 295,
+  "note": "[GP19b]",
+  "slice": "A",
+  "excluded": "numerical bounds (1.7)/(1.8) from known d_gamma estimates (exposition; not a root)"
+ },
+ {
+  "id": "inv:heading:L297",
+  "kind": "heading",
+  "start": 297,
+  "end": 297,
+  "note": "1.3 Thick points on the boundary of an LQG metric ball",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L299:HMP10",
+  "kind": "citation",
+  "start": 299,
+  "end": 299,
+  "note": "[HMP10]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.9",
+  "kind": "display",
+  "start": 305,
+  "end": 305,
+  "note": "1.9",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.10",
+  "kind": "display",
+  "start": 318,
+  "end": 318,
+  "note": "1.10",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.2",
+  "kind": "theorem",
+  "start": 327,
+  "end": 327,
+  "note": "Theorem 1.2 (Metric thick point dimension), L327-L340",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.11",
+  "kind": "display",
+  "start": 335,
+  "end": 335,
+  "note": "1.11",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L356:GP19b",
+  "kind": "citation",
+  "start": 356,
+  "end": 356,
+  "note": "[GP19b, Theorem 1.5]",
+  "slice": "A",
+  "excluded": "remark (1.12) on dim^gamma of metric thick points and expectations (exposition; not proved here)"
+ },
+ {
+  "id": "inv:eq:1.12",
+  "kind": "display",
+  "start": 359,
+  "end": 359,
+  "note": "1.12",
+  "slice": "A",
+  "excluded": "remark (1.12) on dim^gamma of metric thick points and expectations (exposition; not proved here)"
+ },
+ {
+  "id": "inv:heading:L369",
+  "kind": "heading",
+  "start": 369,
+  "end": 369,
+  "note": "1.4 Definition of the LQG metric",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:definition:1.3",
+  "kind": "definition",
+  "start": 374,
+  "end": 374,
+  "note": "Definition 1.3. Let (X, D) be a metric space.",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.13",
+  "kind": "display",
+  "start": 386,
+  "end": 386,
+  "note": "1.13",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:definition:1.4",
+  "kind": "definition",
+  "start": 395,
+  "end": 395,
+  "note": "Definition 1.4 (The LQG metric). For U ⊂ C, let D0 (U ) be the space of distributions (gen",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.14",
+  "kind": "display",
+  "start": 410,
+  "end": 410,
+  "note": "1.14",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.15",
+  "kind": "display",
+  "start": 420,
+  "end": 420,
+  "note": "1.15",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L422:DDDF19",
+  "kind": "citation",
+  "start": 422,
+  "end": 422,
+  "note": "[DDDF19, GM19d, DFG+ 19, GM19a, GM19c, GM19b]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.5",
+  "kind": "theorem",
+  "start": 423,
+  "end": 423,
+  "note": "Theorem 1.5 (Existence and uniqueness of the LQG metric). For each γ ∈ (0, 2), there exist",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L427:DDDF19",
+  "kind": "citation",
+  "start": 427,
+  "end": 427,
+  "note": "[DDDF19]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L427:GM19c",
+  "kind": "citation",
+  "start": 427,
+  "end": 427,
+  "note": "[GM19c, Theorem 1.2]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L428:GM19d",
+  "kind": "citation",
+  "start": 428,
+  "end": 428,
+  "note": "[GM19d, DFG+ 19, GM19a]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L431:GM19c",
+  "kind": "citation",
+  "start": 431,
+  "end": 431,
+  "note": "[GM19c, Remark 1.5]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L433:GM19b",
+  "kind": "citation",
+  "start": 433,
+  "end": 433,
+  "note": "[GM19b, Theorem 1.1]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L441",
+  "kind": "heading",
+  "start": 441,
+  "end": 441,
+  "note": "1.5 Outline",
+  "slice": "A",
+  "excluded": "Section 1.5 outline (exposition)"
+ },
+ {
+  "id": "inv:heading:L454",
+  "kind": "heading",
+  "start": 454,
+  "end": 454,
+  "note": "1.6 Basic notation",
+  "slice": "A",
+  "excluded": "Section 1.6 basic notation (notation is tracked in CONVENTIONS)"
+ },
+ {
+  "id": "inv:eq:1.16",
+  "kind": "display",
+  "start": 470,
+  "end": 470,
+  "note": "1.16",
+  "slice": "A",
+  "excluded": "Section 1.6 basic notation (notation is tracked in CONVENTIONS)"
+ },
+ {
+  "id": "inv:heading:L477",
+  "kind": "heading",
+  "start": 477,
+  "end": 477,
+  "note": "2 Upper bounds",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L482",
+  "kind": "heading",
+  "start": 482,
+  "end": 482,
+  "note": "2.1 The one-point upper bound",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.1",
+  "kind": "display",
+  "start": 492,
+  "end": 492,
+  "note": "2.1",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.1",
+  "kind": "lemma",
+  "start": 496,
+  "end": 496,
+  "note": "Lemma 2.1. If z ∈ C such that Bε (z) ∩ Bs 6= ∅ and supu,v∈Bε (z) Dh (u, v) ∈ εξ(Q−α)+ζ , ε",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L500",
+  "kind": "proof-region",
+  "start": 500,
+  "end": 500,
+  "note": "Proof. If Bε (z) ∩ ∂Bs 6= ∅, then there is a w ∈ Bε (z) such that Dh (0, w) = s. By the tr",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:2.2",
+  "kind": "proposition",
+  "start": 510,
+  "end": 510,
+  "note": "Proposition 2.2. For each α ∈ [−2, 2], each z ∈ V , and each ε > 0,",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.2",
+  "kind": "display",
+  "start": 513,
+  "end": 513,
+  "note": "2.2",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.3",
+  "kind": "lemma",
+  "start": 544,
+  "end": 544,
+  "note": "Lemma 2.3. For each z ∈ V , each ε > 0, and each α ∈ [0, 2],",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.3",
+  "kind": "display",
+  "start": 548,
+  "end": 548,
+  "note": "2.3",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.4",
+  "kind": "display",
+  "start": 555,
+  "end": 555,
+  "note": "2.4",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L558",
+  "kind": "proof-region",
+  "start": 558,
+  "end": 558,
+  "note": "Proof. We will prove (2.3), then comment on the modifications necessary to get (2.4) at th",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.5",
+  "kind": "display",
+  "start": 562,
+  "end": 562,
+  "note": "2.5",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.7",
+  "kind": "display",
+  "start": 595,
+  "end": 595,
+  "note": "2.7",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.8",
+  "kind": "display",
+  "start": 603,
+  "end": 603,
+  "note": "2.8",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.4",
+  "kind": "lemma",
+  "start": 628,
+  "end": 628,
+  "note": "Lemma 2.4. For each δ > 0, each z ∈ V , and each s > 0, a.s.",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.9",
+  "kind": "display",
+  "start": 632,
+  "end": 632,
+  "note": "2.9",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:2",
+  "kind": "figure",
+  "start": 647,
+  "end": 647,
+  "note": "Figure 2: Illustration of the proof of Lemma 2.5. To prove a lower bound for (θ(y)−θ(x))/(",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.5",
+  "kind": "lemma",
+  "start": 655,
+  "end": 655,
+  "note": "Lemma 2.5. Let K1 , K2 ⊂ C be compact sets and let A ⊂ C be a region with the topology of ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.10",
+  "kind": "display",
+  "start": 661,
+  "end": 661,
+  "note": "2.10",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L665",
+  "kind": "proof-region",
+  "start": 665,
+  "end": 665,
+  "note": "Proof. See Figure 2 for an illustration of the statement and proof. Since φ is non-negativ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.11",
+  "kind": "display",
+  "start": 676,
+  "end": 676,
+  "note": "2.11",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.12",
+  "kind": "display",
+  "start": 685,
+  "end": 685,
+  "note": "2.12",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.13",
+  "kind": "display",
+  "start": 691,
+  "end": 691,
+  "note": "2.13",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L695",
+  "kind": "proof-region",
+  "start": 695,
+  "end": 695,
+  "note": "Proof of Lemma 2.4. Let φ be as in the lemma statement and let θ(x) := Dh+xφ (0, z). Let r",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.14",
+  "kind": "display",
+  "start": 708,
+  "end": 708,
+  "note": "2.14",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.6",
+  "kind": "lemma",
+  "start": 715,
+  "end": 715,
+  "note": "Lemma 2.6. Define the event Eαε (z; h + Xφ) in exactly the same manner as in (2.1) above b",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.15",
+  "kind": "display",
+  "start": 720,
+  "end": 720,
+  "note": "2.15",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L722",
+  "kind": "proof-region",
+  "start": 722,
+  "end": 722,
+  "note": "Proof. To lighten notation, we define the event",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.16",
+  "kind": "display",
+  "start": 737,
+  "end": 737,
+  "note": "2.16",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.17",
+  "kind": "display",
+  "start": 741,
+  "end": 741,
+  "note": "2.17",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.18",
+  "kind": "display",
+  "start": 750,
+  "end": 750,
+  "note": "2.18",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.19",
+  "kind": "display",
+  "start": 760,
+  "end": 760,
+  "note": "2.19",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L764",
+  "kind": "proof-region",
+  "start": 764,
+  "end": 764,
+  "note": "Proof of Proposition 2.2. By a standard Radon-Nikodym derivative calculation for the GFF (",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.20",
+  "kind": "display",
+  "start": 769,
+  "end": 769,
+  "note": "2.20",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.21",
+  "kind": "display",
+  "start": 786,
+  "end": 786,
+  "note": "2.21",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.22",
+  "kind": "display",
+  "start": 792,
+  "end": 792,
+  "note": "2.22",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L796",
+  "kind": "heading",
+  "start": 796,
+  "end": 796,
+  "note": "2.2 Proofs of Hausdorff dimension upper bounds",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.23",
+  "kind": "display",
+  "start": 799,
+  "end": 799,
+  "note": "2.23",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:2.7",
+  "kind": "proposition",
+  "start": 804,
+  "end": 804,
+  "note": "Proposition 2.7. For each z ∈ V and each ε > 0,",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.24",
+  "kind": "display",
+  "start": 808,
+  "end": 808,
+  "note": "2.24",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.25",
+  "kind": "display",
+  "start": 814,
+  "end": 814,
+  "note": "2.25",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L819",
+  "kind": "proof-region",
+  "start": 819,
+  "end": 819,
+  "note": "Proof. The basic idea is to consider the “worst case” value of α in Proposition 2.2. Since",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.26",
+  "kind": "display",
+  "start": 831,
+  "end": 831,
+  "note": "2.26",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.27",
+  "kind": "display",
+  "start": 846,
+  "end": 846,
+  "note": "2.27",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L853",
+  "kind": "proof-region",
+  "start": 853,
+  "end": 853,
+  "note": "Proof of Theorem 1.1, upper bound. By letting V increase to all of C \\ {0} and using the c",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.28",
+  "kind": "display",
+  "start": 857,
+  "end": 857,
+  "note": "2.28",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L861",
+  "kind": "proof-region",
+  "start": 861,
+  "end": 861,
+  "note": "Proof of (2.28) for Euclidean dimension. Choose a finite collection Z ε of at most Oε (ε−2",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.29",
+  "kind": "display",
+  "start": 866,
+  "end": 866,
+  "note": "2.29",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L885",
+  "kind": "proof-region",
+  "start": 885,
+  "end": 885,
+  "note": "Proof of (2.28) for quantum dimension. By summing (2.25) of Proposition 2.7 over all z ∈ Z",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.8",
+  "kind": "lemma",
+  "start": 912,
+  "end": 912,
+  "note": "Lemma 2.8. Let α ∈ [−2, 2] and define the set of metric α-thick points Tbhα as in (1.10). ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.31",
+  "kind": "display",
+  "start": 916,
+  "end": 916,
+  "note": "2.31",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L918",
+  "kind": "proof-region",
+  "start": 918,
+  "end": 918,
+  "note": "Proof. Fix ζ > 0 and for δ > 0, let",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.32",
+  "kind": "display",
+  "start": 922,
+  "end": 922,
+  "note": "2.32",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.33",
+  "kind": "display",
+  "start": 930,
+  "end": 930,
+  "note": "2.33",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.34",
+  "kind": "display",
+  "start": 942,
+  "end": 942,
+  "note": "2.34",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L949",
+  "kind": "proof-region",
+  "start": 949,
+  "end": 949,
+  "note": "Proof of Theorem 1.2, upper bound. We will prove the upper bound for dim0H (∂Bs ∩ Tbhα ). ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.35",
+  "kind": "display",
+  "start": 955,
+  "end": 955,
+  "note": "2.35",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.36",
+  "kind": "display",
+  "start": 964,
+  "end": 964,
+  "note": "2.36",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.37",
+  "kind": "display",
+  "start": 972,
+  "end": 972,
+  "note": "2.37",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.38",
+  "kind": "display",
+  "start": 982,
+  "end": 982,
+  "note": "2.38",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.39",
+  "kind": "display",
+  "start": 987,
+  "end": 987,
+  "note": "2.39",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.40",
+  "kind": "display",
+  "start": 1005,
+  "end": 1005,
+  "note": "2.40",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1018",
+  "kind": "heading",
+  "start": 1018,
+  "end": 1018,
+  "note": "2.3 Generalized upper bound",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:2.9",
+  "kind": "theorem",
+  "start": 1027,
+  "end": 1027,
+  "note": "Theorem 2.9. Suppose that we are given events {F ε (z) : ε > 0, z ∈ C} and non-negative ex",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.41",
+  "kind": "display",
+  "start": 1036,
+  "end": 1036,
+  "note": "2.41",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.42",
+  "kind": "display",
+  "start": 1048,
+  "end": 1048,
+  "note": "2.42",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.43",
+  "kind": "display",
+  "start": 1058,
+  "end": 1058,
+  "note": "2.43",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.44",
+  "kind": "display",
+  "start": 1070,
+  "end": 1070,
+  "note": "2.44",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:2.10",
+  "kind": "proposition",
+  "start": 1080,
+  "end": 1080,
+  "note": "Proposition 2.10. For each α ∈ [−2, 2], each z ∈ V , and each ε > 0,",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.45",
+  "kind": "display",
+  "start": 1084,
+  "end": 1084,
+  "note": "2.45",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1089",
+  "kind": "proof-region",
+  "start": 1089,
+  "end": 1089,
+  "note": "Proof. This follows from exactly the same argument used to prove Proposition 2.2, except t",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1100",
+  "kind": "heading",
+  "start": 1100,
+  "end": 1100,
+  "note": "3 Outline of the lower bound proof",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.1",
+  "kind": "display",
+  "start": 1105,
+  "end": 1105,
+  "note": "3.1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L1109:GP19b",
+  "kind": "citation",
+  "start": 1109,
+  "end": 1109,
+  "note": "[GP19b, Proposition 2.5]",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L1145:MP10",
+  "kind": "citation",
+  "start": 1145,
+  "end": 1145,
+  "note": "[MP10, Theorem 4.27]",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.3",
+  "kind": "display",
+  "start": 1213,
+  "end": 1213,
+  "note": "3.3",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.4",
+  "kind": "display",
+  "start": 1217,
+  "end": 1217,
+  "note": "3.4",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1238",
+  "kind": "heading",
+  "start": 1238,
+  "end": 1238,
+  "note": "4 Short-range events",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1239",
+  "kind": "heading",
+  "start": 1239,
+  "end": 1239,
+  "note": "4.1 Definition of short-range events",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.1",
+  "kind": "display",
+  "start": 1242,
+  "end": 1242,
+  "note": "4.1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:remark:4.1",
+  "kind": "remark",
+  "start": 1261,
+  "end": 1261,
+  "note": "Remark 4.1. Many of the definitions of events in this and subsequent sections involve fixe",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.2",
+  "kind": "display",
+  "start": 1285,
+  "end": 1285,
+  "note": "4.2",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1324",
+  "kind": "heading",
+  "start": 1324,
+  "end": 1324,
+  "note": "3 Hz,j−1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:3",
+  "kind": "figure",
+  "start": 1339,
+  "end": 1339,
+  "note": "Figure 3: Schematic illustration of the event Ez,j . Ratios of radii of concentric circles",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.3",
+  "kind": "display",
+  "start": 1375,
+  "end": 1375,
+  "note": "4.3",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.4",
+  "kind": "display",
+  "start": 1386,
+  "end": 1386,
+  "note": "4.4",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:remark:4.2",
+  "kind": "remark",
+  "start": 1399,
+  "end": 1399,
+  "note": "Remark 4.2. In this remark we explain the purpose of each condition in the definition of E",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.3",
+  "kind": "lemma",
+  "start": 1441,
+  "end": 1441,
+  "note": "Lemma 4.3. The event Ez,j is measurable w.r.t. the σ-algebra generated by (h−hεj−1 (z))|Aε",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1447",
+  "kind": "proof-region",
+  "start": 1447,
+  "end": 1447,
+  "note": "Proof. By inspection, all of the conditions in the definition of Ez,j are determined by (h",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.4",
+  "kind": "lemma",
+  "start": 1458,
+  "end": 1458,
+  "note": "Lemma 4.4. Let U ⊂ D be a Jordan domain and let f be a deterministic harmonic function on",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1462",
+  "kind": "proof-region",
+  "start": 1462,
+  "end": 1462,
+  "note": "Proof. For ε > 0, let ∂ ε U := Bε (∂U ) ∩ U . By the Markov property of the whole-plane GF",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.5",
+  "kind": "display",
+  "start": 1479,
+  "end": 1479,
+  "note": "4.5",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.5",
+  "kind": "lemma",
+  "start": 1506,
+  "end": 1506,
+  "note": "Lemma 4.5. The field hout",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1514",
+  "kind": "proof-region",
+  "start": 1514,
+  "end": 1514,
+  "note": "Proof. By the definition of hout            in    out",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.6",
+  "kind": "display",
+  "start": 1546,
+  "end": 1546,
+  "note": "4.6",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.6",
+  "kind": "lemma",
+  "start": 1554,
+  "end": 1554,
+  "note": "Lemma 4.6. The events Hz,j      z,j                               Aεj /3,εj (z) , viewed m",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1557",
+  "kind": "proof-region",
+  "start": 1557,
+  "end": 1557,
+  "note": "Proof. We will prove the statement for Hz,jout ; the statement for H in is proven in an id",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:remark:4.7",
+  "kind": "remark",
+  "start": 1573,
+  "end": 1573,
+  "note": "Remark 4.7. The purpose of the events Hz,j        in and H out is as follows. We need a po",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.7",
+  "kind": "display",
+  "start": 1601,
+  "end": 1601,
+  "note": "4.7",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.8",
+  "kind": "display",
+  "start": 1616,
+  "end": 1616,
+  "note": "4.8",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.9",
+  "kind": "display",
+  "start": 1623,
+  "end": 1623,
+  "note": "4.9",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.10",
+  "kind": "display",
+  "start": 1633,
+  "end": 1633,
+  "note": "4.10",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:4.8",
+  "kind": "proposition",
+  "start": 1638,
+  "end": 1638,
+  "note": "Proposition 4.8. There exists A, L > 0 depending only on α, γ such that for each parameter",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.11",
+  "kind": "display",
+  "start": 1644,
+  "end": 1644,
+  "note": "4.11",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1664",
+  "kind": "heading",
+  "start": 1664,
+  "end": 1664,
+  "note": "4.2 One-point and two-point estimates for short-range events",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.9",
+  "kind": "lemma",
+  "start": 1668,
+  "end": 1668,
+  "note": "Lemma 4.9 (One-point estimate for E n (z)). For each z ∈ B1/3 (0) and each n ∈ N,",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.12",
+  "kind": "display",
+  "start": 1672,
+  "end": 1672,
+  "note": "4.12",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.10",
+  "kind": "lemma",
+  "start": 1676,
+  "end": 1676,
+  "note": "Lemma 4.10 (Two-point estimate for E n (z)). Suppose z, w ∈ B1/3 (0), m ∈ N such that |z −",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.13",
+  "kind": "display",
+  "start": 1688,
+  "end": 1688,
+  "note": "4.13",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.11",
+  "kind": "lemma",
+  "start": 1705,
+  "end": 1705,
+  "note": "Lemma 4.11. For each n, m ∈ N0 with n ≥ m + 1 and each z ∈ B1/3 (0),",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.14",
+  "kind": "display",
+  "start": 1709,
+  "end": 1709,
+  "note": "4.14",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.15",
+  "kind": "display",
+  "start": 1718,
+  "end": 1718,
+  "note": "4.15",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1722",
+  "kind": "proof-region",
+  "start": 1722,
+  "end": 1722,
+  "note": "Proof. Let us first note that hεm (z) is determined by each of h|C\\Bεm (z) and (h − hεm (z",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.16",
+  "kind": "display",
+  "start": 1727,
+  "end": 1727,
+  "note": "4.16",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.17",
+  "kind": "display",
+  "start": 1745,
+  "end": 1745,
+  "note": "4.17",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.18",
+  "kind": "display",
+  "start": 1766,
+  "end": 1766,
+  "note": "4.18",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.19",
+  "kind": "display",
+  "start": 1776,
+  "end": 1776,
+  "note": "4.19",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.20",
+  "kind": "display",
+  "start": 1784,
+  "end": 1784,
+  "note": "4.20",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.21",
+  "kind": "display",
+  "start": 1793,
+  "end": 1793,
+  "note": "4.21",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.22",
+  "kind": "display",
+  "start": 1805,
+  "end": 1805,
+  "note": "4.22",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.23",
+  "kind": "display",
+  "start": 1814,
+  "end": 1814,
+  "note": "4.23",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.12",
+  "kind": "lemma",
+  "start": 1817,
+  "end": 1817,
+  "note": "Lemma 4.12. For each n, m ∈ N0 with n ≥ m + 1 and each z ∈ B1/3 (0),",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.24",
+  "kind": "display",
+  "start": 1820,
+  "end": 1820,
+  "note": "4.24",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.25",
+  "kind": "display",
+  "start": 1826,
+  "end": 1826,
+  "note": "4.25",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1830",
+  "kind": "proof-region",
+  "start": 1830,
+  "end": 1830,
+  "note": "Proof. Since E n (z) = Em+1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.26",
+  "kind": "display",
+  "start": 1837,
+  "end": 1837,
+  "note": "4.26",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1847",
+  "kind": "proof-region",
+  "start": 1847,
+  "end": 1847,
+  "note": "Proof of Lemma 4.9. Recall that t 7→ he−t (z) − h1 (z) is a standard linear Brownian motio",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.27",
+  "kind": "display",
+  "start": 1864,
+  "end": 1864,
+  "note": "4.27",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.13",
+  "kind": "lemma",
+  "start": 1879,
+  "end": 1879,
+  "note": "Lemma 4.13. Suppose z, w ∈ B1/3 (0) and m ∈ N such that |z − w| ∈ [εm+1 , εm ]. Then for n",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.28",
+  "kind": "display",
+  "start": 1888,
+  "end": 1888,
+  "note": "4.28",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1890",
+  "kind": "proof-region",
+  "start": 1890,
+  "end": 1890,
+  "note": "Proof. See Figure 4 for an illustration of the setup. If n < m + 5 the right side of (4.28",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.29",
+  "kind": "display",
+  "start": 1899,
+  "end": 1899,
+  "note": "4.29",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.30",
+  "kind": "display",
+  "start": 1918,
+  "end": 1918,
+  "note": "4.30",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:4",
+  "kind": "figure",
+  "start": 1941,
+  "end": 1941,
+  "note": "Figure 4: Illustration of the proof of Lemma 4.13. The symbol for each of the events invol",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.31",
+  "kind": "display",
+  "start": 1960,
+  "end": 1960,
+  "note": "4.31",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.32",
+  "kind": "display",
+  "start": 1969,
+  "end": 1969,
+  "note": "4.32",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.33",
+  "kind": "display",
+  "start": 1983,
+  "end": 1983,
+  "note": "4.33",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.34",
+  "kind": "display",
+  "start": 1992,
+  "end": 1992,
+  "note": "4.34",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1997",
+  "kind": "proof-region",
+  "start": 1997,
+  "end": 1997,
+  "note": "Proof of Lemma 4.10. If n < m + 5 the bound (4.13) is an easy consequence of Lemma 4.9 sin",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.35",
+  "kind": "display",
+  "start": 2010,
+  "end": 2010,
+  "note": "4.35",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.36",
+  "kind": "display",
+  "start": 2020,
+  "end": 2020,
+  "note": "4.36",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.37",
+  "kind": "display",
+  "start": 2030,
+  "end": 2030,
+  "note": "4.37",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2035",
+  "kind": "heading",
+  "start": 2035,
+  "end": 2035,
+  "note": "4.3 Deterministic estimates truncated on the short-range event",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.14",
+  "kind": "lemma",
+  "start": 2041,
+  "end": 2041,
+  "note": "Lemma 4.14. There are deterministic functions χ : N → (0, ∞) and χ      eK : (0, ∞) → (0, ",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.38",
+  "kind": "display",
+  "start": 2048,
+  "end": 2048,
+  "note": "4.38",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.39",
+  "kind": "display",
+  "start": 2052,
+  "end": 2052,
+  "note": "4.39",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2053",
+  "kind": "proof-region",
+  "start": 2053,
+  "end": 2053,
+  "note": "Proof. Throughout the proof we assume that E n (z) occurs. By condition 1 in the definitio",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.40",
+  "kind": "display",
+  "start": 2055,
+  "end": 2055,
+  "note": "4.40",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2061",
+  "kind": "heading",
+  "start": 2061,
+  "end": 2061,
+  "note": "1 X",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.41",
+  "kind": "display",
+  "start": 2063,
+  "end": 2063,
+  "note": "4.41",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.43",
+  "kind": "display",
+  "start": 2077,
+  "end": 2077,
+  "note": "4.43",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.44",
+  "kind": "display",
+  "start": 2083,
+  "end": 2083,
+  "note": "4.44",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.45",
+  "kind": "display",
+  "start": 2092,
+  "end": 2092,
+  "note": "4.45",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.15",
+  "kind": "lemma",
+  "start": 2103,
+  "end": 2103,
+  "note": "Lemma 4.15. Suppose z ∈ A1/4,1/3 (0) and n, m ∈ N0 with n ≥ m + 1. On E n (z),",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.46",
+  "kind": "display",
+  "start": 2106,
+  "end": 2106,
+  "note": "4.46",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.47",
+  "kind": "display",
+  "start": 2114,
+  "end": 2114,
+  "note": "4.47",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2116",
+  "kind": "proof-region",
+  "start": 2116,
+  "end": 2116,
+  "note": "Proof. Throughout the proof we assume that E n (z) occurs and we require all implicit cons",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.48",
+  "kind": "display",
+  "start": 2121,
+  "end": 2121,
+  "note": "4.48",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.49",
+  "kind": "display",
+  "start": 2146,
+  "end": 2146,
+  "note": "4.49",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.51",
+  "kind": "display",
+  "start": 2169,
+  "end": 2169,
+  "note": "4.51",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.52",
+  "kind": "display",
+  "start": 2180,
+  "end": 2180,
+  "note": "4.52",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2193",
+  "kind": "heading",
+  "start": 2193,
+  "end": 2193,
+  "note": "5 Long-range events",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.1",
+  "kind": "display",
+  "start": 2198,
+  "end": 2198,
+  "note": "5.1",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.2",
+  "kind": "display",
+  "start": 2200,
+  "end": 2200,
+  "note": "5.2",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:5.1",
+  "kind": "proposition",
+  "start": 2211,
+  "end": 2211,
+  "note": "Proposition 5.1 (One-point estimate). Let S = SA (α, γ) > 1 be the constant from Lemma 4.1",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.3",
+  "kind": "display",
+  "start": 2217,
+  "end": 2217,
+  "note": "5.3",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:5.2",
+  "kind": "proposition",
+  "start": 2222,
+  "end": 2222,
+  "note": "Proposition 5.2 (Two-point estimate). Let S be as above, let s > S, and let K = K(s, α, γ)",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.4",
+  "kind": "display",
+  "start": 2228,
+  "end": 2228,
+  "note": "5.4",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:5.3",
+  "kind": "proposition",
+  "start": 2236,
+  "end": 2236,
+  "note": "Proposition 5.3 (Truncated one-point estimate). Let S be as above, let s > S, and let K =",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.5",
+  "kind": "display",
+  "start": 2241,
+  "end": 2241,
+  "note": "5.5",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:notation:5.4",
+  "kind": "notation",
+  "start": 2253,
+  "end": 2253,
+  "note": "Notation 5.4 (the field h-tilde)",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2307",
+  "kind": "heading",
+  "start": 2307,
+  "end": 2307,
+  "note": "5.1 One-point estimate",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.6",
+  "kind": "display",
+  "start": 2310,
+  "end": 2310,
+  "note": "5.6",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.5",
+  "kind": "lemma",
+  "start": 2314,
+  "end": 2314,
+  "note": "Lemma 5.5. Let S = SA (α, γ) be as in Proposition 5.1 and let s > S. Also let C > 1 and le",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.7",
+  "kind": "display",
+  "start": 2317,
+  "end": 2317,
+  "note": "5.7",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.8",
+  "kind": "display",
+  "start": 2325,
+  "end": 2325,
+  "note": "5.8",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.6",
+  "kind": "lemma",
+  "start": 2329,
+  "end": 2329,
+  "note": "Lemma 5.6. Let R > 0. If we choose the parameter K to be sufficiently large, in a manner",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2337",
+  "kind": "proof-region",
+  "start": 2337,
+  "end": 2337,
+  "note": "Proof. Recall that E 1 (z) = E z,1 ∩ Ez,0 ∩ Hz,0                          z,1 is supported",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.9",
+  "kind": "display",
+  "start": 2348,
+  "end": 2348,
+  "note": "5.9",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.7",
+  "kind": "lemma",
+  "start": 2360,
+  "end": 2360,
+  "note": "Lemma 5.7. For each s > S, there exists R = R(s, α, γ) > 0 such that the following is true",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.10",
+  "kind": "display",
+  "start": 2363,
+  "end": 2363,
+  "note": "5.10",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.8",
+  "kind": "lemma",
+  "start": 2370,
+  "end": 2370,
+  "note": "Lemma 5.8. Let z ∈ A1/4,1/3 (0) and let n, m ∈ N with m ≤ n. Recalling the smooth bump fun",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.11",
+  "kind": "display",
+  "start": 2373,
+  "end": 2373,
+  "note": "5.11",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.12",
+  "kind": "display",
+  "start": 2378,
+  "end": 2378,
+  "note": "5.12",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2380",
+  "kind": "proof-region",
+  "start": 2380,
+  "end": 2380,
+  "note": "Proof. By Lemma 2.5 applied with K1 = Bεn (z), K2 = {0}, and A = A2εm ,3εm (z), θ is stric",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.13",
+  "kind": "display",
+  "start": 2382,
+  "end": 2382,
+  "note": "5.13",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2391",
+  "kind": "proof-region",
+  "start": 2391,
+  "end": 2391,
+  "note": "Proof of Lemma 5.7. Throughout the proof we condition on h and assume that E n (z) occurs.",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.14",
+  "kind": "display",
+  "start": 2394,
+  "end": 2394,
+  "note": "5.14",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.15",
+  "kind": "display",
+  "start": 2400,
+  "end": 2400,
+  "note": "5.15",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.16",
+  "kind": "display",
+  "start": 2407,
+  "end": 2407,
+  "note": "5.16",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.17",
+  "kind": "display",
+  "start": 2420,
+  "end": 2420,
+  "note": "5.17",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.9",
+  "kind": "lemma",
+  "start": 2435,
+  "end": 2435,
+  "note": "Lemma 5.9. Let C > 0 and recall the event FC from (5.6). For each z ∈ A1/4,1/3 (0) and eac",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.18",
+  "kind": "display",
+  "start": 2437,
+  "end": 2437,
+  "note": "5.18",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.10",
+  "kind": "lemma",
+  "start": 2442,
+  "end": 2442,
+  "note": "Lemma 5.10. For each C > 0 and each z ∈ A1/4,1/3 (0),",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.19",
+  "kind": "display",
+  "start": 2446,
+  "end": 2446,
+  "note": "5.19",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2453",
+  "kind": "proof-region",
+  "start": 2453,
+  "end": 2453,
+  "note": "Proof. By (4.10), the event E 1 (z) is a.s. determined by the restriction of h to B1/3 (z)",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2463",
+  "kind": "proof-region",
+  "start": 2463,
+  "end": 2463,
+  "note": "Proof of Lemma 5.9. Due to Lemma 4.3, the event E 1 (z) ∩ FC is a.s. determined by h|C\\Bε1",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2472",
+  "kind": "proof-region",
+  "start": 2472,
+  "end": 2472,
+  "note": "Proof of Lemma 5.5. Let R = R(s, α, γ) be as in Lemma 5.7 and let X be sampled uniformly f",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.20",
+  "kind": "display",
+  "start": 2477,
+  "end": 2477,
+  "note": "5.20",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.21",
+  "kind": "display",
+  "start": 2483,
+  "end": 2483,
+  "note": "5.21",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.22",
+  "kind": "display",
+  "start": 2491,
+  "end": 2491,
+  "note": "5.22",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2515",
+  "kind": "proof-region",
+  "start": 2515,
+  "end": 2515,
+  "note": "Proof of Proposition 5.1. This is immediate from the lower bound for P[E n (z)] from Lemma",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2518",
+  "kind": "heading",
+  "start": 2518,
+  "end": 2518,
+  "note": "5.2 Two-point estimate",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.11",
+  "kind": "lemma",
+  "start": 2522,
+  "end": 2522,
+  "note": "Lemma 5.11. Suppose z, w ∈ A1/4,1/3 (0), let m ≥ 3 be such that |z − w| ∈ [εm+1 , εm ], an",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.23",
+  "kind": "display",
+  "start": 2527,
+  "end": 2527,
+  "note": "5.23",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.24",
+  "kind": "display",
+  "start": 2534,
+  "end": 2534,
+  "note": "5.24",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.12",
+  "kind": "lemma",
+  "start": 2539,
+  "end": 2539,
+  "note": "Lemma 5.12. Let z, w ∈ A1/4,1/3 (0), let m ∈ N such that |z − w| ∈ [εm+1 , εm ], and let n",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.25",
+  "kind": "display",
+  "start": 2544,
+  "end": 2544,
+  "note": "5.25",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2547",
+  "kind": "proof-region",
+  "start": 2547,
+  "end": 2547,
+  "note": "Proof. Recall that from (4.10) that Enn12 (z) ∈ σ h|Aεn ,εn −1 (z) for each n1 , n2 ∈ N. S",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.26",
+  "kind": "display",
+  "start": 2554,
+  "end": 2554,
+  "note": "5.26",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.13",
+  "kind": "lemma",
+  "start": 2558,
+  "end": 2558,
+  "note": "Lemma 5.13. Let z, w ∈ A1/4,1/3 (0) and m ∈ N such that |z − w| ∈ [εm+1 , εm ]. Let Xz and",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.27",
+  "kind": "display",
+  "start": 2568,
+  "end": 2568,
+  "note": "5.27",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.14",
+  "kind": "lemma",
+  "start": 2576,
+  "end": 2576,
+  "note": "Lemma 5.14. Let z ∈ A1/4,1/3 (0) and m, n ∈ N with m ≤ n. Let X be sampled from Lebesgue",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.28",
+  "kind": "display",
+  "start": 2581,
+  "end": 2581,
+  "note": "5.28",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2584",
+  "kind": "proof-region",
+  "start": 2584,
+  "end": 2584,
+  "note": "Proof. Throughout the proof we condition on h and assume that E               (z) occurs.",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.29",
+  "kind": "display",
+  "start": 2598,
+  "end": 2598,
+  "note": "5.29",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.30",
+  "kind": "display",
+  "start": 2611,
+  "end": 2611,
+  "note": "5.30",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.15",
+  "kind": "lemma",
+  "start": 2623,
+  "end": 2623,
+  "note": "Lemma 5.15. Let z ∈ A1/4,1/3 (0) and m ∈ N. On E",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2629",
+  "kind": "proof-region",
+  "start": 2629,
+  "end": 2629,
+  "note": "Proof. See Figure 5 for an illustration of the proof. On E   (z), the event Ez,m (h + f ) ",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.31",
+  "kind": "display",
+  "start": 2642,
+  "end": 2642,
+  "note": "5.31",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:5",
+  "kind": "figure",
+  "start": 2654,
+  "end": 2654,
+  "note": "Figure 5: Illustration of the proof of Lemma 5.15. The purple path P ◦ is provided by cond",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2683",
+  "kind": "proof-region",
+  "start": 2683,
+  "end": 2683,
+  "note": "Proof of Lemma 5.13. Throughout the proof, we condition on h and we assume that E         ",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.32",
+  "kind": "display",
+  "start": 2694,
+  "end": 2694,
+  "note": "5.32",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.33",
+  "kind": "display",
+  "start": 2700,
+  "end": 2700,
+  "note": "5.33",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.34",
+  "kind": "display",
+  "start": 2710,
+  "end": 2710,
+  "note": "5.34",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2719",
+  "kind": "proof-region",
+  "start": 2719,
+  "end": 2719,
+  "note": "Proof of Lemma 5.11. As in Lemma 5.13, let Xz and Xw be sampled from Lebesgue measure on",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.35",
+  "kind": "display",
+  "start": 2726,
+  "end": 2726,
+  "note": "5.35",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.36",
+  "kind": "display",
+  "start": 2733,
+  "end": 2733,
+  "note": "5.36",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.37",
+  "kind": "display",
+  "start": 2740,
+  "end": 2740,
+  "note": "5.37",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.38",
+  "kind": "display",
+  "start": 2759,
+  "end": 2759,
+  "note": "5.38",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.39",
+  "kind": "display",
+  "start": 2770,
+  "end": 2770,
+  "note": "5.39",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2797",
+  "kind": "proof-region",
+  "start": 2797,
+  "end": 2797,
+  "note": "Proof of Proposition 5.2. By Lemma 5.5, we have ε2β n P[E (z)]P[E (w)] \u0016 P[G (z)]P[G (w)].",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.16",
+  "kind": "lemma",
+  "start": 2806,
+  "end": 2806,
+  "note": "Lemma 5.16. We have",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.40",
+  "kind": "display",
+  "start": 2807,
+  "end": 2807,
+  "note": "5.40",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2810",
+  "kind": "proof-region",
+  "start": 2810,
+  "end": 2810,
+  "note": "Proof. Let X be sampled uniformly from [0, 1] and let e   h := h + Xφz,1 . By Lemma 5.14 a",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.41",
+  "kind": "display",
+  "start": 2812,
+  "end": 2812,
+  "note": "5.41",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.42",
+  "kind": "display",
+  "start": 2817,
+  "end": 2817,
+  "note": "5.42",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2825",
+  "kind": "proof-region",
+  "start": 2825,
+  "end": 2825,
+  "note": "Proof of Proposition 5.3. Combine Lemmas 5.5 and 5.16.",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L2827",
+  "kind": "heading",
+  "start": 2827,
+  "end": 2827,
+  "note": "5.3 Lower bounds for Hausdorff dimension",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.43",
+  "kind": "display",
+  "start": 2830,
+  "end": 2830,
+  "note": "5.43",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.44",
+  "kind": "display",
+  "start": 2833,
+  "end": 2833,
+  "note": "5.44",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:remark:5.17",
+  "kind": "remark",
+  "start": 2843,
+  "end": 2843,
+  "note": "Remark 5.17. The reason for the somewhat strange choice of Zn in (5.43) is that the statem",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.45",
+  "kind": "display",
+  "start": 2857,
+  "end": 2857,
+  "note": "5.45",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:5.18",
+  "kind": "lemma",
+  "start": 2865,
+  "end": 2865,
+  "note": "Lemma 5.18. We have",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.46",
+  "kind": "display",
+  "start": 2866,
+  "end": 2866,
+  "note": "5.46",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2868",
+  "kind": "proof-region",
+  "start": 2868,
+  "end": 2868,
+  "note": "Proof. Let w ∈ P and let nj → ∞ and zj ∈ Zn0 j with zj → w. For each j ∈ N, the event G nj",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L2871:HMP10",
+  "kind": "citation",
+  "start": 2871,
+  "end": 2871,
+  "note": "[HMP10, Proposition 2.1]",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.47",
+  "kind": "display",
+  "start": 2877,
+  "end": 2877,
+  "note": "5.47",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.48",
+  "kind": "display",
+  "start": 2882,
+  "end": 2882,
+  "note": "5.48",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.49",
+  "kind": "display",
+  "start": 2887,
+  "end": 2887,
+  "note": "5.49",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.50",
+  "kind": "display",
+  "start": 2894,
+  "end": 2894,
+  "note": "5.50",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.51",
+  "kind": "display",
+  "start": 2908,
+  "end": 2908,
+  "note": "5.51",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.52",
+  "kind": "display",
+  "start": 2924,
+  "end": 2924,
+  "note": "5.52",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:5.19",
+  "kind": "proposition",
+  "start": 2928,
+  "end": 2928,
+  "note": "Proposition 5.19. Assume that α ∈ (ξ − 4 − 2ξQ + ξ 2 , ξ + 4 − 2ξQ + ξ 2 ). For each ∆ <",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.53",
+  "kind": "display",
+  "start": 2933,
+  "end": 2933,
+  "note": "5.53",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L2935",
+  "kind": "proof-region",
+  "start": 2935,
+  "end": 2935,
+  "note": "Proof. For a Borel measure ν on C and ∆ > 0, we define the ∆-energy of ν by",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.54",
+  "kind": "display",
+  "start": 2938,
+  "end": 2938,
+  "note": "5.54",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L2940:MP10",
+  "kind": "citation",
+  "start": 2940,
+  "end": 2940,
+  "note": "[MP10, Theorem 4.27]",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L2944:Bef08",
+  "kind": "citation",
+  "start": 2944,
+  "end": 2944,
+  "note": "[Bef08, HMP10, MWW16]",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.55",
+  "kind": "display",
+  "start": 2951,
+  "end": 2951,
+  "note": "5.55",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.56",
+  "kind": "display",
+  "start": 2959,
+  "end": 2959,
+  "note": "5.56",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.58",
+  "kind": "display",
+  "start": 3042,
+  "end": 3042,
+  "note": "5.58",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3047:MWW16",
+  "kind": "citation",
+  "start": 3047,
+  "end": 3047,
+  "note": "[MWW16, Proposition 4.8]",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.59",
+  "kind": "display",
+  "start": 3062,
+  "end": 3062,
+  "note": "5.59",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:5.20",
+  "kind": "proposition",
+  "start": 3076,
+  "end": 3076,
+  "note": "Proposition 5.20. For each s > 0 and each ∆ < 2 − ξ(Q − α) − α2 /2, it holds with positive",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.60",
+  "kind": "display",
+  "start": 3078,
+  "end": 3078,
+  "note": "5.60",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3080",
+  "kind": "proof-region",
+  "start": 3080,
+  "end": 3080,
+  "note": "Proof. We first consider the case when s > S, with S as in Lemma 4.15. In this case, Lemma",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:5.61",
+  "kind": "display",
+  "start": 3094,
+  "end": 3094,
+  "note": "5.61",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3105",
+  "kind": "proof-region",
+  "start": 3105,
+  "end": 3105,
+  "note": "Proof of Theorem 1.2, lower bound. The lower bound for ess sup dim0H ∂Bs ∩ Thα ∩ Tbhα is i",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3112:GP19b",
+  "kind": "citation",
+  "start": 3112,
+  "end": 3112,
+  "note": "[GP19b, Proposition 2.5]",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3118",
+  "kind": "proof-region",
+  "start": 3118,
+  "end": 3118,
+  "note": "Proof of Theorem 1.1, lower bound. Taking α = ξ in Theorem 1.2 shows that ess sup dim0H ∂B",
+  "slice": "D",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L3122",
+  "kind": "heading",
+  "start": 3122,
+  "end": 3122,
+  "note": "6 One-point estimate for the event at a single scale",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L3127",
+  "kind": "heading",
+  "start": 3127,
+  "end": 3127,
+  "note": "6.1 Comparison of distances in annuli with positive probability",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.1",
+  "kind": "lemma",
+  "start": 3132,
+  "end": 3132,
+  "note": "Lemma 6.1. Fix 0 < a < b < c < ∞ and δ > 0. With positive probability, there is a path in",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3136",
+  "kind": "proof-region",
+  "start": 3136,
+  "end": 3136,
+  "note": "Proof. Fix r1 , r2 ∈ (b, c) with r1 < r2 . For a constant C > 1, let EC be the event that",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.1",
+  "kind": "display",
+  "start": 3143,
+  "end": 3143,
+  "note": "6.1",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L3153",
+  "kind": "heading",
+  "start": 3153,
+  "end": 3153,
+  "note": "6.2 Bounds for internal diameters of annuli",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.2",
+  "kind": "lemma",
+  "start": 3164,
+  "end": 3164,
+  "note": "Lemma 6.2. There is a constant η = η(γ) > 0 such that for each 0 < a < 1,",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.2",
+  "kind": "display",
+  "start": 3166,
+  "end": 3166,
+  "note": "6.2",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3174",
+  "kind": "proof-region",
+  "start": 3174,
+  "end": 3174,
+  "note": "Proof of Lemma 6.2. Fix χ ∈ (0, ξ(Q − 2)), chosen in a manner depending only on γ. For ε >",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.3",
+  "kind": "display",
+  "start": 3179,
+  "end": 3179,
+  "note": "6.3",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.4",
+  "kind": "display",
+  "start": 3190,
+  "end": 3190,
+  "note": "6.4",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.5",
+  "kind": "display",
+  "start": 3203,
+  "end": 3203,
+  "note": "6.5",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.6",
+  "kind": "display",
+  "start": 3209,
+  "end": 3209,
+  "note": "6.6",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.3",
+  "kind": "lemma",
+  "start": 3215,
+  "end": 3215,
+  "note": "Lemma 6.3. There is a constant η = η(γ) > 0 such that for each 0 < a < 1, each z ∈ C, and ",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.7",
+  "kind": "display",
+  "start": 3218,
+  "end": 3218,
+  "note": "6.7",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3226",
+  "kind": "proof-region",
+  "start": 3226,
+  "end": 3226,
+  "note": "Proof. The law of the field h − h|·−z| (z) is exactly scale invariant and translation inva",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.8",
+  "kind": "display",
+  "start": 3230,
+  "end": 3230,
+  "note": "6.8",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.9",
+  "kind": "display",
+  "start": 3235,
+  "end": 3235,
+  "note": "6.9",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L3244",
+  "kind": "heading",
+  "start": 3244,
+  "end": 3244,
+  "note": "6.3 Uniform bounds for Radon-Nikodym derivatives",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.4",
+  "kind": "lemma",
+  "start": 3249,
+  "end": 3249,
+  "note": "Lemma 6.4. Fix A > 0 and 0 < r < 1. Let F = F(A, r) the set of harmonic functions f : D → ",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.10",
+  "kind": "display",
+  "start": 3255,
+  "end": 3255,
+  "note": "6.10",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.5",
+  "kind": "lemma",
+  "start": 3260,
+  "end": 3260,
+  "note": "Lemma 6.5. Fix A > 0 and 0 < r < 1 and let F be as in Lemma 6.4. Let h̊ be a zero-boundary",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.11",
+  "kind": "display",
+  "start": 3265,
+  "end": 3265,
+  "note": "6.11",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.6",
+  "kind": "lemma",
+  "start": 3277,
+  "end": 3277,
+  "note": "Lemma 6.6. Let 0 < s < r and let f be a harmonic function on a neighborhood of Br (0) such",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.12",
+  "kind": "display",
+  "start": 3280,
+  "end": 3280,
+  "note": "6.12",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3283",
+  "kind": "proof-region",
+  "start": 3283,
+  "end": 3283,
+  "note": "Proof. The case when m = 1 is a standard estimate for harmonic functions, and can be easil",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.13",
+  "kind": "display",
+  "start": 3290,
+  "end": 3290,
+  "note": "6.13",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3295",
+  "kind": "proof-region",
+  "start": 3295,
+  "end": 3295,
+  "note": "Proof of Lemma 6.5. Fix s0 ∈ (0, r). We first write down a formula for M̊fs which is valid",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.14",
+  "kind": "display",
+  "start": 3303,
+  "end": 3303,
+  "note": "6.14",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.15",
+  "kind": "display",
+  "start": 3313,
+  "end": 3313,
+  "note": "6.15",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.16",
+  "kind": "display",
+  "start": 3319,
+  "end": 3319,
+  "note": "6.16",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.17",
+  "kind": "display",
+  "start": 3323,
+  "end": 3323,
+  "note": "6.17",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.18",
+  "kind": "display",
+  "start": 3326,
+  "end": 3326,
+  "note": "6.18",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.19",
+  "kind": "display",
+  "start": 3332,
+  "end": 3332,
+  "note": "6.19",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.20",
+  "kind": "display",
+  "start": 3349,
+  "end": 3349,
+  "note": "6.20",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3355:Bor75",
+  "kind": "citation",
+  "start": 3355,
+  "end": 3355,
+  "note": "[Bor75, SCs74]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3356:AT07",
+  "kind": "citation",
+  "start": 3356,
+  "end": 3356,
+  "note": "[AT07, Theorem 2.1.1]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.21",
+  "kind": "display",
+  "start": 3367,
+  "end": 3367,
+  "note": "6.21",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3372",
+  "kind": "proof-region",
+  "start": 3372,
+  "end": 3372,
+  "note": "Proof of Lemma 6.4. By the Markov property of h and the zero-boundary GFF analog of Lemma ",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L3379",
+  "kind": "heading",
+  "start": 3379,
+  "end": 3379,
+  "note": "6.4 Proof of Proposition 4.8",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.7",
+  "kind": "lemma",
+  "start": 3387,
+  "end": 3387,
+  "note": "Lemma 6.7. Let h be a whole-plane GFF normalized so that h1 (0) = 0 and let 0 < a < b < 1.",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3391",
+  "kind": "proof-region",
+  "start": 3391,
+  "end": 3391,
+  "note": "Proof. The random distributions h|·| (0) and h − h|·| (0) are the projections of h onto th",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3393:DMS14",
+  "kind": "citation",
+  "start": 3393,
+  "end": 3393,
+  "note": "[DMS14, Lemma 4.9]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.22",
+  "kind": "display",
+  "start": 3426,
+  "end": 3426,
+  "note": "6.22",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.8",
+  "kind": "lemma",
+  "start": 3431,
+  "end": 3431,
+  "note": "Lemma 6.8. There is a constant p0 = p0 (γ) > 0 such that for each z ∈ C and j ∈ N, we have",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3436",
+  "kind": "proof-region",
+  "start": 3436,
+  "end": 3436,
+  "note": "Proof. By the translation and scale invariance of the law of h and the Weyl scaling and co",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.23",
+  "kind": "display",
+  "start": 3462,
+  "end": 3462,
+  "note": "6.23",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.9",
+  "kind": "lemma",
+  "start": 3467,
+  "end": 3467,
+  "note": "Lemma 6.9. For each p ∈ (0, 1), there exists A = A(p, γ) > 0 such that for each z ∈ C and ",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.24",
+  "kind": "display",
+  "start": 3476,
+  "end": 3476,
+  "note": "6.24",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3482",
+  "kind": "proof-region",
+  "start": 3482,
+  "end": 3482,
+  "note": "Proof. We prove the statement of the lemma for Hz,j  out ; the statement for H in is prove",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.10",
+  "kind": "lemma",
+  "start": 3513,
+  "end": 3513,
+  "note": "Lemma 6.10. If A is chosen to be sufficiently large, in a manner depending only on γ, then",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3518",
+  "kind": "proof-region",
+  "start": 3518,
+  "end": 3518,
+  "note": "Proof. By Axioms III and IV (Weyl scaling and coordinate change) and the scale and transla",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.25",
+  "kind": "display",
+  "start": 3564,
+  "end": 3564,
+  "note": "6.25",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.11",
+  "kind": "lemma",
+  "start": 3571,
+  "end": 3571,
+  "note": "Lemma 6.11. If A is chosen to be sufficiently large, in a manner depending only on γ, and ",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3576",
+  "kind": "proof-region",
+  "start": 3576,
+  "end": 3576,
+  "note": "Proof. As in the proof of Lemma 6.10, P[Ez,j",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.26",
+  "kind": "display",
+  "start": 3599,
+  "end": 3599,
+  "note": "6.26",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.27",
+  "kind": "display",
+  "start": 3609,
+  "end": 3609,
+  "note": "6.27",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.28",
+  "kind": "display",
+  "start": 3620,
+  "end": 3620,
+  "note": "6.28",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.29",
+  "kind": "display",
+  "start": 3627,
+  "end": 3627,
+  "note": "6.29",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.12",
+  "kind": "lemma",
+  "start": 3628,
+  "end": 3628,
+  "note": "Lemma 6.12 (label split over L3628-L3629)",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3634",
+  "kind": "proof-region",
+  "start": 3634,
+  "end": 3634,
+  "note": "Proof. By Lemma 6.3, the Chebyshev inequality, and (6.27), there are constants c0 , c1 > 0",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.30",
+  "kind": "display",
+  "start": 3640,
+  "end": 3640,
+  "note": "6.30",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.31",
+  "kind": "display",
+  "start": 3651,
+  "end": 3651,
+  "note": "6.31",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.32",
+  "kind": "display",
+  "start": 3661,
+  "end": 3661,
+  "note": "6.32",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.33",
+  "kind": "display",
+  "start": 3665,
+  "end": 3665,
+  "note": "6.33",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:6.13",
+  "kind": "lemma",
+  "start": 3668,
+  "end": 3668,
+  "note": "Lemma 6.13. If A is chosen to be sufficiently large, in a manner depending only on α, γ, t",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L3675",
+  "kind": "proof-region",
+  "start": 3675,
+  "end": 3675,
+  "note": "Proof. The process t 7→ h(εj−1 /3)e−t (z) − hεj−1 /3 (z) is a standard linear Brownian mot",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.34",
+  "kind": "display",
+  "start": 3694,
+  "end": 3694,
+  "note": "6.34",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.36",
+  "kind": "display",
+  "start": 3748,
+  "end": 3748,
+  "note": "6.36",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:6.37",
+  "kind": "display",
+  "start": 3778,
+  "end": 3778,
+  "note": "6.37",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3793:She07",
+  "kind": "citation",
+  "start": 3793,
+  "end": 3793,
+  "note": "[She07]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:A.1",
+  "kind": "display",
+  "start": 3802,
+  "end": 3802,
+  "note": "A.1",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:A.2",
+  "kind": "display",
+  "start": 3816,
+  "end": 3816,
+  "note": "A.2",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3834:MS17",
+  "kind": "citation",
+  "start": 3834,
+  "end": 3834,
+  "note": "[MS17, Section 2.2]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3838:DS11",
+  "kind": "citation",
+  "start": 3838,
+  "end": 3838,
+  "note": "[DS11, Section 3.1]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3842:DS11",
+  "kind": "citation",
+  "start": 3842,
+  "end": 3842,
+  "note": "[DS11, Section 3.1]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3844:DS11",
+  "kind": "citation",
+  "start": 3844,
+  "end": 3844,
+  "note": "[DS11, Section 3.1]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3869:She07",
+  "kind": "citation",
+  "start": 3869,
+  "end": 3869,
+  "note": "[She07, Section 2.6]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3875:GMS19",
+  "kind": "citation",
+  "start": 3875,
+  "end": 3875,
+  "note": "[GMS19, Lemma 2.2]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:A.1",
+  "kind": "lemma",
+  "start": 3876,
+  "end": 3876,
+  "note": "Lemma A.1 (Markov property of the whole-plane GFF). Let h be a whole-plane GFF with the",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L3886:MS17",
+  "kind": "citation",
+  "start": 3886,
+  "end": 3886,
+  "note": "[MS17, Proposition 2.9]",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:A.2",
+  "kind": "lemma",
+  "start": 3887,
+  "end": 3887,
+  "note": "Lemma A.2. Let h be a whole-plane GFF normalized so that h1 (0) = 0 and let f : C → C be",
+  "slice": "E",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:A.3",
+  "kind": "display",
+  "start": 3894,
+  "end": 3894,
+  "note": "A.3",
+  "slice": "E",
+  "excluded": null
+ }
+]
