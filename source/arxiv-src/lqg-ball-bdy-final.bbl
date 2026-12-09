@@ -1,0 +1,292 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\def\cprime{$'$}
+\begin{thebibliography}{DFG{\etalchar{+}}19}
+
+\bibitem[AB14]{ambjorn-budd-lqg-geodesic}
+J.~Ambj\"{o}rn and T.~G. Budd.
+\newblock Geodesic distances in {Liouville} quantum gravity.
+\newblock {\em Nuclear Physics B}, 889:676--691, 2014, \arxiv{1405.3424}.
+
+\bibitem[Ang19]{ang-discrete-lfpp}
+M.~Ang.
+\newblock {Comparison of discrete and continuum Liouville first passage
+  percolation}.
+\newblock {\em ArXiv e-prints}, Apr 2019, \arxiv{1904.09285}.
+
+\bibitem[AT07]{adler-taylor-fields}
+R.~J. Adler and J.~E. Taylor.
+\newblock {\em Random fields and geometry}.
+\newblock Springer Monographs in Mathematics. Springer, New York, 2007.
+  \MR{2319516 (2008m:60090)}
+
+\bibitem[BB19]{bb-lqg-dim}
+J.~{Barkley} and T.~{Budd}.
+\newblock {Precision measurements of Hausdorff dimensions in two-dimensional
+  quantum gravity}.
+\newblock {\em ArXiv e-prints}, Aug 2019, \arxiv{1908.09469}.
+
+\bibitem[Bef08]{beffara-dim}
+V.~Beffara.
+\newblock The dimension of the {SLE} curves.
+\newblock {\em Ann. Probab.}, 36(4):1421--1452, 2008, \arxiv{math/0211322}.
+  \MR{2435854 (2009e:60026)}
+
+\bibitem[{Ber}]{berestycki-lqg-notes}
+N.~{Berestycki}.
+\newblock {I}ntroduction to the {G}aussian {F}ree {F}ield and {L}iouville
+  {Q}uantum {G}ravity.
+\newblock {A}vailable at
+  \url{https://homepage.univie.ac.at/nathanael.berestycki/articles.html}.
+
+\bibitem[Ber17]{berestycki-gmt-elementary}
+N.~Berestycki.
+\newblock An elementary approach to {G}aussian multiplicative chaos.
+\newblock {\em Electron. Commun. Probab.}, 22:Paper No. 27, 12, 2017,
+  \arxiv{1506.09113}. \MR{3652040}
+
+\bibitem[Bor75]{borell-tis1}
+C.~Borell.
+\newblock The {B}runn-{M}inkowski inequality in {G}auss space.
+\newblock {\em Invent. Math.}, 30(2):207--216, 1975. \MR{0399402}
+
+\bibitem[DD18]{ding-dunlap-lgd}
+J.~{Ding} and A.~{Dunlap}.
+\newblock {Subsequential scaling limits for Liouville graph distance}.
+\newblock {\em ArXiv e-prints}, December 2018, \arxiv{1812.06921}.
+
+\bibitem[DD19]{ding-dunlap-lqg-fpp}
+J.~Ding and A.~Dunlap.
+\newblock Liouville first-passage percolation: {S}ubsequential scaling limits
+  at high temperature.
+\newblock {\em Ann. Probab.}, 47(2):690--742, 2019, \arxiv{1605.04011}.
+  \MR{3916932}
+
+\bibitem[DDDF19]{dddf-lfpp}
+J.~Ding, J.~Dub{\'e}dat, A.~Dunlap, and H.~Falconet.
+\newblock {Tightness of Liouville first passage percolation for $\gamma \in
+  (0,2)$}.
+\newblock {\em ArXiv e-prints}, Apr 2019, \arxiv{1904.08021}.
+
+\bibitem[DF18]{df-lqg-metric}
+J.~{Dub{\'e}dat} and H.~{Falconet}.
+\newblock {Liouville metric of star-scale invariant fields: tails and Weyl
+  scaling}.
+\newblock {\em {P}robability {T}heory and {R}elated {F}ields}, to appear, 2018,
+  \arxiv{1809.02607}.
+
+\bibitem[DFG{\etalchar{+}}19]{lqg-metric-estimates}
+J.~Dub{\'e}dat, H.~Falconet, E.~Gwynne, J.~Pfeffer, and X.~Sun.
+\newblock {W}eak {LQG} metrics and {L}iouville first passage percolation.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.00380}.
+
+\bibitem[DG16]{ding-goswami-watabiki}
+J.~{Ding} and S.~{Goswami}.
+\newblock {Upper bounds on Liouville first passage percolation and Watabiki's
+  prediction}.
+\newblock {\em {C}ommunications in {P}ure and {A}pplied {M}athematics}, to
+  appear, 2016, \arxiv{1610.09998}.
+
+\bibitem[DG18]{dg-lqg-dim}
+J.~{Ding} and E.~{Gwynne}.
+\newblock {The fractal dimension of {L}iouville quantum gravity: universality,
+  monotonicity, and bounds}.
+\newblock {\em {C}ommunications in {M}athematical {P}hysics}, to appear, 2018,
+  \arxiv{1807.01072}.
+
+\bibitem[DMS14]{wedges}
+B.~{Duplantier}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {Liouville quantum gravity as a mating of trees}.
+\newblock {\em ArXiv e-prints}, September 2014, \arxiv{1409.7055}.
+
+\bibitem[DS11]{shef-kpz}
+B.~Duplantier and S.~Sheffield.
+\newblock Liouville quantum gravity and {KPZ}.
+\newblock {\em Invent. Math.}, 185(2):333--393, 2011, \arxiv{1206.0212}.
+  \MR{2819163 (2012f:81251)}
+
+\bibitem[Dub09]{dubedat-coupling}
+J.~Dub{\'e}dat.
+\newblock S{LE} and the free field: partition functions and couplings.
+\newblock {\em J. Amer. Math. Soc.}, 22(4):995--1054, 2009, \arxiv{0712.3018}.
+  \MR{2525778 (2011d:60242)}
+
+\bibitem[GH18]{gh-displacement}
+E.~{Gwynne} and T.~{Hutchcroft}.
+\newblock {Anomalous diffusion of random walk on random planar maps}.
+\newblock {\em ArXiv e-prints}, July 2018, \arxiv{1807.01512}.
+
+\bibitem[GM17]{gm-spec-dim}
+E.~{Gwynne} and J.~{Miller}.
+\newblock {Random walk on random planar maps: spectral dimension, resistance,
+  and displacement}.
+\newblock {\em ArXiv e-prints}, November 2017, \arxiv{1711.00836}.
+
+\bibitem[GM19a]{gm-confluence}
+E.~Gwynne and J.~Miller.
+\newblock Confluence of geodesics in {L}iouville quantum gravity for {$\gamma
+  \in (0,2)$}.
+\newblock {\em {A}nnals of {P}robability}, to appear, 2019, \arxiv{1905.00381}.
+
+\bibitem[GM19b]{gm-coord-change}
+E.~Gwynne and J.~Miller.
+\newblock Conformal covariance of the {L}iouville quantum gravity metric for
+  {$\gamma \in (0,2)$}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.00384}.
+
+\bibitem[GM19c]{gm-uniqueness}
+E.~Gwynne and J.~Miller.
+\newblock Existence and uniqueness of the {L}iouville quantum gravity metric
+  for {$\gamma \in (0,2)$}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.00383}.
+
+\bibitem[GM19d]{local-metrics}
+E.~Gwynne and J.~Miller.
+\newblock Local metrics of the {G}aussian free field.
+\newblock {\em {A}nnales de {l'Institut} {F}ourier}, to appear, 2019,
+  \arxiv{1905.00379}.
+
+\bibitem[GMS19]{gms-harmonic}
+E.~{Gwynne}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {Harmonic functions on mated-{CRT} maps}.
+\newblock {\em Electron. J. Probab.}, 24:no. 58, 55, 2019, \arxiv{1807.07511}.
+
+\bibitem[GP19a]{gp-lfpp-bounds}
+E.~{Gwynne} and J.~{Pfeffer}.
+\newblock {Bounds for distances and geodesic dimension in Liouville first
+  passage percolation}.
+\newblock {\em {E}lectronic {C}ommunications in {P}robability}, 24:no. 56, 12,
+  2019, \arxiv{1903.09561}.
+
+\bibitem[GP19b]{gp-kpz}
+E.~{Gwynne} and J.~{Pfeffer}.
+\newblock {KPZ formulas for the Liouville quantum gravity metric}.
+\newblock {\em {T}ransactions of the {A}merican {M}athematical {S}ociety}, to
+  appear, 2019.
+
+\bibitem[HMP10]{hmp-thick-pts}
+X.~Hu, J.~Miller, and Y.~Peres.
+\newblock Thick points of the {G}aussian free field.
+\newblock {\em Ann. Probab.}, 38(2):896--926, 2010, \arxiv{0902.3842}.
+  \MR{2642894 (2011c:60117)}
+
+\bibitem[Kah85]{kahane}
+J.-P. Kahane.
+\newblock Sur le chaos multiplicatif.
+\newblock {\em Ann. Sci. Math. Qu\'ebec}, 9(2):105--150, 1985. \MR{829798
+  (88h:60099a)}
+
+\bibitem[KPZ88]{kpz-scaling}
+V.~Knizhnik, A.~Polyakov, and A.~Zamolodchikov.
+\newblock {Fractal structure of 2D-quantum gravity}.
+\newblock {\em {Modern Phys. Lett A}}, 3(8):819--826, 1988.
+
+\bibitem[{Le }13]{legall-uniqueness}
+J.-F. {Le Gall}.
+\newblock Uniqueness and universality of the {B}rownian map.
+\newblock {\em Ann. Probab.}, 41(4):2880--2960, 2013, \arxiv{1105.4842}.
+  \MR{3112934}
+
+\bibitem[Mie13]{miermont-brownian-map}
+G.~Miermont.
+\newblock The {B}rownian map is the scaling limit of uniform random plane
+  quadrangulations.
+\newblock {\em Acta Math.}, 210(2):319--401, 2013, \arxiv{1104.1606}.
+  \MR{3070569}
+
+\bibitem[MP10]{peres-bm}
+P.~M{\"o}rters and Y.~Peres.
+\newblock {\em Brownian motion}.
+\newblock Cambridge Series in Statistical and Probabilistic Mathematics.
+  Cambridge University Press, Cambridge, 2010.
+\newblock With an appendix by Oded Schramm and Wendelin Werner. \MR{2604525
+  (2011i:60152)}
+
+\bibitem[MS15]{lqg-tbm1}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map I: The QLE(8/3,0)
+  metric}.
+\newblock {\em Inventiones Mathematicae}, to appear, 2015, \arxiv{1507.00719}.
+
+\bibitem[MS16a]{lqg-tbm2}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map II: geodesics and
+  continuity of the embedding}.
+\newblock {\em ArXiv e-prints}, May 2016, \arxiv{1605.03563}.
+
+\bibitem[MS16b]{lqg-tbm3}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map III: the conformal
+  structure is determined}.
+\newblock {\em ArXiv e-prints}, August 2016, \arxiv{1608.05391}.
+
+\bibitem[MS16c]{ig1}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {I}: interacting {SLE}s.
+\newblock {\em Probab. Theory Related Fields}, 164(3-4):553--705, 2016,
+  \arxiv{1201.1496}. \MR{3477777}
+
+\bibitem[MS17]{ig4}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {IV}: interior rays, whole-plane reversibility,
+  and space-filling trees.
+\newblock {\em Probab. Theory Related Fields}, 169(3-4):729--869, 2017,
+  \arxiv{1302.4738}. \MR{3719057}
+
+\bibitem[MWW16]{mww-nesting}
+J.~Miller, S.~S. Watson, and D.~B. Wilson.
+\newblock Extreme nesting in the conformal loop ensemble.
+\newblock {\em Ann. Probab.}, 44(2):1013--1052, 2016, \arxiv{1401.0218}.
+  \MR{3474466}
+
+\bibitem[Pol81]{polyakov-qg1}
+A.~M. Polyakov.
+\newblock Quantum geometry of bosonic strings.
+\newblock {\em Phys. Lett. B}, 103(3):207--210, 1981. \MR{623209 (84h:81093a)}
+
+\bibitem[RV14]{rhodes-vargas-review}
+R.~Rhodes and V.~Vargas.
+\newblock Gaussian multiplicative chaos and applications: {A} review.
+\newblock {\em Probab. Surv.}, 11:315--392, 2014, \arxiv{1305.6221}.
+  \MR{3274356}
+
+\bibitem[Sch00]{schramm0}
+O.~Schramm.
+\newblock Scaling limits of loop-erased random walks and uniform spanning
+  trees.
+\newblock {\em Israel J. Math.}, 118:221--288, 2000, \arxiv{math/9904022}.
+  \MR{1776084 (2001m:60227)}
+
+\bibitem[SCs74]{borell-tis2}
+V.~N. Sudakov and B.~S. Cirel\cprime~son.
+\newblock Extremal properties of half-spaces for spherically invariant
+  measures.
+\newblock {\em Zap. Nau\v cn. Sem. Leningrad. Otdel. Mat. Inst. Steklov.
+  (LOMI)}, 41:14--24, 165, 1974.
+\newblock Problems in the theory of probability distributions, II. \MR{0365680}
+
+\bibitem[Sha16]{shamov-gmc}
+A.~Shamov.
+\newblock On {G}aussian multiplicative chaos.
+\newblock {\em J. Funct. Anal.}, 270(9):3224--3261, 2016, \arxiv{1407.4418}.
+  \MR{3475456}
+
+\bibitem[She07]{shef-gff}
+S.~Sheffield.
+\newblock Gaussian free fields for mathematicians.
+\newblock {\em Probab. Theory Related Fields}, 139(3-4):521--541, 2007,
+  \arxiv{math/0312099}. \MR{2322706 (2008d:60120)}
+
+\bibitem[SS13]{ss-contour}
+O.~Schramm and S.~Sheffield.
+\newblock A contour line of the continuum {G}aussian free field.
+\newblock {\em Probab. Theory Related Fields}, 157(1-2):47--80, 2013,
+  \arxiv{math/0605337}. \MR{3101840}
+
+\bibitem[Wat93]{watabiki-lqg}
+Y.~Watabiki.
+\newblock {Analytic study of fractal structure of quantized surface in
+  two-dimensional quantum gravity}.
+\newblock {\em Progr. Theor. Phys. Suppl.}, (114):1--17, 1993.
+\newblock Quantum gravity (Kyoto, 1992).
+
+\end{thebibliography}

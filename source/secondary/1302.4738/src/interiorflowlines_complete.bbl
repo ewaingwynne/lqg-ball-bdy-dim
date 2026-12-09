@@ -1,0 +1,299 @@
+\begin{thebibliography}{{Law}11}
+
+\bibitem[Ald91a]{ald1991crt1}
+D.~Aldous.
+\newblock The continuum random tree. {I}.
+\newblock {\em Ann. Probab.}, 19(1):1--28, 1991. \MR{1085326 (91i:60024)}
+
+\bibitem[Ald91b]{ald1991crt2}
+D.~Aldous.
+\newblock The continuum random tree. {II}. {A}n overview.
+\newblock In {\em Stochastic analysis ({D}urham, 1990)}, volume 167 of {\em
+  London Math. Soc. Lecture Note Ser.}, pages 23--70. Cambridge Univ. Press,
+  Cambridge, 1991. \MR{1166406 (93f:60010)}
+
+\bibitem[Ald93]{ald1993crt3}
+D.~Aldous.
+\newblock The continuum random tree. {III}.
+\newblock {\em Ann. Probab.}, 21(1):248--289, 1993. \MR{1207226 (94c:60015)}
+
+\bibitem[Bef08]{BEF_DIM}
+V.~Beffara.
+\newblock The dimension of the {SLE} curves.
+\newblock {\em Ann. Probab.}, 36(4):1421--1452, 2008.
+\newblock \arxiv{math/0211322}. \MR{2435854 (2009e:60026)}
+
+\bibitem[DMS14]{LQG_MATING}
+B.~{Duplantier}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {Liouville quantum gravity as a mating of trees}.
+\newblock {\em ArXiv e-prints}, September 2014, \arxiv{1409.7055}.
+
+\bibitem[DS11]{DS08}
+B.~Duplantier and S.~Sheffield.
+\newblock Liouville quantum gravity and {KPZ}.
+\newblock {\em Invent. Math.}, 185(2):333--393, 2011.
+\newblock \arxiv{0808.1560}. \MR{2819163 (2012f:81251)}
+
+\bibitem[Dub09a]{DUB_DUAL}
+J.~Dub{\'e}dat.
+\newblock Duality of {S}chramm-{L}oewner evolutions.
+\newblock {\em Ann. Sci. \'Ec. Norm. Sup\'er. (4)}, 42(5):697--724, 2009.
+\newblock \arxiv{0711.1884}. \MR{2571956 (2011g:60151)}
+
+\bibitem[Dub09b]{DUB_PART}
+J.~Dub{\'e}dat.
+\newblock S{LE} and the free field: partition functions and couplings.
+\newblock {\em J. Amer. Math. Soc.}, 22(4):995--1054, 2009.
+\newblock \arxiv{0712.3018}. \MR{2525778 (2011d:60242)}
+
+\bibitem[HBB10]{HagendorfBauerBernard10}
+C.~Hagendorf, D.~Bernard, and M.~Bauer.
+\newblock The {G}aussian free field and {${\rm SLE}\sb 4$} on doubly connected
+  domains.
+\newblock {\em J. Stat. Phys.}, 140(1):1--26, 2010.
+\newblock \arxiv{1001.4501}. \MR{2651436 (2011d:60243)}
+
+\bibitem[IK13]{IzyurovKytola10}
+K.~Izyurov and K.~Kyt{\"o}l{\"a}.
+\newblock Hadamard's formula and couplings of {SLE}s with free field.
+\newblock {\em Probab. Theory Related Fields}, 155(1-2):35--69, 2013.
+\newblock \arxiv{1006.1853}. \MR{3010393}
+
+\bibitem[Ken01]{KEN01}
+R.~Kenyon.
+\newblock Dominos and the {G}aussian free field.
+\newblock {\em Ann. Probab.}, 29(3):1128--1137, 2001.
+\newblock \arxiv{math-ph/0002027}. \MR{1872739 (2002k:82039)}
+
+\bibitem[KS91]{KS98}
+I.~Karatzas and S.~E. Shreve.
+\newblock {\em Brownian motion and stochastic calculus}, volume 113 of {\em
+  Graduate Texts in Mathematics}.
+\newblock Springer-Verlag, New York, second edition, 1991. \MR{1121940
+  (92h:60127)}
+
+\bibitem[Law05]{LAW05}
+G.~F. Lawler.
+\newblock {\em Conformally invariant processes in the plane}, volume 114 of
+  {\em Mathematical Surveys and Monographs}.
+\newblock American Mathematical Society, Providence, RI, 2005. \MR{2129588
+  (2006i:60003)}
+
+\bibitem[{Law}11]{LAW_ENDPOINT}
+G.~F. {Lawler}.
+\newblock {Continuity of radial and two-sided radial $\SLE_\kappa$ at the
+  terminal point}.
+\newblock {\em ArXiv e-prints}, April 2011, \arxiv{1104.1620}.
+
+\bibitem[LSW04]{LSW04}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Conformal invariance of planar loop-erased random walks and uniform
+  spanning trees.
+\newblock {\em Ann. Probab.}, 32(1B):939--995, 2004.
+\newblock \arxiv{math/0112234}. \MR{2044671 (2005f:82043)}
+
+\bibitem[MS10]{MakarovSmirnov09}
+N.~Makarov and S.~Smirnov.
+\newblock Off-critical lattice models and massive {SLE}s.
+\newblock In {\em X{VI}th {I}nternational {C}ongress on {M}athematical
+  {P}hysics}, pages 362--371. World Sci. Publ., Hackensack, NJ, 2010.
+\newblock \arxiv{0909.5377}. \MR{2730811}
+
+\bibitem[MS15a]{map_making}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {An axiomatic characterization of the Brownian map}.
+\newblock {\em ArXiv e-prints}, June 2015, \arxiv{1506.03806}.
+
+\bibitem[MS15b]{qlebm}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map I: The QLE(8/3,0)
+  metric}.
+\newblock {\em ArXiv e-prints}, July 2015, \arxiv{1507.00719}.
+
+\bibitem[MS15c]{quantum_spheres}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity spheres as matings of finite-diameter
+  trees}.
+\newblock {\em ArXiv e-prints}, June 2015, \arxiv{1506.03804}.
+
+\bibitem[MS16a]{lightcones}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Gaussian free field light cones and SLE$\_\kappa(\rho)$}.
+\newblock {\em ArXiv e-prints}, June 2016, \arxiv{1606.02260}.
+
+\bibitem[MS16b]{qle_continuity}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map II: geodesics and
+  continuity of the embedding}.
+\newblock {\em ArXiv e-prints}, May 2016, \arxiv{1605.03563}.
+
+\bibitem[MS16c]{qle_determined}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map III: the conformal
+  structure is determined}.
+\newblock {\em ArXiv e-prints}, August 2016, \arxiv{1608.05391}.
+
+\bibitem[MS16d]{MS_IMAG}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {I}: interacting {SLE}s.
+\newblock {\em Probab. Theory Related Fields}, 164(3-4):553--705, 2016.
+\newblock \arxiv{1201.1496}. \MR{3477777}
+
+\bibitem[MS16e]{MS_IMAG2}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {II}: reversibility of {${\rm
+  SLE}_\kappa(\rho_1;\rho_2)$} for {$\kappa\in(0,4)$}.
+\newblock {\em Ann. Probab.}, 44(3):1647--1722, 2016.
+\newblock \arxiv{1201.1497}. \MR{3502592}
+
+\bibitem[MS16f]{MS_IMAG3}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {III}: reversibility of {$\rm SLE_\kappa$} for
+  {$\kappa\in(4,8)$}.
+\newblock {\em Ann. of Math. (2)}, 184(2):455--486, 2016.
+\newblock \arxiv{1201.1498}. \MR{3548530}
+
+\bibitem[MS16g]{qle2013}
+J.~Miller and S.~Sheffield.
+\newblock Quantum {L}oewner evolution.
+\newblock {\em Duke Math. J.}, 165(17):3241--3378, 2016.
+\newblock \arxiv{1312.5745}. \MR{3572845}
+
+\bibitem[MSW16]{cle_percolations}
+J.~{Miller}, S.~{Sheffield}, and W.~{Werner}.
+\newblock {CLE percolations}.
+\newblock {\em ArXiv e-prints}, February 2016, \arxiv{1602.03884}.
+
+\bibitem[MW17]{MW_INTERSECTION}
+J.~Miller and H.~Wu.
+\newblock Intersections of {SLE} {P}aths: the double and cut point dimension of
+  {SLE}.
+\newblock {\em Probab. Theory Related Fields}, 167(1-2):45--105, 2017.
+\newblock \arxiv{1303.4725}. \MR{3602842}
+
+\bibitem[RS]{RS_REVERSE}
+S.~Rohde and O.~Schramm.
+\newblock Unpublished.
+
+\bibitem[RS05]{RS05}
+S.~Rohde and O.~Schramm.
+\newblock Basic properties of {SLE}.
+\newblock {\em Ann. of Math. (2)}, 161(2):883--924, 2005.
+\newblock \arxiv{math/0106036}. \MR{2153402 (2006f:60093)}
+
+\bibitem[RY99]{RY04}
+D.~Revuz and M.~Yor.
+\newblock {\em Continuous martingales and {B}rownian motion}, volume 293 of
+  {\em Grundlehren der Mathematischen Wissenschaften [Fundamental Principles of
+  Mathematical Sciences]}.
+\newblock Springer-Verlag, Berlin, third edition, 1999. \MR{1725357
+  (2000h:60050)}
+
+\bibitem[Sch00]{S0}
+O.~Schramm.
+\newblock Scaling limits of loop-erased random walks and uniform spanning
+  trees.
+\newblock {\em Israel J. Math.}, 118:221--288, 2000.
+\newblock \arxiv{math/9904022}. \MR{1776084 (2001m:60227)}
+
+\bibitem[She]{She_SLE_lectures}
+S.~Sheffield.
+\newblock Local sets of the gaussian free field: slides and audio.
+  www.fields.utoronto.ca/0506/percolationsle/sheffield1,
+  www.fields.utoronto.ca/audio/0506/percolationsle/sheffield2,
+  www.fields.utoronto.ca/audio/0506/percolationsle/sheffield3.
+
+\bibitem[She07]{SHE06}
+S.~Sheffield.
+\newblock Gaussian free fields for mathematicians.
+\newblock {\em Probab. Theory Related Fields}, 139(3-4):521--541, 2007.
+\newblock \arxiv{math/0312099}. \MR{2322706 (2008d:60120)}
+
+\bibitem[She09]{SHE_CLE}
+S.~Sheffield.
+\newblock Exploration trees and conformal loop ensembles.
+\newblock {\em Duke Math. J.}, 147(1):79--129, 2009.
+\newblock \arxiv{math/0609167}. \MR{2494457 (2010g:60184)}
+
+\bibitem[She16a]{SHE_WELD}
+S.~Sheffield.
+\newblock Conformal weldings of random surfaces: {SLE} and the quantum gravity
+  zipper.
+\newblock {\em Ann. Probab.}, 44(5):3474--3545, 2016.
+\newblock \arxiv{1012.4797}. \MR{3551203}
+
+\bibitem[She16b]{SHE_INVENTORY}
+S.~Sheffield.
+\newblock Quantum gravity and inventory accumulation.
+\newblock {\em Ann. Probab.}, 44(6):3804--3848, 2016.
+\newblock \arxiv{1108.2241}. \MR{3572324}
+
+\bibitem[SS13]{SchrammShe10}
+O.~Schramm and S.~Sheffield.
+\newblock A contour line of the continuum {G}aussian free field.
+\newblock {\em Probab. Theory Related Fields}, 157(1-2):47--80, 2013.
+\newblock \arxiv{1008.2447}. \MR{3101840}
+
+\bibitem[SW]{SW_TWISTING}
+O.~Schramm and D.~B. Wilson.
+\newblock Private communication.
+
+\bibitem[SW05]{SCHRAMM_WILSON}
+O.~Schramm and D.~B. Wilson.
+\newblock S{LE} coordinate changes.
+\newblock {\em New York J. Math.}, 11:659--669 (electronic), 2005. \MR{2188260
+  (2007e:82019)}
+
+\bibitem[SW12]{SHE_WER_CLE}
+S.~Sheffield and W.~Werner.
+\newblock Conformal loop ensembles: the {M}arkovian characterization and the
+  loop-soup construction.
+\newblock {\em Ann. of Math. (2)}, 176(3):1827--1917, 2012.
+\newblock \arxiv{1006.2374}. \MR{2979861}
+
+\bibitem[Wer04]{W03}
+W.~Werner.
+\newblock Random planar curves and {S}chramm-{L}oewner evolutions.
+\newblock In {\em Lectures on probability theory and statistics}, volume 1840
+  of {\em Lecture Notes in Math.}, pages 107--195. Springer, Berlin, 2004.
+\newblock \arxiv{math/0303354}. \MR{2079672 (2005m:60020)}
+
+\bibitem[Wil96]{wilson1996lerw}
+D.~B. Wilson.
+\newblock Generating random spanning trees more quickly than the cover time.
+\newblock In {\em Proceedings of the {T}wenty-eighth {A}nnual {ACM} {S}ymposium
+  on the {T}heory of {C}omputing ({P}hiladelphia, {PA}, 1996)}, pages 296--303.
+  ACM, New York, 1996. \MR{1427525}
+
+\bibitem[Zha08a]{ZHAN_DUALITY_1}
+D.~Zhan.
+\newblock Duality of chordal {SLE}.
+\newblock {\em Invent. Math.}, 174(2):309--353, 2008.
+\newblock \arxiv{0712.0332}. \MR{2439609 (2010f:60239)}
+
+\bibitem[Zha08b]{Z_R_KAPPA}
+D.~Zhan.
+\newblock Reversibility of chordal {SLE}.
+\newblock {\em Ann. Probab.}, 36(4):1472--1494, 2008.
+\newblock \arxiv{0808.3649}. \MR{2435856 (2010a:60284)}
+
+\bibitem[Zha10a]{ZHAN_DUALITY_2}
+D.~Zhan.
+\newblock Duality of chordal {SLE}, {II}.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 46(3):740--759,
+  2010.
+\newblock \arxiv{0803.2223}. \MR{2682265 (2011i:60155)}
+
+\bibitem[Zha10b]{Z_R_KAPPA_RHO}
+D.~Zhan.
+\newblock Reversibility of some chordal {${\rm SLE}(\kappa;\rho)$} traces.
+\newblock {\em J. Stat. Phys.}, 139(6):1013--1032, 2010.
+\newblock \arxiv{0807.3265}. \MR{2646499 (2011h:60174)}
+
+\bibitem[Zha15]{zha_whole_plane}
+D.~Zhan.
+\newblock Reversibility of whole-plane {SLE}.
+\newblock {\em Probab. Theory Related Fields}, 161(3-4):561--618, 2015.
+\newblock \arxiv{1004.1865}. \MR{3334276}
+
+\end{thebibliography}

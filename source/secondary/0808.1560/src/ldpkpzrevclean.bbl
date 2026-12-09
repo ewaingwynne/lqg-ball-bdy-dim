@@ -1,0 +1,790 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\begin{thebibliography}{BKKM86b}
+
+\bibitem[AAMT96]{1996PhLB..388..713A}
+J.~{Ambj{\o}rn}, K.~N. {Anagnostopoulos}, U.~{Magnea}, and G.~{Thorleifsson}.
+\newblock {Geometrical interpretation of the Knizhnik-Polyakov-Zamolodchikov
+  exponents}.
+\newblock {\em Phys. Lett. B}, 388:713--719, 1996, arXiv:hep-lat/9606012.
+
+\bibitem[ABC93]{1993NuPhB.394..383A}
+L.~{Alvarez-Gaum{\'e}}, J.~L.~F. {Barb{\'o}n}, and {\v C}.~{Crnkovi{\'c}}.
+\newblock {A proposal for strings at $D > 1$}.
+\newblock {\em Nucl. Phys. B}, 394:383--422, 1993, arXiv:hep-th/9208026.
+
+\bibitem[ABT99]{1998cond.mat..4137A}
+K.~{Anagnostopoulos}, P.~{Bialas}, and G.~{Thorleifsson}.
+\newblock {The Ising model on a quenched ensemble of c = -5 gravity graphs}.
+\newblock {\em J. Stat. Phys.}, 94:321--345, 1999, arXiv:cond-mat/9804137.
+
+\bibitem[ADA99]{1999PhRvL..83.1359A}
+M.~{Aizenman}, B.~{Duplantier}, and A.~{Aharony}.
+\newblock {Path-crossing exponents and the external perimeter in 2D
+  percolation}.
+\newblock {\em Phys. Rev. Lett.}, 83:1359--1362, 1999, arXiv:cond-mat/9901018.
+
+\bibitem[ADF85]{1985NuPhB.257..433A}
+J.~{Ambj{\o}rn}, B.~{Durhuus}, and J.~{Fr{\"o}hlich}.
+\newblock {Diseases of triangulated random surface models, and possible cures}.
+\newblock {\em Nucl. Phys. B}, 257:433--449, 1985.
+
+\bibitem[ADJ94]{1994MPLA....9.1221A}
+J.~{Ambj{\o}rn}, B.~{Durhuus}, and T.~{Jonsson}.
+\newblock {A Solvable 2d Gravity Model with {$\gamma > 0$}}.
+\newblock {\em Mod. Phys. Lett. A}, 9:1221--1228, 1994.
+
+\bibitem[ADJ97]{MR1465433}
+J.~Ambj{\o}rn, B.~Durhuus, and T.~Jonsson.
+\newblock {\em Quantum geometry, a statistical field theory approach}.
+\newblock Cambridge Monographs on Mathematical Physics. Cambridge University
+  Press, Cambridge, 1997.
+
+\bibitem[AGHK79]{MR553970}
+S.~Albeverio, G.~Gallavotti, and R.~H{\o}egh-Krohn.
+\newblock Some results for the exponential interaction in two or more
+  dimensions.
+\newblock {\em Commun. Math. Phys.}, 70(2):187--192, 1979.
+
+\bibitem[AHK74]{MR0356761}
+S.~Albeverio and R.~H{\o}egh-Krohn.
+\newblock The {W}ightman axioms and the mass gap for strong interactions of
+  exponential type in two-dimensional space-time.
+\newblock {\em J. Funct. Anal.}, 16:39--82, 1974.
+
+\bibitem[AHKPS92]{MR1168301}
+S.~Albeverio, R.~H{\o}egh-Krohn, S.~Paycha, and S.~Scarlatti.
+\newblock A global and stochastic analysis approach to bosonic strings and
+  associated quantum fields.
+\newblock {\em Acta Appl. Math.}, 26(2):103--195, 1992.
+
+\bibitem[AJW95]{MR1360409}
+J.~Ambj{\o}rn, J.~Jurkiewicz, and Y.~Watabiki.
+\newblock On the fractal structure of two-dimensional quantum gravity.
+\newblock {\em Nucl. Phys. B}, 454(1-2):313--342, 1995, arXiv:hep-lat/9507014.
+
+\bibitem[AS03]{MR2013797}
+O.~Angel and O.~Schramm.
+\newblock Uniform infinite planar triangulations.
+\newblock {\em Commun. Math. Phys.}, 241(2-3):191--213, 2003,
+  arXiv:math:0207153.
+
+\bibitem[AW95]{MR1338099}
+J.~Ambj{\o}rn and Y.~Watabiki.
+\newblock Scaling in quantum gravity.
+\newblock {\em Nucl. Phys. B}, 445(1):129--142, 1995, arXiv:hep-th/9501049.
+
+\bibitem[Bau90]{bauer1990}
+M.~Bauer.
+\newblock Aspects de l'invariance conforme.
+\newblock {\em PhD Thesis, Universit\'e Paris 7}, 1990.
+
+\bibitem[BB09]{2009arXiv0909.1695B}
+O.~{Bernardi} and M.~{Bousquet-M{\'e}lou}.
+\newblock {Counting colored planar maps: algebraicity results}.
+\newblock 2009, arXiv:0909.1695.
+
+\bibitem[BDFG02]{MR1938319}
+J.~Bouttier, P.~Di~Francesco, and E.~Guitter.
+\newblock Census of planar maps: from the one-matrix model solution to a
+  combinatorial proof.
+\newblock {\em Nucl. Phys. B}, 645(3):477--499, 2002.
+
+\bibitem[BDFG03a]{MR1965114}
+J.~Bouttier, P.~Di~Francesco, and E.~Guitter.
+\newblock Combinatorics of hard particles on planar graphs.
+\newblock {\em Nucl. Phys. B}, 655(3):313--341, 2003.
+
+\bibitem[BDFG03b]{MR1987861}
+J.~Bouttier, P.~Di~Francesco, and E.~Guitter.
+\newblock Geodesic distance in planar graphs.
+\newblock {\em Nucl. Phys. B}, 663(3):535--567, 2003.
+
+\bibitem[BDFG07]{MR2369957}
+J.~Bouttier, P.~Di~Francesco, and E.~Guitter.
+\newblock Blocked edges on {E}ulerian maps and mobiles: application to spanning
+  trees, hard particles and the {I}sing model.
+\newblock {\em J. Phys. A Math. Theor.}, 40(27):7411--7440, 2007.
+
+\bibitem[BDKS95]{1995NuPhB.440..189B}
+J.~L.~F. {Barb{\'o}n}, K.~{Demeterfi}, I.~R. {Klebanov}, and C.~{Schmidhuber}.
+\newblock {Correlation functions in matrix models modified by wormhole terms}.
+\newblock {\em Nucl. Phys. B}, 440:189--214, 1995, arXiv:hep-th/9501058.
+
+\bibitem[Ber07]{bernardi-2006}
+O.~Bernardi.
+\newblock Bijective counting of tree-rooted maps and shuffles of parenthesis
+  systems.
+\newblock {\em Electron. J. Comb.}, 14(1):$\#$R9, 2007, arXiv:math/0601684.
+
+\bibitem[{Ber}08a]{2006math......8057B}
+O.~{Bernardi}.
+\newblock {A characterization of the Tutte polynomial via combinatorial
+  embeddings}.
+\newblock {\em Ann. Comb.}, 12(2):139--153, 2008, arXiv:math/0608057.
+
+\bibitem[{Ber}08b]{2006math......1678B}
+O.~{Bernardi}.
+\newblock {On triangulations with high vertex degree}.
+\newblock {\em Ann. Comb.}, 12(1):17--44, 2008, arXiv:math/0601678.
+
+\bibitem[{Ber}08c]{2006math.....12003B}
+O.~{Bernardi}.
+\newblock {Tutte polynomial, subgraphs, orientations and sandpile model: new
+  connections via embeddings}.
+\newblock {\em Electron. J. Comb.}, 15(1):$\#$R109, 2008, arXiv:math/0612003.
+
+\bibitem[BFSS01]{flajolet1}
+C.~{Banderier}, P.~{Flajolet}, G.~{Schaeffer}, and M.~{Soria}.
+\newblock {Random maps, coalescing saddles, singularity analysis, and Airy
+  phenomena}.
+\newblock {\em Random Struct. $\&$ Algorithms}, 19(3), 2001.
+
+\bibitem[BG08a]{2008JPhA...41n5001B}
+J.~{Bouttier} and E.~{Guitter}.
+\newblock {Statistics of geodesics in large quadrangulations}.
+\newblock {\em J. Phys. A Math. Theor.}, 41:145001, 2008, arXiv:0712.2160.
+
+\bibitem[BG08b]{2008JSMTE..07..020B}
+J.~{Bouttier} and E.~{Guitter}.
+\newblock {The three-point function of planar quadrangulations}.
+\newblock {\em J. Stat. Mech.}, 7:P07020, 2008, arXiv:0805.2355.
+
+\bibitem[BG09]{2009JSMTE..03..001B}
+J.~{Bouttier} and E.~{Guitter}.
+\newblock {Confluence of geodesic paths and separating loops in large planar
+  quadrangulations}.
+\newblock {\em J. Stat. Mech.}, page P03001, 2009, arXiv:0811.0509.
+
+\bibitem[BIPZ78]{1978CMaPh..59...35B}
+E.~{Br{\'e}zin}, C.~{Itzykson}, G.~{Parisi}, and J.~B. {Zuber}.
+\newblock {Planar diagrams}.
+\newblock {\em Commun. Math. Phys.}, 59:35--51, 1978.
+
+\bibitem[BKKM86a]{1986NuPhB.275..641B}
+D.~V. {Boulatov}, V.~A. {Kazakov}, I.~K. {Kostov}, and A.~A. {Migdal}.
+\newblock {Analytical and numerical study of a model of dynamically
+  triangulated random surfaces}.
+\newblock {\em Nucl. Phys. B}, 275:641--686, 1986.
+
+\bibitem[BKKM86b]{1986PhLB..174...87B}
+D.~V. {Boulatov}, V.~A. {Kazakov}, I.~K. {Kostov}, and A.~A. {Migdal}.
+\newblock {Possible types of critical behaviour and the mean size of
+  dynamically triangulated random surfaces}.
+\newblock {\em Phys. Lett. B}, 174:87--93, 1986.
+
+\bibitem[BS00]{HandbookBrownian}
+A.~N. Borodin and P.~Salminen.
+\newblock {\em Handbook of Brownian motion}.
+\newblock Birkh\"auser Verlag, Basel, 2000.
+\newblock Second edition, p. 295, formulae 2.0.1 - 2.0.2.
+
+\bibitem[BS03]{2002math.....11070B}
+M.~{Bousquet-M\'elou} and G.~{Schaeffer}.
+\newblock {The degree distribution in bipartite planar maps: applications to
+  the Ising model}.
+\newblock In {\em Proceedings of {\em FPSAC\/} 03, (Formal power series and
+  algebraic combinatorics), Vadstena, Sweden, June 2003, K. Eriksson and S.
+  Linusson eds.}, pages 312--323, 2003, arXiv:math/0211070.
+
+\bibitem[BS09]{benjamini-2008}
+I.~{Benjamini} and O.~{Schramm}.
+\newblock {KPZ in One Dimensional Random Geometry of Multiplicative Cascades}.
+\newblock {\em Commun. Math. Phys}, 289:46--56, 2009, arXiv:0806.1347.
+
+\bibitem[Cha09]{MR2507734}
+Guillaume Chapuy.
+\newblock Asymptotic enumeration of constellations and related families of maps
+  on orientable surfaces.
+\newblock {\em Combin. Probab. Comput.}, 18(4):477--516, 2009.
+
+\bibitem[Cha10]{2008arXiv0804.0546C}
+Guillaume Chapuy.
+\newblock The structure of unicellular maps, and a connection between maps of
+  positive genus and planar labelled trees.
+\newblock {\em Probab. Theory Related Fields}, 147(3):415--447, 2010.
+
+\bibitem[Che55]{MR0074856}
+S.~Chern.
+\newblock An elementary proof of the existence of isothermal parameters on a
+  surface.
+\newblock {\em Proc. Amer. Math. Soc.}, 6:771--782, 1955.
+
+\bibitem[CMS09]{MR2563085}
+Guillaume Chapuy, Michel Marcus, and Gilles Schaeffer.
+\newblock A bijection for rooted maps on orientable surfaces.
+\newblock {\em SIAM J. Discrete Math.}, 23(3):1587--1611, 2009.
+
+\bibitem[{Dau}95]{Daul-1995}
+J.-M. {Daul}.
+\newblock {$Q$-States Potts model on a random planar lattice}.
+\newblock 1995, arXiv:hep-th/9502014.
+\newblock Unpublished.
+
+\bibitem[{Dav}85]{1985PhLB..159..303D}
+F.~{David}.
+\newblock {Randomly triangulated surfaces in - 2 dimensions}.
+\newblock {\em Phys. Lett. B}, 159:303--306, 1985.
+
+\bibitem[Dav88]{MR981529}
+F.~David.
+\newblock Conformal field theories coupled to {$2$}-{D} gravity in the
+  conformal gauge.
+\newblock {\em Mod. Phys. Lett. A}, 3(17):1651--1656, 1988.
+
+\bibitem[Dav94]{MR1307402}
+F.~David.
+\newblock Random matrices and two-dimensional gravity.
+\newblock In {\em Fundamental problems in statistical mechanics, VIII
+  (Altenberg, 1993)}, pages 105--126. North-Holland, Amsterdam, 1994.
+
+\bibitem[Dav95]{MR1461284}
+F.~David.
+\newblock {Simplicial quantum gravity and random lattices}.
+\newblock In B.~Julia and J.~Zinn-Justin, editors, {\em Gravitation et
+  quantifications (Les Houches, Session LVII, 1992)}, pages 679--749. Elsevier
+  B.V., Amsterdam, 1995.
+
+\bibitem[DB02]{2002PhRvL..89z4101D}
+B.~{Duplantier} and I.~A. {Binder}.
+\newblock {Harmonic Measure and Winding of Conformally Invariant Curves}.
+\newblock {\em Phys. Rev. Lett.}, 89:264101, 2002, arXiv:cond-mat/0208045.
+
+\bibitem[DB09]{2008arXiv0810.2858D}
+F.~{David} and M.~{Bauer}.
+\newblock {Another derivation of the geometrical KPZ relations}.
+\newblock {\em J. Stat. Mech.}, 3:P03004, 2009, arXiv:0810.2858.
+
+\bibitem[DDSW90]{1990MPLA....5.1041D}
+S.~R. {Das}, A.~{Dhar}, A.~M. {Sengupta}, and S.~R. {Wadia}.
+\newblock {New critical behavior in $d = 0$ large-$N$ matrix models}.
+\newblock {\em Mod. Phys. Lett. A}, 5:1041--1056, 1990.
+
+\bibitem[DFG05]{MR2152580}
+P.~Di~Francesco and E.~Guitter.
+\newblock Geometrically constrained statistical systems on regular and random
+  lattices: from folding to meanders.
+\newblock {\em Phys. Rep.}, 415(1):1--88, 2005.
+
+\bibitem[DFGG00]{MR1749396}
+P.~Di~Francesco, O.~Golinelli, and E.~Guitter.
+\newblock Meanders: exact asymptotics.
+\newblock {\em Nucl. Phys. B}, 570(3):699--712, 2000.
+
+\bibitem[DFGZJ95]{MR1320471}
+P.~Di~Francesco, P.~Ginsparg, and J.~Zinn-Justin.
+\newblock {$2$}{D} gravity and random matrices.
+\newblock {\em Phys. Rep.}, 254:1--133, 1995.
+
+\bibitem[DK88a]{1988PhRvL..61.1433D}
+B.~{Duplantier} and I.~K. {Kostov}.
+\newblock {Conformal spectra of polymers on a random surface}.
+\newblock {\em Phys. Rev. Lett.}, 61:1433--1437, 1988.
+
+\bibitem[DK88b]{1988DupKwon}
+B.~{Duplantier} and K.-H. {Kwon}.
+\newblock {Conformal invariance and intersection of random walks}.
+\newblock {\em Phys. Rev. Lett.}, 61:2514--2517, 1988.
+
+\bibitem[DK89]{MR1005268}
+J.~Distler and H.~Kawai.
+\newblock Conformal field theory and {$2$}{D} quantum gravity.
+\newblock {\em Nucl. Phys. B}, 321:509--527, 1989.
+
+\bibitem[DK90]{1990NuPhB.340..491D}
+B.~{Duplantier} and I.~K. {Kostov}.
+\newblock {Geometrical critical phenomena on a random surface of arbitrary
+  genus}.
+\newblock {\em Nucl. Phys. B}, 340:491--541, 1990.
+
+\bibitem[DLJ{\etalchar{+}}07]{MR2339977}
+J.~Dai, W.~Luo, M.~Jin, W.~Zeng, Y.~He, S.-T. Yau, and X.~Gu.
+\newblock Geometric accuracy analysis for discrete surface approximation.
+\newblock {\em Comput. Aided Geom. Des.}, 24(6):323--338, 2007.
+
+\bibitem[DO94]{1994NuPhB.429..375D}
+H.~{Dorn} and H.-J. {Otto}.
+\newblock {Two- and three-point functions in Liouville theory}.
+\newblock {\em Nucl. Phys. B}, 429:375--388, 1994, arXiv:hep-th/9403141.
+
+\bibitem[DS]{DS3}
+Bertrand Duplantier and Scott Sheffield.
+\newblock Schramm-{L}oewner evolution and {L}iouville quantum gravity.
+\newblock In preparation.
+
+\bibitem[DS09]{2009arXiv0901.0277D}
+B.~{Duplantier} and S.~{Sheffield}.
+\newblock {Duality and KPZ in Liouville Quantum Gravity}.
+\newblock {\em Phys. Rev. Lett.}, 102:150603, 2009, arXiv:0901.0277.
+
+\bibitem[Dup98]{MR1666816}
+B.~Duplantier.
+\newblock Random walks and quantum gravity in two dimensions.
+\newblock {\em Phys. Rev. Lett.}, 81:5489--5492, 1998.
+
+\bibitem[{Dup}99a]{1999HMDup}
+B.~{Duplantier}.
+\newblock {Harmonic measure exponents for two-dimensional percolation}.
+\newblock {\em Phys. Rev. Lett.}, 82:3940--3943, 1999, arXiv:cond-mat/9901008.
+
+\bibitem[Dup99b]{MR1723364}
+B.~Duplantier.
+\newblock Random walks, polymers, percolation, and quantum gravity in two
+  dimensions.
+\newblock {\em Phys. A}, 263(1-4):452--465, 1999.
+\newblock STATPHYS 20 (Paris, 1998).
+
+\bibitem[{Dup}99c]{1999PhRvL..82..880D}
+B.~{Duplantier}.
+\newblock {Two-dimensional copolymers and exact conformal multifractality}.
+\newblock {\em Phys. Rev. Lett.}, 82:880--883, 1999, arXiv:cond-mat/9812439.
+
+\bibitem[{Dup}00]{2000PhRvL..84.1363D}
+B.~{Duplantier}.
+\newblock {Conformally invariant fractals and potential theory}.
+\newblock {\em Phys. Rev. Lett.}, 84:1363--1367, 2000, arXiv:cond-mat/9908314.
+
+\bibitem[Dup04]{MR2112128}
+B.~Duplantier.
+\newblock Conformal fractal geometry \& boundary quantum gravity.
+\newblock In {\em Fractal geometry and applications: a jubilee of Beno\^\i t
+  Mandelbrot, Part 2}, volume~72 of {\em Proc. Sympos. Pure Math.}, pages
+  365--482. Amer. Math. Soc., Providence, RI, 2004, arXiv:math-ph/0303034.
+
+\bibitem[{Dup}06]{2006math.ph...8053D}
+B.~{Duplantier}.
+\newblock {Conformal random geometry}.
+\newblock In A.~Bovier, F.~Dunlop, F.~den Hollander, A.~van Enter, and
+  J.~Dalibard, editors, {\em Mathematical Statistical Physics (Les Houches
+  Summer School, Session LXXXIII, 2005)}, pages 101--217. Elsevier B.V.,
+  Amsterdam, 2006, arXiv:math-ph/0608053.
+
+\bibitem[{Dur}94]{1994NuPhB.426..203D}
+B.~{Durhuus}.
+\newblock {Multi-spin systems on a randomly triangulated surface}.
+\newblock {\em Nucl. Phys. B}, 426:203--222, 1994.
+
+\bibitem[DZ97]{DZ}
+A.~Dembo and O.~Zeitouni.
+\newblock {\em Large Deviations Techniques and Applications.}
+\newblock Springer, New York, 1997.
+\newblock Second edition.
+
+\bibitem[EB99]{Eynard-Bonnet}
+B.~{Eynard} and G.~{Bonnet}.
+\newblock {The {P}otts-$Q$ random matrix model: loop equations, critical
+  exponents, and rational case}.
+\newblock {\em Phys. Lett. B}, 463:273--279, 1999, arXiv:hep-th/9906130.
+
+\bibitem[EK95]{1995NuPhB.455..577E}
+B.~{Eynard} and C.~{Kristjansen}.
+\newblock {Exact solution of the $O(n)$ model on a random lattice}.
+\newblock {\em Nucl. Phys. B}, 455:577--618, 1995, arXiv:hep-th/9506193.
+
+\bibitem[EO07]{2007math.ph...2045E}
+B.~Eynard and N.~Orantin.
+\newblock {Invariants of algebraic curves and topological expansion.}
+\newblock {\em Commun. Number Theory Phys.}, 1(2):347--452, 2007.
+
+\bibitem[EO08]{2008JHEP...06..037E}
+B.~{Eynard} and N.~{Orantin}.
+\newblock {Topological expansion and boundary conditions}.
+\newblock {\em J. High Energy Phys.}, 6:37, 2008, arXiv:0710.0223.
+
+\bibitem[{Eyn}01]{Eynard2000}
+B.~{Eynard}.
+\newblock {Random matrices}.
+\newblock {\em Saclay Lectures in Theoretical Physics}, 2001.
+\newblock http://ipht.cea.fr/Docspht//search/article.php?IDA=257, unpublished.
+
+\bibitem[{Eyn}09]{2009JHEP...03..003E}
+B.~{Eynard}.
+\newblock {Large $N$ expansion of convergent matrix integrals, holomorphic
+  anomalies, and background independence}.
+\newblock {\em J. High Energy Phys.}, 3:3, 2009, arXiv:0802.1788.
+
+\bibitem[EZ92]{1992NuPhB.386..558E}
+B.~{Eynard} and J.~{Zinn-Justin}.
+\newblock {The $O(n)$ model on a random surface: critical points and
+  large-order behaviour}.
+\newblock {\em Nucl. Phys. B}, 386:558--591, 1992, arXiv:hep-th/9204082.
+
+\bibitem[FK92]{MR1139765}
+H.~M. Farkas and I.~Kra.
+\newblock {\em Riemann surfaces}, volume~71 of {\em Graduate Texts in
+  Mathematics}.
+\newblock Springer-Verlag, New York, second edition, 1992.
+
+\bibitem[FSS04]{flajolet2}
+P.~{Flajolet}, B.~{Salvy}, and G.~{Schaeffer}.
+\newblock {Airy phenomena and analytic combinatorics of connected graphs}.
+\newblock {\em Electron. J. Comb.}, 11(1):$\#$R34,1--30, 2004.
+
+\bibitem[FZZ00]{fateev-2000}
+V.~Fateev, A.~B. Zamolodchikov, and Al.~B. Zamolodchikov.
+\newblock Boundary {L}iouville field theory {I}. {B}oundary state and boundary
+  two-point function.
+\newblock 2000, arXiv:hep-th/0001012.
+\newblock Unpublished.
+
+\bibitem[GK89]{1989PhLB..220..200G}
+M.~{Gaudin} and I.~K. {Kostov}.
+\newblock {$O(n)$ model on a fluctuating planar lattice. Some exact results}.
+\newblock {\em Phys. Lett. B}, 220:200--206, 1989.
+
+\bibitem[GL91]{1991PhRvL..66.2051G}
+M.~{Goulian} and M.~{Li}.
+\newblock {Correlation functions in Liouville theory}.
+\newblock {\em Phys. Rev. Lett.}, 66:2051--2055, 1991.
+
+\bibitem[GM93]{Ginsparg-Moore}
+P.~{Ginsparg} and G.~{Moore}.
+\newblock Lectures on 2d gravity and 2d string theory ({TASI} 1992).
+\newblock In J.~{Harvey} and J.~{Polchinski}, editors, {\em Recent direction in
+  particle theory, Proceedings of the 1992 TASI}. World Scientific, Singapore,
+  1993.
+
+\bibitem[GWY03]{MR2131879}
+X.~Gu, Y.~Wang, and S.-T. Yau.
+\newblock Geometric compression using {R}iemann surface structure.
+\newblock {\em Commun. Inf. Syst.}, 3(3):171--182 (2004), 2003.
+
+\bibitem[GY02]{MR1958012}
+X.~Gu and S.-T. Yau.
+\newblock Computing conformal structures of surfaces.
+\newblock {\em Commun. Inf. Syst.}, 2(2):121--145, 2002.
+
+\bibitem[HK71]{MR0292433}
+R.~H{\o}egh-Krohn.
+\newblock A general class of quantum fields without cut-offs in two space-time
+  dimensions.
+\newblock {\em Commun. Math. Phys.}, 21:244--255, 1971.
+
+\bibitem[HMP10]{huperes}
+X.~Hu, J.~Miller, and Y.~Peres.
+\newblock {Thick points of the Gaussian free field.}
+\newblock {\em Ann. Probab.}, 38(2):896--926, 2010, arXiv:0902.3842.
+
+\bibitem[{Hos}01]{2001JHEP...11..044H}
+K.~{Hosomichi}.
+\newblock {Bulk-boundary propagator in Liouville theory on a disc}.
+\newblock {\em J. High Energy Phys.}, 11:44, 2001, arXiv:hep-th/0108093.
+
+\bibitem[JJ99]{1999PhLB..460..271J}
+W.~{Janke} and D.~A. {Johnston}.
+\newblock {The wrong kind of gravity}.
+\newblock {\em Phys. Lett. B}, 460:271--275, 1999.
+
+\bibitem[JM92]{1992PhLB..286..239J}
+S.~{Jain} and S.~D. {Mathur}.
+\newblock {World-sheet geometry and baby universes in 2D quantum gravity.}
+\newblock {\em Phys. Lett. B}, 286:239--246, 1992.
+
+\bibitem[JWGY05]{MR2165683}
+M.~Jin, Y.~Wang, X.~Gu, and S.-T. Yau.
+\newblock Optimal global conformal surface parameterization for visualization.
+\newblock {\em Commun. Inf. Syst.}, 4(2):117--134, 2005.
+
+\bibitem[{Kaz}86]{1986PhLA..119..140K}
+V.~A. {Kazakov}.
+\newblock {Ising model on a dynamical planar random lattice: Exact solution}.
+\newblock {\em Phys. Lett. A}, 119:140--144, 1986.
+
+\bibitem[KH95]{1995NuPhB.434..264K}
+I.~R. {Klebanov} and A.~{Hashimoto}.
+\newblock {Non-perturbative solution of matrix models modified by trace-squared
+  terms}.
+\newblock {\em Nucl. Phys. B}, 434:264--282, 1995.
+
+\bibitem[KH96]{1996NuPhS..45..135K}
+I.~R. {Klebanov} and A.~{Hashimoto}.
+\newblock {Wormholes, matrix models, and Liouville gravity}.
+\newblock {\em Nucl. Phys. B Proc. Suppl.}, 45:135--148, 1996.
+
+\bibitem[KK92]{1992NuPhB.386..520K}
+V.~A. {Kazakov} and I.~K. {Kostov}.
+\newblock {Loop gas model for open strings}.
+\newblock {\em Nucl. Phys. B}, 386:520--557, 1992.
+
+\bibitem[KKM85]{1985PhLB..157..295K}
+V.~A. {Kazakov}, I.~K. {Kostov}, and A.~A. {Migdal}.
+\newblock {Critical properties of randomly triangulated planar random
+  surfaces}.
+\newblock {\em Phys. Lett. B}, 157:295--300, 1985.
+
+\bibitem[{Kle}95]{1995PhRvD..51.1836K}
+I.~R. {Klebanov}.
+\newblock {Touching random surfaces and Liouville gravity}.
+\newblock {\em Phys. Rev. D}, 51:1836--1841, 1995.
+
+\bibitem[{Kor}92a]{1992PhLB..296..323K}
+G.~P. {Korchemsky}.
+\newblock {Loops in the curvature matrix model}.
+\newblock {\em Phys. Lett. B}, 296:323--334, 1992.
+
+\bibitem[{Kor}92b]{1992MPLA....7.3081K}
+G.~P. {Korchemsky}.
+\newblock {Matrix model perturbed by higher order curvature terms}.
+\newblock {\em Mod. Phys. Lett. A}, 7:3081--3100, 1992.
+
+\bibitem[{Kos}89a]{1989MPLA....4..217K}
+I.~K. {Kostov}.
+\newblock {$O(n)$ vector model on a planar random lattice: Spectrum of
+  anomalous dimensions}.
+\newblock {\em Mod. Phys. Lett. A}, 4:217--226, 1989.
+
+\bibitem[{Kos}89b]{1989NuPhB.326..583K}
+I.~K. {Kostov}.
+\newblock {The ADE face models on a fluctuating planar lattice}.
+\newblock {\em Nucl. Phys. B}, 326:583--612, 1989.
+
+\bibitem[Kos00]{MR1762323}
+I.~K. Kostov.
+\newblock Exact solution of the six-vertex model on a random lattice.
+\newblock {\em Nucl. Phys. B}, 575(3):513--534, 2000.
+
+\bibitem[{Kos}03]{2003NuPhB.658..397K}
+I.~K. {Kostov}.
+\newblock {Boundary correlators in 2D quantum gravity: Liouville versus
+  discrete approach}.
+\newblock {\em Nucl. Phys. B}, 658:397--416, 2003, arXiv:hep-th/0212194.
+
+\bibitem[{Kos}07]{2007JSMTE..08...23K}
+I.~K. {Kostov}.
+\newblock {Boundary loop models and 2D quantum gravity}.
+\newblock {\em J. Stat. Mech.}, 08:P08023, 2007, arXiv:hep-th/0703221.
+
+\bibitem[{Kos}09]{2008ExactMethods}
+I.~K. {Kostov}.
+\newblock {Boundary $O(n)$ models and 2D quantum gravity}.
+\newblock In S.~Ouvry, J.~Jacobsen, V.~Pasquier, D.~Serban, and L.~Cugliandolo,
+  editors, {\em Exact methods in low-dimensional statistical physics and
+  quantum theory (Les Houches Summer School, Session LXXXIX, 2008)}. Oxford
+  University Press, Great Clarendon Street, 2009.
+
+\bibitem[KPS04]{MR2057108}
+I.~K. Kostov, B.~Ponsot, and D.~Serban.
+\newblock Boundary {L}iouville theory and 2{D} quantum gravity.
+\newblock {\em Nucl. Phys. B}, 683:309--362, 2004.
+
+\bibitem[KPZ88]{MR947880}
+V.~G. Knizhnik, A.~M. Polyakov, and A.~B. Zamolodchikov.
+\newblock Fractal structure of {$2$}{D}-quantum gravity.
+\newblock {\em Mod. Phys. Lett. A}, 3:819--826, 1988.
+
+\bibitem[KS91]{MR1121940}
+I.~Karatzas and S.~E. Shreve.
+\newblock {\em Brownian motion and stochastic calculus}, volume 113 of {\em
+  Graduate Texts in Mathematics}.
+\newblock Springer-Verlag, New York, second edition, 1991.
+
+\bibitem[KZJ99]{MR1690386}
+V.~A. Kazakov and P.~Zinn-Justin.
+\newblock Two-matrix model with {$ABAB$} interaction.
+\newblock {\em Nuclear Phys. B}, 546(3):647--668, 1999.
+
+\bibitem[LG07]{MR2336042}
+J.-F. Le~Gall.
+\newblock The topological structure of scaling limits of large planar maps.
+\newblock {\em Invent. Math.}, 169:621--670, 2007.
+
+\bibitem[LG08]{2008LeGall}
+J.-F. Le~Gall.
+\newblock {Geodesics in large planar maps and the Brownian map}.
+\newblock 2008, arXiv:math.PR/08043012.
+\newblock To appear in Acta Math.
+
+\bibitem[LM09]{2009arXiv0907.3262L}
+J.-F. {Le Gall} and G.~{Miermont}.
+\newblock {Scaling limits of random planar maps with large faces}.
+\newblock 2009, arXiv:0907.3262.
+\newblock To appear in Ann. Probab.
+
+\bibitem[LSW01a]{MR2002m:60159a}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {I}. {H}alf-plane
+  exponents.
+\newblock {\em Acta Math.}, 187(2):237--273, 2001, arXiv:math.PR/9911084.
+
+\bibitem[LSW01b]{MR2002m:60159b}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {II}. {P}lane exponents.
+\newblock {\em Acta Math.}, 187(2):275--308, 2001, arXiv:math.PR/0003156.
+
+\bibitem[LSW02]{MR1899232}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {III}. {T}wo-sided
+  exponents.
+\newblock {\em Ann. Inst. H. Poincar\'e Probab. Statist.}, 38(1):109--123,
+  2002, arXiv:math.PR/0005294.
+
+\bibitem[LW99]{MR1742883}
+G.~F. Lawler and W.~Werner.
+\newblock Intersection exponents for planar {B}rownian motion.
+\newblock {\em Ann. Probab.}, 27(4):1601--1642, 1999.
+
+\bibitem[Mie08]{MR2399286}
+G.~Miermont.
+\newblock On the sphericity of scaling limits of random planar
+  quadrangulations.
+\newblock {\em Electron. Commun. Probab.}, 13:248--257, 2008.
+
+\bibitem[Mie09]{MR2571957}
+G.~Miermont.
+\newblock Tessellations of random maps of arbitrary genus.
+\newblock {\em Ann. Sci. \'Ec. Norm. Sup\'er. (4)}, 42(5):725--781, 2009.
+
+\bibitem[MM07]{MR2349571}
+J.-F. Marckert and G.~Miermont.
+\newblock Invariance principles for random bipartite planar maps.
+\newblock {\em Ann. Probab.}, 35(5):1642--1705, 2007.
+
+\bibitem[MSS91]{1991NuPhB.362..665M}
+G.~{Moore}, N.~{Seiberg}, and M.~{Staudacher}.
+\newblock {From loops to states in two-dimensional quantum gravity}.
+\newblock {\em Nucl. Phys. B}, 362:665--709, 1991.
+
+\bibitem[MW08]{MR2375600}
+G.~Miermont and M.~Weill.
+\newblock Radius and profile of random planar maps with faces of arbitrary
+  degrees.
+\newblock {\em Electron. J. Probab.}, 13:no. 4, 79--106, 2008.
+
+\bibitem[{Nak}04]{2004IJMPA..19.2771N}
+Y.~{Nakayama}.
+\newblock {Liouville Field Theory}.
+\newblock {\em Int. J. Mod. Phys. A}, 19:2771--2930, 2004.
+
+\bibitem[PM06]{MortersPeres}
+Y.~Peres and P.~M\"orters.
+\newblock {\em Brownian motion}.
+\newblock Unpublished draft, 2006.
+\newblock http://www.stat.berkeley.edu/~peres/bmbook.pdf.
+
+\bibitem[{Pol}]{2008arXiv0812.0183}
+A.~M. {Polyakov}.
+\newblock {From Quarks to Strings}.
+\newblock In A.~{Cappelli}, E.~{Castellani}, F.~{Colomo}, and P.~{Di Vecchia},
+  editors, {\em The Birth of String Theory.}, Cambridge. Cambridge University
+  Press, arXiv:0812.0183.
+\newblock To appear (November 2011).
+
+\bibitem[Pol81a]{MR623209}
+A.~M. Polyakov.
+\newblock Quantum geometry of bosonic strings.
+\newblock {\em Phys. Lett. B}, 103(3):207--210, 1981.
+
+\bibitem[Pol81b]{MR623210}
+A.~M. Polyakov.
+\newblock Quantum geometry of fermionic strings.
+\newblock {\em Phys. Lett. B}, 103(3):211--213, 1981.
+
+\bibitem[Pol87a]{MR1122810}
+A.~M. Polyakov.
+\newblock {\em Gauge fields and strings}.
+\newblock Harwood Academic Publishers, Chur, 1987.
+
+\bibitem[Pol87b]{Polyakov:1987zb}
+A.~M. Polyakov.
+\newblock {Quantum gravity in two-dimensions}.
+\newblock {\em Mod. Phys. Lett. A}, 2:893, 1987.
+
+\bibitem[Pol89]{MR1052937}
+A.~M. Polyakov.
+\newblock Two-dimensional quantum gravity. {S}uperconductivity at high {$T\sb
+  C$}.
+\newblock In {\em Fields, Strings and Critical Phenomena (Les Houches, Session
+  XLIX, 1988)}, pages 305--368. North-Holland, Amsterdam, 1989.
+
+\bibitem[PT02]{MR1877816}
+B.~Ponsot and J.~Teschner.
+\newblock Boundary {L}iouville field theory: boundary three-point function.
+\newblock {\em Nucl. Phys. B}, 622:309--327, 2002.
+
+\bibitem[RV08]{rhodes-2008}
+R.~Rhodes and V.~Vargas.
+\newblock {KPZ} formula for log-infinitely divisible multifractal random
+  measures, 2008, arXiv:math.PR/0807.1036.
+\newblock To appear in ESAIM P\&S.
+
+\bibitem[Sch98]{schaeffer1998}
+G.~Schaeffer.
+\newblock Conjugaison d'arbres et cartes combinatoires al\'eatoires.
+\newblock {\em PhD Thesis, Univ. Bordeaux I, Talence}, 1998.
+
+\bibitem[SD87]{1987PhRvL..58.2325S}
+H.~{Saleur} and B.~{Duplantier}.
+\newblock {Exact determination of the percolation hull exponent in two
+  dimensions}.
+\newblock {\em Phys. Rev. Lett.}, 58:2325--2328, 1987.
+
+\bibitem[{Sei}90]{1990PThPS.102..319S}
+N.~{Seiberg}.
+\newblock {Notes on quantum Liouville theory and quantum gravity}.
+\newblock {\em Progr. Theoret. Phys. Suppl.}, 102:319--349, 1990.
+
+\bibitem[She]{Zipper}
+Scott Sheffield.
+\newblock Conformal weldings of random surfaces: {S}{L}{E} and the quantum
+  gravity zipper.
+\newblock In preparation.
+
+\bibitem[She07]{MR2322706}
+S.~Sheffield.
+\newblock Gaussian free fields for mathematicians.
+\newblock {\em Probab. Th. Rel. Fields}, 139:521--541, 2007.
+
+\bibitem[Sim74]{BSimon}
+B.~Simon.
+\newblock {\em The $P\left( \Phi \right)_2$ Euclidean (quantum) field theory}.
+\newblock Princeton University Press, Princeton, 1974.
+
+\bibitem[SW01]{2001math......9120S}
+S.~{Smirnov} and W.~{Werner}.
+\newblock {Critical exponents for two-dimensional percolation}.
+\newblock {\em Math. Res. Lett.}, 2001, arXiv:math.PR/0109120.
+
+\bibitem[{Tak}93]{1993MPLA....8.3529T}
+L.~A. {Takhtajan}.
+\newblock {Liouville Theory: Quantum geometry of Riemann surfaces}.
+\newblock {\em Mod. Phys. Lett. A}, 8:3529--3535, 1993.
+
+\bibitem[{Tes}95]{1995PhLB..363...65T}
+J.~{Teschner}.
+\newblock {On the Liouville three-point function}.
+\newblock {\em Phys. Lett. B}, 363:65--70, 1995, arXiv:hep-th/9507109.
+
+\bibitem[Tes01]{MR1867860}
+J.~Teschner.
+\newblock Liouville theory revisited.
+\newblock {\em Class. Quant. Grav.}, 18:R153--R222, 2001.
+
+\bibitem[Tes07]{MR2354665}
+J.~Teschner.
+\newblock From {L}iouville theory to the quantum geometry of {R}iemann
+  surfaces.
+\newblock In {\em Prospects in mathematical physics}, volume 437 of {\em
+  Contemp. Math.}, pages 231--246. Amer. Math. Soc., Providence, RI, 2007.
+
+\bibitem[TT06]{2006CMaPh.268..135T}
+L.~A. {Takhtajan} and L.-P. {Teo}.
+\newblock {Quantum Liouville theory in the background field formalism I.
+  Compact Riemann surfaces}.
+\newblock {\em Commun. Math. Phys.}, 268:135--197, 2006, arXiv:hep-th/0508188.
+
+\bibitem[WGY05]{MR2165685}
+Y.~Wang, X.~Gu, and S.-T. Yau.
+\newblock Surface segmentation using global conformal structure.
+\newblock {\em Commun. Inf. Syst.}, 4(2):165--179, 2005.
+
+\bibitem[{Zam}04]{Zamolo2004}
+Al.~B. {Zamolodchikov}.
+\newblock {Higher equations of motion in Liouville field theory}.
+\newblock {\em Int. J. Mod. Phys. A}, 19:510--523, 2004.
+
+\bibitem[ZZ96]{1996NuPhB.477..577Z}
+A.~B. {Zamolodchikov} and Al.~B. {Zamolodchikov}.
+\newblock {Structure constants and conformal bootstrap in {L}iouville field
+  theory}.
+\newblock {\em Nucl. Phys. B}, 477:577--605, 1996, arXiv:hep-th/9506136.
+
+\end{thebibliography}
