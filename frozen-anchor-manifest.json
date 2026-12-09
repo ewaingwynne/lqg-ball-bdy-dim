@@ -1,0 +1,1420 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 240
+  },
+  "anchors": [
+    {
+      "id": "def.BallBdy.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L193-L195"
+      },
+      "contract": {
+        "id": "paper.BallBdy",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+      "export": "LQGBallBdyDim.ballBdy",
+      "split_policy": {
+        "source_group": "paper.BallBdy",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "013ce982ae2560a90d967bb2723eaeaf8acb8f0156719f47bce0bfb55bd8eb01",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+    },
+    {
+      "id": "def.EsssupP.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L199"
+      },
+      "contract": {
+        "id": "paper.EsssupP",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+      "export": "LQGBallBdyDim.esssupP",
+      "split_policy": {
+        "source_group": "paper.EsssupP",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "a6e7fa363b56815559e80f0571f75b30807b8c70b65c49892b64b0afbd732f0a",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+    },
+    {
+      "id": "def.GenBdySet.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L1050-L1060"
+      },
+      "contract": {
+        "id": "paper.GenBdySet",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Defs/GenBdySet.lean",
+      "export": "LQGBallBdyDim.genBdySet",
+      "split_policy": {
+        "source_group": "paper.GenBdySet",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "a8a47ef12ae8109a2f6d481ea3de886db98802dce77e3009b347c18fb66cffb7",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "97b0a189e30693d34f10d06528caee631d1e3c7eda43514a44e03cb61efb0bb5"
+    },
+    {
+      "id": "def.SupDistBall.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L314-L318"
+      },
+      "contract": {
+        "id": "paper.SupDistBall",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+      "export": "LQGBallBdyDim.supDistBall",
+      "split_policy": {
+        "source_group": "paper.SupDistBall",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "cc362f43df8c99d1a551f7dcaa89186951ef68aa338340ba399b48ed0d3c96a0",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+    },
+    {
+      "id": "def.MetricThickPts.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L314-L318"
+      },
+      "contract": {
+        "id": "paper.MetricThickPts",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+      "export": "LQGBallBdyDim.metricThickPts",
+      "split_policy": {
+        "source_group": "paper.MetricThickPts",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "8bc8466c8cda176ca33b85f8b51c3475493695b9fc15a7eee92b30cf42176d0c",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+    },
+    {
+      "id": "thm.hypotheses_satisfiable.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L423-L426"
+      },
+      "contract": {
+        "id": "paper.hypotheses_satisfiable",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/hypotheses_satisfiable.lean",
+      "export": "LQGBallBdyDim.hypotheses_satisfiable",
+      "split_policy": {
+        "source_group": "paper.hypotheses_satisfiable",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "16a4edfeda0032a5fc2482ca48856775b5da49df69dd68ebccb0916c5209341e",
+      "definition_closure": [],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.hypotheses_satisfiable",
+        "export": "LQGBallBdyDim.Internal.hypotheses_satisfiable"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "26ecaac51d2435fd8389003aaae002fef392d09e0bf635aa368d2732aaa86214",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_euclid.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_euclid",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_euclid.lean",
+      "export": "LQGBallBdyDim.thm_1_1_euclid",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "7c7ecc971dc8c061ff60fb3e521c5220441dca524fd977035209659845b57720",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_euclid"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "3b7a730c049b6cea15641b030e1faf4272a516cd5a22133e8662bec0742425b9",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_euclid_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_euclid_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_euclid_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_1_euclid_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "f653fb366d2ca9b72021240b0a6105c077c6534277b4ddffff4c2410fd1d3b2f",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_euclid_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "60a950f956ac9e2a2f007862b4b758176361e44bef47272b353c11b2a4260e9f",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_euclid_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_euclid_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_euclid_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_1_euclid_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "42126db212f6c4e5863456027d9464503b0b4b479a298044411bb84f9bdb1f75",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_euclid_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "cf104150b09d8d79bd188216069268dafa0147375c7b5a18a79ac46a7e738ee8",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_quantum.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_quantum",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_quantum.lean",
+      "export": "LQGBallBdyDim.thm_1_1_quantum",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "9bc0737f4e8ea91d5c6812f10d220dc02f4caeb17a2775af9c51bb0b7083b696",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_quantum"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "cc784f4abfd561a457e26b4247ba1c4f4fdc8ab0f2f190bfd8622a379031b2e1",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_quantum_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_quantum_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_quantum_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_1_quantum_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "fa75f58cbf9beecf7ff0e91cde74279c19053599dca8a2bce8d64d3b1ffec899",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_quantum_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "e291c0bc8991e02e4a1aa62e0663f2b31495c3d85448b11a320490f90f1ad640",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_quantum_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L203-L207"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_quantum_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_quantum_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_1_quantum_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "e7c875a5c2c5adb13ab926633658451d213021d5173e69cc9025e1b70306033d",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_quantum_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "42810db42944bdc196239a81780dee197ca7bc7e780d61d8b38fee96945befa2",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_1_sqrt83_of_dGamma.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L282-L283"
+      },
+      "contract": {
+        "id": "paper.thm_1_1_sqrt83_of_dGamma",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_1_sqrt83_of_dGamma.lean",
+      "export": "LQGBallBdyDim.thm_1_1_sqrt83_of_dGamma",
+      "split_policy": {
+        "source_group": "paper.thm_1_1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "0c4d4db1dcffb43ecd64153392ccd0b19fc975e804a6873e385a84bfc0bf81ce",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_sqrt83_of_dGamma",
+        "export": "LQGBallBdyDim.Internal.thm_1_1_sqrt83_of_dGamma"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "ceb14f73a3f894df7229cae3b8ca128f3d495bace126c8e1b17b6bffe82b760c",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_empty.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_empty",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_empty.lean",
+      "export": "LQGBallBdyDim.thm_1_2_empty",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "3fd867a5100a1e892076bea88b955f50c959bae6193cd2a3495bb0d20de192b3",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_empty",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_empty"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "3c6aa22f928a495cbf94b3c6c8065a1db15b60758ae694535b99444269adf367",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_both.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_both",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_both.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_both",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "ba1a15f6465a94a06838f198b658f3ea7d025bf4db071033de5d154498fb509b",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "87a9bb96bc2103a2e771a2bca9c2aa7e84233cf89706dbef37e8d5037d1487f9",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_both_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_both_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_both_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_both_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "c68217b9e2aedeac5c84236b1e878a4e722c0f63ee853113d92774162ab0e088",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "e50bcc86e56312400ee1e2a3067b0d38060f06140faf3e4225222c25b8395309",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_both_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_both_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_both_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_both_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "87f5bd8c60b81566e89868cf64059b16d972a617ad164c348a9a2c6db604979e",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "49909762040f418548d21bd6065134861f3fd20cfd763b552bef6f9063c6838e",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_metric.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_metric",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_metric.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_metric",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "224dbb892a2fbed1edefda7cd844ec6d720576bfb823b40ee387d9f4c6f6a4f4",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "1b30371928944b536c9fecea56f19366aef125e4af95248a2ca1758ef35f51c8",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_metric_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_metric_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_metric_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_metric_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "3050113dcdb295b3c5c14a5d443e79496656bc08e4c54f90f72da5fdd1fb23db",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "54022b6453f8e87c32aaf736b3285ed7dffd1e1131a80080669493a98c15cdfa",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_euclid_metric_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_euclid_metric_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_metric_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_2_euclid_metric_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "840aedfd3f94bd1e750221ce7e1798d61a5c4cc4efbf17ff321ccbc75050df1b",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "c38ad9f6b91fb1d36ac0f7ea7fd9af1b70a2236959a97cb5848dab7fce71db5e",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_both.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_both",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_both.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_both",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "d039c668c3f186553a54fcdec41ae406c6c2357fe265ec25e444a626b7636717",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "bc2d0c75789c0c95ef34c3ff027e0550af0f4bbad47e507efe35122a9d3dada7",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_both_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_both_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_both_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_both_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "1490245b6aa8afbaed50f3f8638af5971638d8ded7e3fdfe361b399a87369564",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "0db2b92eeb520710777510b151272f4f38bd552e4a727f09a12723b3b662b83d",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_both_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_both_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_both_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_both_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "029e6bea7cb25be424d47229059184a9d554ab20a2ee8aa5d7e3cdd019830cc4",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "4a4ddfdeb2843e0fe30fcda69bb973ce7fdbbcdc0cfb18d75d52a2f1a30bdfa7",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_metric.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_metric",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_metric.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_metric",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "fe3384673fe42e3d4ae0cac9c6d51e7725757d5d8fa0f41a0ff16985c8f553e6",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/EsssupP.lean",
+          "sha256": "40b5ed1aecda156e0fc0db09b5cfdf9b335a5b7cdda5108b07f552ce7fbc291c"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "d85120a82cdb4a541cb282116e99ea0b332c20ef0d5bd43cac3632dda56ecf58",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_metric_ae_le.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_metric_ae_le",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_metric_ae_le.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_metric_ae_le",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "506ac1fc01661640d3d68b78eb9fc2b3bb10dd342d80e43546ba432736ad1136",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric_ae_le",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric_ae_le"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "d3b55604b839cc9fb599f0027cfb881651b34e8f18d1a58798f58ab2c62c625a",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_2_quantum_metric_lower.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L327-L340"
+      },
+      "contract": {
+        "id": "paper.thm_1_2_quantum_metric_lower",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_metric_lower.lean",
+      "export": "LQGBallBdyDim.thm_1_2_quantum_metric_lower",
+      "split_policy": {
+        "source_group": "paper.thm_1_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "932545fe3ffcd425713a584b725e26a3d29317f349250120603f47e0dd42706d",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric_lower",
+        "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric_lower"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "7c86d67eb47fe68f5abcc299fe6cb19a7ff81b327d19634322312d9611a098f6",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_5.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L423-L426"
+      },
+      "contract": {
+        "id": "paper.thm_1_5",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_1_5.lean",
+      "export": "LQGBallBdyDim.thm_1_5",
+      "split_policy": {
+        "source_group": "paper.thm_1_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "a2d275125c2f7e4586426aee9566731241dd282348155c4078f36dd3a713f342",
+      "definition_closure": [],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_1_5",
+        "export": "LQGBallBdyDim.Internal.thm_1_5"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "9102643bad22020b33e3368708208e64fbec2459dce99b0d7ab06749db50f726",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_2_9_alpha.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L1027-L1070"
+      },
+      "contract": {
+        "id": "paper.thm_2_9_alpha",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_2_9_alpha.lean",
+      "export": "LQGBallBdyDim.thm_2_9_alpha",
+      "split_policy": {
+        "source_group": "paper.thm_2_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "aa906c182abce3a01bf49ceda8d5b966fee0ce159dc49ccf37dc05fbb7e63d08",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/GenBdySet.lean",
+          "sha256": "97b0a189e30693d34f10d06528caee631d1e3c7eda43514a44e03cb61efb0bb5"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/MetricThickPts.lean",
+          "sha256": "6beeafd632aa6b3ab12dde8eb6f45b196524a1c89f57d9e5857d228dda95b1c8"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_2_9_alpha",
+        "export": "LQGBallBdyDim.Internal.thm_2_9_alpha"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "5a2a41d1a0b50e66725425704dfd03f80c337676264b3ec67b43d5d48f69cc32",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_2_9_full.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L1027-L1070"
+      },
+      "contract": {
+        "id": "paper.thm_2_9_full",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_2_9_full.lean",
+      "export": "LQGBallBdyDim.thm_2_9_full",
+      "split_policy": {
+        "source_group": "paper.thm_2_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "47f3e74312ec9e08f3ad686eec8c0cb90211c7c4315c6e3fecb40cc700323120",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/BallBdy.lean",
+          "sha256": "34ee50d1ed1d1e80b4f90aa58e1a5287fb91f0b5fb9952b5dca6f5b1565ee55a"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/GenBdySet.lean",
+          "sha256": "97b0a189e30693d34f10d06528caee631d1e3c7eda43514a44e03cb61efb0bb5"
+        },
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_2_9_full",
+        "export": "LQGBallBdyDim.Internal.thm_2_9_full"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "aef7936166806cc5a526dd03bb50339d4152b9cae67a34c11a1135912b3c65db",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_2_9_hyp_satisfiable.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L1027-L1050"
+      },
+      "contract": {
+        "id": "paper.thm_2_9_hyp_satisfiable",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/thm_2_9_hyp_satisfiable.lean",
+      "export": "LQGBallBdyDim.thm_2_9_hyp_satisfiable",
+      "split_policy": {
+        "source_group": "paper.thm_2_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "31ae22435bea17d8b518240b92df52ba96576a970940d831dbff5e3602e4bfc0",
+      "definition_closure": [
+        {
+          "path": "LQGBallBdyDim/Frozen/Defs/SupDistBall.lean",
+          "sha256": "9d613cac0a3031c2b7e30ffbcdbee0833097c65529e41667e0498e4d79fe74eb"
+        }
+      ],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.thm_2_9_hyp_satisfiable",
+        "export": "LQGBallBdyDim.Internal.thm_2_9_hyp_satisfiable"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "a6e4a21131b2afe236ad67abfeff1d144f2cf5a921a30b04bbb6eba864a27504",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.xi_gamma_mem_interval.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-09",
+        "approval_ref": "review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:9c4c30d2dedd2f849ee449e7d19159265b8c940ace2ed89ff45921d5effd3490",
+        "range": "paper.txt:L346-L352"
+      },
+      "contract": {
+        "id": "paper.xi_gamma_mem_interval",
+        "version": "1"
+      },
+      "path": "LQGBallBdyDim/Frozen/Anchors/xi_gamma_mem_interval.lean",
+      "export": "LQGBallBdyDim.xi_gamma_mem_interval",
+      "split_policy": {
+        "source_group": "paper.xi_gamma_mem_interval",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+      },
+      "abi_sha256": "de031d37b291bbedc207e02965404808de931c7ebf2b5569c5f263e1ad24c355",
+      "definition_closure": [],
+      "implementation": {
+        "module": "LQGBallBdyDim.Internal.Anchors.xi_gamma_mem_interval",
+        "export": "LQGBallBdyDim.Internal.xi_gamma_mem_interval"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "8599d42086c29b723c89da5791c81aa49418f4625b46bcfd10b9a1a55614197c",
+      "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}

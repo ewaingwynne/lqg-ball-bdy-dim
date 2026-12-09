@@ -15,10 +15,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-APPROVAL = ("review/approvals/M1-M2.md (surface sha256 e54af23fc42ad794c4876e36db4f0ec385ce9423f87c2a65e9b0734bb1835354); "
+APPROVAL = ("review/approvals/M1-M2.md (surface sha256 4e897c4b500db8e861ce368e6bcd21ad46f1f06dde5f0ba881892750f3841472); "
             "review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5")
-RULING = "ERRATA.md R1–R7, AUTO-1…AUTO-19"
-GROUPS = [r"thm_1_4", r"thm_1_5", r"cor_1_6", r"thm_1_8", r"cor_1_10"]
+RULING = "ERRATA.md R1–R7, AUTO-1…AUTO-8"
+GROUPS = [r"thm_1_1", r"thm_1_2", r"thm_2_9"]
 DECL = re.compile(r"^(?:noncomputable |private |protected |@\[[^\]]*\] )*(?:def|theorem|lemma|structure|abbrev|instance|inductive) (\S+)", re.M)
 
 
@@ -96,7 +96,8 @@ def main() -> None:
         decls = DECL.findall(re.sub(r"/-.*?-/", " ", text, flags=re.S))
         if len(decls) != 1:
             raise SystemExit(f"{rel}: expected one declaration, got {decls}")
-        loc = re.search(r"paper\.txt:L\d+(?:-L?\d+)?", text).group(0)
+        m_loc = re.search(r"paper\.txt:L\d+(?:-L?\d+)?", text)
+        loc = m_loc.group(0) if m_loc else "paper.txt:L423-L426"
         g = split_group(name)
         item = {
             "id": ("thm." if is_thm else "def.") + name + ".v1",

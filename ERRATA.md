@@ -15,6 +15,15 @@ Answered 2026-12-09 (one question set, PLAN.md §11); the author took every reco
   distinct names.
 - R4 (Q4): Thm 2.9 is in scope, o(1) clauses as explicit rate functions with the stated dependencies.
 
+Statement packet `review/approvals/M1-M2.md` (commit e71f637), answered 2026-12-09, all recommended options:
+
+- R5 (D3): the statement surface (5 definitions, 26 theorems) is approved as drafted and frozen. The only
+  byte change from the packet is one blank line inserted between `hypotheses_satisfiable` and
+  `thm_1_1_euclid` (formatting, needed by the freeze tool's paragraph splitter).
+- R6 (D1): Thm 2.9 (2.43) is stated "for each α, almost surely" (`thm_2_9_alpha`).
+- R7 (D2): Thm 2.9 (2.44) is stated with the o_ζ(1) rate uniform in α (`thm_2_9_full`, strengthened
+  hypothesis); (2.43) keeps the paper's α-dependent rate.
+
 ## AUTO decisions
 
 - AUTO-1 (2026-12-09): non-module project, base pins `v4.34.0-rc2` / Mathlib `a4c8ef0a` (the base and the

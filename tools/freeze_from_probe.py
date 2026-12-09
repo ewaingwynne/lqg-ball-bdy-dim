@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NS = "LQGBallBdyDim"
-BANNER = ("/-\nKPZ formulas for the Liouville quantum gravity metric (Gwynne–Pfeffer, arXiv:1905.11790):\n"
+BANNER = ("/-\nThe dimension of the boundary of a Liouville quantum gravity metric ball (Gwynne, arXiv:1909.08588):\n"
           "a Lean formalization.\n-/\n")
 DECL = re.compile(r"^(def|theorem|structure|abbrev|instance|inductive) (\S+)")
 
