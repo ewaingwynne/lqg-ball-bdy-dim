@@ -1,4 +1,4 @@
-import LQGBallBdyDim.Internal.Sec4.HarmPart
+import LQGBallBdyDim.Internal.Sec4.HarmExt
 import LQGBallBdyDim.Internal.Sec4.MetricConds
 
 /-!
@@ -71,23 +71,7 @@ theorem measurableSet_cond9In (z : ℂ) (j : ℕ) : MeasurableSet (cond9In p z j
 theorem measurableSet_cond9 (z : ℂ) (j : ℕ) : MeasurableSet (cond9 p z j) :=
   (measurableSet_cond9Out p z j).inter (measurableSet_cond9In p z j)
 
-/-! ### Continuous extensions of the harmonic parts -/
-
-/-- a function as an element of `C(ℂ, ℝ)` if continuous, `0` otherwise -/
-def extOf (F : ℂ → ℝ) : C(ℂ, ℝ) := by
-  classical
-  exact if h : Continuous F then ⟨F, h⟩ else 0
-
-/-- extension of a function `G`, nice on the closed annulus `r₁ ≤ |u - z| ≤ r₂`, to `ℂ`: radial retraction
-onto the closed annulus and a linear cutoff at the inner radius (so the result is continuous at `z`) -/
-def extRad (G : ℂ → ℝ) (z : ℂ) (r₁ r₂ : ℝ) (u : ℂ) : ℝ :=
-  min 1 (‖u - z‖ / r₁) * G (z + ((max r₁ (min r₂ ‖u - z‖) / ‖u - z‖ : ℝ) : ℂ) * (u - z))
-
-/-- continuous extension of `𝔥^{out}_{z,·}` from `A_{a,m}` (`m < b`) -/
-def harmOutExt (f : DistC) (z : ℂ) (a b m : ℝ) : C(ℂ, ℝ) := extOf (extRad (harmOut f z a b) z a m)
-
-/-- continuous extension of `𝔥^{in}` from `A_{m,b}` (`a < m`) -/
-def harmInExt (f : DistC) (z : ℂ) (a b m : ℝ) : C(ℂ, ℝ) := extOf (extRad (harmIn f z a b) z m b)
+/-! ### The fields `h^{out}`, `h^{in}` (continuous extensions `harmOutExt`, `harmInExt` of `HarmExt.lean`) -/
 
 /-- the field `h^{out}_{z,j} = h - h_{ε_j}(z) - 𝔥^{out}_{z,j}` (on `A_{ε_j/3,ε_j/2}`; extended continuously
 elsewhere) -/
@@ -113,6 +97,18 @@ def Hin (z : ℂ) (j : ℕ) : Set DistC :=
   {f | ∀ r ∈ ratRadii (epsJ j / 2) (epsJ j),
     |circleAvg f r z - circleAvg f (epsJ j) z -
       (circleAvg f (epsJ j / 3) z - circleAvg f (epsJ j) z) * (Real.log (epsJ j / r) / Real.log 3)| ≤ p.A}
+
+theorem measurable_neg_ext {X : Type*} [MeasurableSpace X] {F : X → C(ℂ, ℝ)} (hF : Measurable F) :
+    Measurable fun x => -F x :=
+  ContinuousMap.measurable_iff_eval.2 fun u => (ContinuousMap.measurable_iff_eval.1 hF u).neg
+
+theorem measurable_fieldOut (z : ℂ) (j : ℕ) : Measurable (fieldOut z j) :=
+  measurable_addFun.comp ((measurable_centerAt (epsJ j) z).prodMk
+    (measurable_neg_ext (measurable_harmOutExt z _ _ _)))
+
+theorem measurable_fieldIn (z : ℂ) (j : ℕ) : Measurable (fieldIn z j) :=
+  measurable_addFun.comp ((measurable_centerAt (epsJ j) z).prodMk
+    (measurable_neg_ext (measurable_harmInExt z _ _ _)))
 
 theorem measurableSet_Hout_avg (z : ℂ) (j : ℕ) :
     MeasurableSet {f : DistC | ∀ r ∈ ratRadii (epsJ j / 3) (epsJ j / 2),

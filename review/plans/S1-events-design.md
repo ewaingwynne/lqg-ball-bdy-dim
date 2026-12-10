@@ -62,3 +62,18 @@ Lemma43Metric (conds 3,4,6 locality), Lemma43 (`lemma_4_3_of_rest`: conditional 
 Not done: locality of cond 7 / Lemma 4.4, locality of conds 8/9 (needs radial continuity of Fourier
 modes), Lemmas 4.5 and 4.6, measurability of harmOutExt/harmInExt and hence BorelOnLen for Hout/Hin/Enm/En
 (metric part; circle parts done).
+
+## Follow-up run (after S1 commit 6cadabb)
+
+Landed: `HarmExt.lean` (harmOutExt/harmInExt redefined as `limUnder` in `C(ℂ,ℝ)` of continuous partial-sum
+extensions `partOut`/`partIn`, with `dirVec`/`clampR`; measurable; agree with `harmOut`/`harmIn` on the annulus
+whenever the series converges in `C(ℂ,ℝ)`), `EventsMeas.lean` (`BorelOnGood`, `goodSet`, Hout/Hin/Ezj/Enm/En are
+Borel on `goodSet`), `Lemma43Ball.lean` (cond 7 is measurable w.r.t. the field on the ball `B_{ε_{j-1}/3}` for any
+measurable `c7`).
+
+Blocking facts for the remainder:
+* conds 8, 9 (and Lemma 4.6, 4.5) need the a.s. radial continuity (L² suffices) of the Fourier modes
+  `circlePair f z r (cos kθ / sin kθ)`; no analogue of `exists_isCircleAvgVersion` exists for modes, and the
+  base machinery (`CircleAvgAffine/Cov/Var/Limit`, ~2600 lines) is specific to radial bumps.
+* cond 7 in the annulus (Lemma 4.4) is not provable for the sandwich set `cond7 lo hi L` of G3: `lo`, `hi` are built
+  from Gaussian majorants of interior pairings and are not boundary-determined.
