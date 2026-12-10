@@ -555,7 +555,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_empty",
         "export": "LQGBallBdyDim.Internal.thm_1_2_empty"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "3c6aa22f928a495cbf94b3c6c8065a1db15b60758ae694535b99444269adf367",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -661,7 +661,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "e50bcc86e56312400ee1e2a3067b0d38060f06140faf3e4225222c25b8395309",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -818,7 +818,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "54022b6453f8e87c32aaf736b3285ed7dffd1e1131a80080669493a98c15cdfa",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -975,7 +975,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "0db2b92eeb520710777510b151272f4f38bd552e4a727f09a12723b3b662b83d",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1132,7 +1132,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "d3b55604b839cc9fb599f0027cfb881651b34e8f18d1a58798f58ab2c62c625a",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {

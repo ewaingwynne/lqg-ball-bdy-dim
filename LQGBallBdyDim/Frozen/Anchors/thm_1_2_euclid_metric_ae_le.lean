@@ -31,7 +31,7 @@ theorem thm_1_2_euclid_metric_ae_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {
     (hα : α ∈ Icc (xiGamma γ - Real.sqrt (4 - 2 * xiGamma γ * Q γ + xiGamma γ ^ 2)) (xiGamma γ + Real.sqrt (4 - 2 * xiGamma γ * Q γ + xiGamma γ ^ 2))) :
     ∀ᵐ ω ∂P, dimH (ballBdy (D (h ω)) s ∩ metricThickPts γ (D (h ω)) α) ≤ ENNReal.ofReal (2 - xiGamma γ * (Q γ - α) - α ^ 2 / 2) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_2_euclid_metric_ae_le hγ0 hγ2 hD P hh hs hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

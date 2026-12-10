@@ -3,7 +3,7 @@
 Phase: M4 (proofs), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`. Dependency graph
 `DEPGRAPH.md` (428 nodes, 498 coverage items, all REVIEWED; all linter gates pass): tag `depgraph-v1`.
 
-DRAFT_ANCHORS: 21 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
+DRAFT_ANCHORS: 16 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
 SEALED_THIS_TURN: 3
@@ -23,18 +23,18 @@ SEALED_THIS_TURN: 3
 | `thm_1_1_quantum_ae_le` | theorem | PROVED | paper.txt:L203-L207 | AU-2 ACCEPT |
 | `thm_1_1_quantum_lower` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
 | `thm_1_1_sqrt83_of_dGamma` | theorem | DRAFT_SORRY | paper.txt:L282-L283 | – |
-| `thm_1_2_empty` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
+| `thm_1_2_empty` | theorem | SEALED | paper.txt:L327-L340 | AU-3 pending |
 | `thm_1_2_euclid_both` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
-| `thm_1_2_euclid_both_ae_le` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
+| `thm_1_2_euclid_both_ae_le` | theorem | SEALED | paper.txt:L327-L340 | AU-3 pending |
 | `thm_1_2_euclid_both_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_2_euclid_metric` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
-| `thm_1_2_euclid_metric_ae_le` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
+| `thm_1_2_euclid_metric_ae_le` | theorem | SEALED | paper.txt:L327-L340 | AU-3 pending |
 | `thm_1_2_euclid_metric_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_2_quantum_both` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
-| `thm_1_2_quantum_both_ae_le` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
+| `thm_1_2_quantum_both_ae_le` | theorem | SEALED | paper.txt:L327-L340 | AU-3 pending |
 | `thm_1_2_quantum_both_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_2_quantum_metric` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
-| `thm_1_2_quantum_metric_ae_le` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
+| `thm_1_2_quantum_metric_ae_le` | theorem | SEALED | paper.txt:L327-L340 | AU-3 pending |
 | `thm_1_2_quantum_metric_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_5` | theorem | PROVED | paper.txt:L423-L426 | AU-1 ACCEPT |
 | `thm_2_9_alpha` | theorem | DRAFT_SORRY | paper.txt:L1027-L1070 | – |
