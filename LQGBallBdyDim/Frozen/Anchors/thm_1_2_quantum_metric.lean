@@ -33,7 +33,7 @@ theorem thm_1_2_quantum_metric {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : D
     esssupP P (fun ω => LQGMetricKPZ.dimQ (D (h ω)) (ballBdy (D (h ω)) s ∩ metricThickPts γ (D (h ω)) α)) =
       ENNReal.ofReal ((2 - α ^ 2 / 2) / (xiGamma γ * (Q γ - α)) - 1) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_2_quantum_metric hγ0 hγ2 hD P hh hs hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

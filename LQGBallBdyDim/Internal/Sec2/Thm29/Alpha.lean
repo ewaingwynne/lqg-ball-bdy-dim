@@ -68,13 +68,13 @@ theorem thm29_alpha {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Co
           (xiGamma γ * (Q γ - α))) := (ENNReal.ofReal_div_of_pos hb).symm
       _ = _ := by rw [e]
   · have hemp : ∀ᵐ ω ∂P, ballBdy (D (h ω)) s ∩ metricThickPts γ (D (h ω)) α = ∅ := by
-      have hall : ∀ᵐ ω ∂P, ∀ n : ℕ, metricThickPts γ (D (h ω)) α ∩ annV n = ∅ := by
+      have hall : ∀ᵐ ω ∂P, ∀ n : ℕ, metricThickPts γ (D (h ω)) α ∩ upperAnnV n = ∅ := by
         rw [ae_all_iff]; intro n
         exact ae_metricThickPts_inter_annV_empty hγ0 hγ2 hD P hh (by simpa using hα) n
       filter_upwards [hall] with ω hω
       refine Set.eq_empty_iff_forall_notMem.2 fun z ⟨hzB, hzT⟩ => ?_
       obtain ⟨n, hn⟩ := mem_iUnion.1 ((ballBdy_eq_iUnion hs (D := D (h ω))) ▸ hzB)
-      have : z ∈ metricThickPts γ (D (h ω)) α ∩ annV n := ⟨hzT, hn.2⟩
+      have : z ∈ metricThickPts γ (D (h ω)) α ∩ upperAnnV n := ⟨hzT, hn.2⟩
       rw [hω n] at this
       exact this
     filter_upwards [hemp] with ω hω

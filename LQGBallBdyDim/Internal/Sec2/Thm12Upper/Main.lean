@@ -35,13 +35,13 @@ theorem thm12_empty {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Co
     exact hα ((mem_Icc_iff_expC_nonneg hγ0 hγ2 α).2 (not_lt.1 hcon))
   by_cases h2 : -2 ≤ α ∧ α ≤ 2
   · exact ae_ballBdy_inter_metricThick_empty hγ0 hγ2 hD P hh hs h2.2 h2.1 hc
-  · have hall : ∀ᵐ ω ∂P, ∀ n : ℕ, metricThickPts γ (D (h ω)) α ∩ annV n = ∅ := by
+  · have hall : ∀ᵐ ω ∂P, ∀ n : ℕ, metricThickPts γ (D (h ω)) α ∩ upperAnnV n = ∅ := by
       rw [ae_all_iff]; intro n
       exact ae_metricThickPts_inter_annV_empty hγ0 hγ2 hD P hh h2 n
     filter_upwards [hall] with ω hω
     refine Set.eq_empty_iff_forall_notMem.2 fun z ⟨hzB, hzT⟩ => ?_
     obtain ⟨n, hn⟩ := mem_iUnion.1 ((ballBdy_eq_iUnion hs (D := D (h ω))) ▸ hzB)
-    have : z ∈ metricThickPts γ (D (h ω)) α ∩ annV n := ⟨hzT, hn.2⟩
+    have : z ∈ metricThickPts γ (D (h ω)) α ∩ upperAnnV n := ⟨hzT, hn.2⟩
     rw [hω n] at this
     exact this
 

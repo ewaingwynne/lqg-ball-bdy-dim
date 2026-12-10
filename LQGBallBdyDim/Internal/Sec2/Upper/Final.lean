@@ -27,7 +27,7 @@ open scoped ENNReal
 namespace LQGBallBdyDim
 
 /-- The annular region `V_n = {1/(n+1) < |z| < n+1}`. -/
-def annV (n : ℕ) : Set ℂ := {z | 1 / ((n : ℝ) + 1) < ‖z‖ ∧ ‖z‖ < (n : ℝ) + 1}
+def upperAnnV (n : ℕ) : Set ℂ := {z | 1 / ((n : ℝ) + 1) < ‖z‖ ∧ ‖z‖ < (n : ℝ) + 1}
 
 /-- The compact annulus `K_n = {1/(2(n+1)) ≤ |z| ≤ n+2}` (contains the `δ_n`-neighbourhood of `V_n`). -/
 def annK (n : ℕ) : Set ℂ := {z | 1 / (2 * ((n : ℝ) + 1)) ≤ ‖z‖ ∧ ‖z‖ ≤ (n : ℝ) + 2}
@@ -45,11 +45,11 @@ theorem zero_notMem_annK (n : ℕ) : (0 : ℂ) ∉ annK n := by
   have : 0 < 1 / (2 * ((n : ℝ) + 1)) := by positivity
   linarith
 
-theorem annV_subset_closedBall (n : ℕ) : annV n ⊆ closedBall (0 : ℂ) ((n : ℝ) + 1) := by
+theorem annV_subset_closedBall (n : ℕ) : upperAnnV n ⊆ closedBall (0 : ℂ) ((n : ℝ) + 1) := by
   intro z hz
   simpa using hz.2.le
 
-theorem annV_nbhd (n : ℕ) : ∀ y ∈ annV n, ∀ z : ℂ,
+theorem annV_nbhd (n : ℕ) : ∀ y ∈ upperAnnV n, ∀ z : ℂ,
     dist y z < min (1 / (2 * ((n : ℝ) + 1))) 1 → z ∈ annK n := by
   intro y hy z hz
   have h1 : dist y z < 1 / (2 * ((n : ℝ) + 1)) := hz.trans_le (min_le_left _ _)
@@ -66,7 +66,7 @@ theorem annV_nbhd (n : ℕ) : ∀ y ∈ annV n, ∀ z : ℂ,
   · linarith [hy.2]
 
 theorem ballBdy_eq_iUnion {D : ContMetric} {s : ℝ} (hs : 0 < s) :
-    ballBdy D s = ⋃ n : ℕ, (ballBdy D s ∩ annV n) := by
+    ballBdy D s = ⋃ n : ℕ, (ballBdy D s ∩ upperAnnV n) := by
   refine Set.Subset.antisymm (fun w hw => ?_) (Set.iUnion_subset fun n => Set.inter_subset_left)
   have hw0 : w ≠ 0 := by
     intro h0
@@ -91,11 +91,11 @@ theorem upper_euclid {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → C
     ∀ᵐ ω ∂P, dimH (ballBdy (D (h ω)) s) ≤
       ENNReal.ofReal (2 - xiGamma γ * Q γ + xiGamma γ ^ 2 / 2) := by
   set c : ℝ := 2 - xiGamma γ * Q γ + xiGamma γ ^ 2 / 2 with hc
-  have hall : ∀ᵐ ω ∂P, ∀ (n m : ℕ), dimH (ballBdy (D (h ω)) s ∩ annV n) ≤
+  have hall : ∀ᵐ ω ∂P, ∀ (n m : ℕ), dimH (ballBdy (D (h ω)) s ∩ upperAnnV n) ≤
       ENNReal.ofReal (c + 1 / ((m : ℝ) + 1)) := by
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro m
-    exact ae_dimH_ballBdy_inter_le_add hγ0 hγ2 hD P hh s (V := annV n) (K := annK n)
+    exact ae_dimH_ballBdy_inter_le_add hγ0 hγ2 hD P hh s (V := upperAnnV n) (K := annK n)
       (R := (n : ℝ) + 1) (δ := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annV_subset_closedBall n) (lt_min (by positivity) one_pos) (annV_nbhd n)
       (κ := 1 / ((m : ℝ) + 1)) (by positivity)
@@ -119,12 +119,12 @@ theorem upper_quantum {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → 
   have hξ : 0 < xiGamma γ := Params.xi_pos hγ0
   have hQg : 0 < (Q γ - γ) / xiGamma γ := div_pos (Params.Q_sub_gamma_pos hγ0 hγ2) hξ
   set τ : ℝ := (Q γ - γ) / xiGamma γ with hτ
-  have hall : ∀ᵐ ω ∂P, ∀ (n m : ℕ), LQGMetricKPZ.dimQ (D (h ω)) (ballBdy (D (h ω)) s ∩ annV n) ≤
+  have hall : ∀ᵐ ω ∂P, ∀ (n m : ℕ), LQGMetricKPZ.dimQ (D (h ω)) (ballBdy (D (h ω)) s ∩ upperAnnV n) ≤
       ENNReal.ofReal (dGamma γ - 1 + τ / ((m : ℝ) + 1)) := by
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro m
     have hm : 0 < τ / ((m : ℝ) + 1) := by positivity
-    refine ae_dimQ_ballBdy_inter_le hγ0 hγ2 hD P hh s (V := annV n) (K := annK n)
+    refine ae_dimQ_ballBdy_inter_le hγ0 hγ2 hD P hh s (V := upperAnnV n) (K := annK n)
       (R := (n : ℝ) + 1) (δ := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annV_subset_closedBall n) (lt_min (by positivity) one_pos) (annV_nbhd n)
       (p := dGamma γ - 1 + τ / ((m : ℝ) + 1)) (by linarith) ?_

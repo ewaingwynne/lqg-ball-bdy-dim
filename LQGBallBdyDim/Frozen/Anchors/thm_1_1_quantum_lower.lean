@@ -31,7 +31,7 @@ theorem thm_1_1_quantum_lower {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : Di
     ∃ E : Set Ω, MeasurableSet E ∧ 0 < P E ∧
       ∀ ω ∈ E, ENNReal.ofReal Δ ≤ LQGMetricKPZ.dimQ (D (h ω)) (ballBdy (D (h ω)) s) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_1_quantum_lower hγ0 hγ2 hD P hh hs hΔ
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

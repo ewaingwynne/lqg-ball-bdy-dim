@@ -34,7 +34,7 @@ theorem thm_1_2_euclid_both {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : Dist
     esssupP P (fun ω => dimH (ballBdy (D (h ω)) s ∩ LQGMetricKPZ.thickPts (fun ε z => H ε z ω) α ∩ metricThickPts γ (D (h ω)) α)) =
       ENNReal.ofReal (2 - xiGamma γ * (Q γ - α) - α ^ 2 / 2) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_2_euclid_both hγ0 hγ2 hD P hh hs hH hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -238,7 +238,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid",
         "export": "LQGBallBdyDim.Internal.thm_1_1_euclid"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "3b7a730c049b6cea15641b030e1faf4272a516cd5a22133e8662bec0742425b9",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -324,7 +324,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_1_euclid_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "cf104150b09d8d79bd188216069268dafa0147375c7b5a18a79ac46a7e738ee8",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -371,7 +371,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum",
         "export": "LQGBallBdyDim.Internal.thm_1_1_quantum"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "cc784f4abfd561a457e26b4247ba1c4f4fdc8ab0f2f190bfd8622a379031b2e1",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -457,7 +457,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_1_quantum_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "42810db42944bdc196239a81780dee197ca7bc7e780d61d8b38fee96945befa2",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -504,7 +504,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_sqrt83_of_dGamma",
         "export": "LQGBallBdyDim.Internal.thm_1_1_sqrt83_of_dGamma"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "ceb14f73a3f894df7229cae3b8ca128f3d495bace126c8e1b17b6bffe82b760c",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -610,7 +610,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "87a9bb96bc2103a2e771a2bca9c2aa7e84233cf89706dbef37e8d5037d1487f9",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -712,7 +712,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_both_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_both_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "49909762040f418548d21bd6065134861f3fd20cfd763b552bef6f9063c6838e",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -767,7 +767,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "1b30371928944b536c9fecea56f19366aef125e4af95248a2ca1758ef35f51c8",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -869,7 +869,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_euclid_metric_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_2_euclid_metric_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "c38ad9f6b91fb1d36ac0f7ea7fd9af1b70a2236959a97cb5848dab7fce71db5e",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -924,7 +924,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "bc2d0c75789c0c95ef34c3ff027e0550af0f4bbad47e507efe35122a9d3dada7",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1026,7 +1026,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_both_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_both_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "4a4ddfdeb2843e0fe30fcda69bb973ce7fdbbcdc0cfb18d75d52a2f1a30bdfa7",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1081,7 +1081,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "d85120a82cdb4a541cb282116e99ea0b332c20ef0d5bd43cac3632dda56ecf58",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1183,7 +1183,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_2_quantum_metric_lower",
         "export": "LQGBallBdyDim.Internal.thm_1_2_quantum_metric_lower"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "7c86d67eb47fe68f5abcc299fe6cb19a7ff81b327d19634322312d9611a098f6",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {

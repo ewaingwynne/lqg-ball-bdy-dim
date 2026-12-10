@@ -78,9 +78,9 @@ theorem ae_metricThickPts_inter_annV_empty {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ
     (hD : IsStrongLQGMetric γ Dm) {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω)
     [IsProbabilityMeasure P] {h : Ω → DistC} (hh : IsNormalizedWPGFF h P) {α : ℝ}
     (hα : ¬ (-2 ≤ α ∧ α ≤ 2)) (n : ℕ) :
-    ∀ᵐ ω ∂P, metricThickPts γ (Dm (h ω)) α ∩ annV n = ∅ := by
+    ∀ᵐ ω ∂P, metricThickPts γ (Dm (h ω)) α ∩ upperAnnV n = ∅ := by
   have hξ := Params.xi_pos hγ0
-  have hbd : Bornology.IsBounded (annV n) :=
+  have hbd : Bornology.IsBounded (upperAnnV n) :=
     (Metric.isBounded_closedBall (x := (0 : ℂ)) (r := (n : ℝ) + 1)).subset (annV_subset_closedBall n)
   rcases not_and_or.1 hα with hlow | hhigh
   · -- α < -2

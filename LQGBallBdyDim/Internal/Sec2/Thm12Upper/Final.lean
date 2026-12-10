@@ -4,7 +4,7 @@ import LQGBallBdyDim.Internal.Sec2.Thm12Upper.Interval
 # Theorem 1.2, upper bound for `∂𝓑_s ∩ T̂^α`, and the emptiness statement
 
 Gwynne, arXiv:1909.08588, "Proof of Theorem 1.2, upper bound" (paper.txt:L949-L1010), Step 1 reductions:
-`∂𝓑_s ⊆ ⋃_n V_n` (`annV`), `T̂^α ⊆ ⋃_p T̂^α_ζ(1/(p+1))` for each `ζ`, countable stability of `dim_H`, and
+`∂𝓑_s ⊆ ⋃_n V_n` (`upperAnnV`), `T̂^α ⊆ ⋃_p T̂^α_ζ(1/(p+1))` for each `ζ`, countable stability of `dim_H`, and
 `ζ_j = η_j = 1/(j+1) → 0`.  For `α ∈ [-2, 2]`:
 
 * `ae_dimH_ballBdy_inter_metricThick_le`: if `0 ≤ c(α)` then a.s. `dim_H(∂𝓑_s ∩ T̂^α) ≤ c(α)`;
@@ -35,7 +35,7 @@ theorem tendsto_rateZeta_seq (γ : ℝ) :
 
 theorem subset_iUnion_band {γ : ℝ} {D : ContMetric} {s : ℝ} (hs : 0 < s) {α ζ : ℝ} (hζ : 0 < ζ) :
     ballBdy D s ∩ metricThickPts γ D α ⊆
-      ⋃ n : ℕ, ⋃ p : ℕ, (ballBdy D s ∩ thickBand γ D α ζ (1 / ((p : ℝ) + 1)) ∩ annV n) := by
+      ⋃ n : ℕ, ⋃ p : ℕ, (ballBdy D s ∩ thickBand γ D α ζ (1 / ((p : ℝ) + 1)) ∩ upperAnnV n) := by
   rintro z ⟨hzB, hzT⟩
   have h1 := ballBdy_eq_iUnion hs (D := D)
   have h2 := subset_iUnion_thickBand (γ := γ) (D := D) (α := α) hζ hzT
@@ -50,13 +50,13 @@ theorem ae_dimH_ballBdy_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : 
     ∀ᵐ ω ∂P, dimH (ballBdy (Dm (h ω)) s ∩ metricThickPts γ (Dm (h ω)) α) ≤
       ENNReal.ofReal (expC γ α) := by
   have hall : ∀ᵐ ω ∂P, ∀ n j p : ℕ, dimH (ballBdy (Dm (h ω)) s ∩
-      thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ annV n) ≤
+      thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n) ≤
       ENNReal.ofReal (expC γ α + rateZeta γ (1 / ((j : ℝ) + 1)) + 3 * (1 / ((j : ℝ) + 1))) := by
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro j
     rw [ae_all_iff]; intro p
     have hj : 0 < 1 / ((j : ℝ) + 1) := by positivity
-    exact ae_dimH_band_le hγ0 hγ2 hD P hh s (V := annV n) (K := annK n) (R := (n : ℝ) + 1)
+    exact ae_dimH_band_le hγ0 hγ2 hD P hh s (V := upperAnnV n) (K := annK n) (R := (n : ℝ) + 1)
       (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annV_subset_closedBall n) (lt_min (by positivity) one_pos) (annV_nbhd n)
       hα2 hα2' hj hj (by positivity) (by linarith [rateZeta_pos hγ0 hj])
@@ -74,7 +74,7 @@ theorem ae_dimH_ballBdy_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : 
   have hj : 0 < 1 / ((j : ℝ) + 1) := by positivity
   calc dimH (ballBdy (Dm (h ω)) s ∩ metricThickPts γ (Dm (h ω)) α)
       ≤ dimH (⋃ n : ℕ, ⋃ p : ℕ, (ballBdy (Dm (h ω)) s ∩
-          thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ annV n)) :=
+          thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n)) :=
         dimH_mono (subset_iUnion_band hs hj)
     _ ≤ _ := by
         rw [dimH_iUnion]
@@ -96,10 +96,10 @@ theorem ae_ballBdy_inter_metricThick_empty {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ
   obtain ⟨j, hj⟩ := (hlim.eventually (gt_mem_nhds (show (0 : ℝ) < -expC γ α by linarith))).exists
   have hj0 : 0 < 1 / ((j : ℝ) + 1) := by positivity
   have hall : ∀ᵐ ω ∂P, ∀ n p : ℕ, ballBdy (Dm (h ω)) s ∩
-      thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ annV n = ∅ := by
+      thickBand γ (Dm (h ω)) α (1 / ((j : ℝ) + 1)) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n = ∅ := by
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro p
-    exact ae_band_empty hγ0 hγ2 hD P hh s (V := annV n) (K := annK n) (R := (n : ℝ) + 1)
+    exact ae_band_empty hγ0 hγ2 hD P hh s (V := upperAnnV n) (K := annK n) (R := (n : ℝ) + 1)
       (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annV_subset_closedBall n) (lt_min (by positivity) one_pos) (annV_nbhd n)
       hα2 hα2' hj0 hj0 (by positivity) (by linarith)

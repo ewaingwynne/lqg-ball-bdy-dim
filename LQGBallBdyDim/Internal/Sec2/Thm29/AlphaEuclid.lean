@@ -104,7 +104,7 @@ theorem ae_dimH_gen_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ <
       linarith
     linarith
   have hall : ∀ᵐ ω ∂P, ∀ (i n k p : ℕ), dimH (genLevel (D (h ω)) s F (h ω) k ∩
-      thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ annV n) ≤
+      thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n) ≤
       ENNReal.ofReal (max 0 (L - rζ (2 * ζs i) + ζs i + 3 * ηs i)) := by
     rw [ae_all_iff]; intro i
     rw [ae_all_iff]; intro n
@@ -114,7 +114,7 @@ theorem ae_dimH_gen_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ <
       (zero_notMem_closure_bigV n)
     obtain ⟨U, hU, h0U, -, ε₀, hε₀, hAE⟩ := h2 (bigV n) (isOpen_bigV n) (isBounded_bigV n)
       (zero_notMem_closure_bigV n)
-    have := ae_dimH_genband_le hγ0 hγ2 hD hh F hFm s (V := bigV n) (K := annK n) (Vr := annV n)
+    have := ae_dimH_genband_le hγ0 hγ2 hD hh F hFm s (V := bigV n) (K := annK n) (Vr := upperAnnV n)
       (R := (n : ℝ) + 1) (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annK_subset_bigV n) (annV_subset_closedBall n)
       (lt_min (by positivity) one_pos) (annV_nbhd n) (α := α) (c := α ^ 2 / 2 + q α + rζ (2 * ζs i))
@@ -126,7 +126,7 @@ theorem ae_dimH_gen_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ <
   filter_upwards [hall] with ω hω
   have hsub : ∀ i : ℕ, genBdySet (D (h ω)) s F (h ω) ∩ metricThickPts γ (D (h ω)) α ⊆
       ⋃ n : ℕ, ⋃ k : ℕ, ⋃ p : ℕ, (genLevel (D (h ω)) s F (h ω) k ∩
-        thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ annV n) := by
+        thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n) := by
     intro i z ⟨hzG, hzT⟩
     obtain ⟨k, hk⟩ := mem_iUnion.1 (genBdySet_subset_iUnion _ _ _ _ hzG)
     have h1 := ballBdy_eq_iUnion hs (D := D (h ω))
@@ -137,7 +137,7 @@ theorem ae_dimH_gen_inter_metricThick_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ <
   refine ge_of_tendsto' hlim fun i => ?_
   calc dimH (genBdySet (D (h ω)) s F (h ω) ∩ metricThickPts γ (D (h ω)) α)
       ≤ dimH (⋃ n : ℕ, ⋃ k : ℕ, ⋃ p : ℕ, (genLevel (D (h ω)) s F (h ω) k ∩
-        thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ annV n)) := dimH_mono (hsub i)
+        thickBand γ (D (h ω)) α (ζs i) (1 / ((p : ℝ) + 1)) ∩ upperAnnV n)) := dimH_mono (hsub i)
     _ ≤ _ := by
         rw [dimH_iUnion]
         refine iSup_le fun n => ?_

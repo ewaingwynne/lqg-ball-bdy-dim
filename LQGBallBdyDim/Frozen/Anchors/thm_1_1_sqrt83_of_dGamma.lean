@@ -31,7 +31,7 @@ theorem thm_1_1_sqrt83_of_dGamma (hd : dGamma (Real.sqrt (8 / 3)) = 4) {D : Dist
     esssupP P (fun ω => dimH (ballBdy (D (h ω)) s)) = ENNReal.ofReal (5 / 4) ∧
       esssupP P (fun ω => LQGMetricKPZ.dimQ (D (h ω)) (ballBdy (D (h ω)) s)) = 3 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_1_sqrt83_of_dGamma hd hD P hh hs
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -120,13 +120,13 @@ theorem thm29_full {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Con
       (zero_notMem_closure_bigV n)
     exact ⟨U, hU, h0U, ε₀, hε₀, hAE⟩
   -- Euclidean part
-  have hEuc : ∀ᵐ ω ∂P, ∀ (i n k : ℕ), dimH (genLevel (D (h ω)) s F (h ω) k ∩ annV n) ≤
+  have hEuc : ∀ᵐ ω ∂P, ∀ (i n k : ℕ), dimH (genLevel (D (h ω)) s F (h ω) k ∩ upperAnnV n) ≤
       ENNReal.ofReal (max 0 (M₁ - rζ (2 * ζs i) + ζs i + 3 * ηs i)) := by
     rw [ae_all_iff]; intro i
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro k
     obtain ⟨h1V, h2V⟩ := hdata i n
-    exact ae_dimH_genLevel_le hγ0 hγ2 hD hh F hFm q rζ s (V := bigV n) (K := annK n) (Vr := annV n)
+    exact ae_dimH_genLevel_le hγ0 hγ2 hD hh F hFm q rζ s (V := bigV n) (K := annK n) (Vr := upperAnnV n)
       (R := (n : ℝ) + 1) (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity) (isCompact_annK n)
       (zero_notMem_annK n) (annK_subset_bigV n) (annV_subset_closedBall n)
       (lt_min (by positivity) one_pos) (annV_nbhd n) (hζ0 i) (hη0 i) h1V h2V hM₁le k
@@ -134,14 +134,14 @@ theorem thm29_full {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Con
   set τs : ℕ → ℝ := fun i => 1 / ((i : ℝ) + 1) with hτs
   have hτ0 : ∀ i, 0 < τs i := fun i => by positivity
   have hQua : ∀ᵐ ω ∂P, ∀ (i n k : ℕ), LQGMetricKPZ.dimQ (D (h ω))
-      (genLevel (D (h ω)) s F (h ω) k ∩ annV n) ≤ ENNReal.ofReal (max 0 M₂ + τs i) := by
+      (genLevel (D (h ω)) s F (h ω) k ∩ upperAnnV n) ≤ ENNReal.ofReal (max 0 M₂ + τs i) := by
     rw [ae_all_iff]; intro i
     rw [ae_all_iff]; intro n
     rw [ae_all_iff]; intro k
     obtain ⟨h1V, h2V⟩ := hdata i n
     have hp : 0 < max 0 M₂ + τs i := by have := hτ0 i; have := le_max_left 0 M₂; linarith
     refine ae_dimQ_genLevel_le hγ0 hγ2 hD hh F hFm q rζ hrζ s (V := bigV n) (K := annK n)
-      (Vr := annV n) (R := (n : ℝ) + 1) (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity)
+      (Vr := upperAnnV n) (R := (n : ℝ) + 1) (δV := min (1 / (2 * ((n : ℝ) + 1))) 1) (by positivity)
       (isCompact_annK n) (zero_notMem_annK n) (annK_subset_bigV n) (annV_subset_closedBall n)
       (lt_min (by positivity) one_pos) (annV_nbhd n) ?_ ?_ hp (hτ0 i) ?_ k
     · intro ζ hζ α hα
@@ -164,7 +164,7 @@ theorem thm29_full {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Con
       nlinarith
   filter_upwards [hEuc, hQua] with ω hE hQ'
   have hsub : genBdySet (D (h ω)) s F (h ω) ⊆
-      ⋃ n : ℕ, ⋃ k : ℕ, (genLevel (D (h ω)) s F (h ω) k ∩ annV n) := by
+      ⋃ n : ℕ, ⋃ k : ℕ, (genLevel (D (h ω)) s F (h ω) k ∩ upperAnnV n) := by
     intro z hzG
     obtain ⟨k, hk⟩ := mem_iUnion.1 (genBdySet_subset_iUnion _ _ _ _ hzG)
     obtain ⟨n, hn⟩ := mem_iUnion.1 ((ballBdy_eq_iUnion hs (D := D (h ω))) ▸
