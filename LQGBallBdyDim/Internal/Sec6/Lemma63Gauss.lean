@@ -112,9 +112,14 @@ theorem avgSup_integrable (hh : IsWholePlaneGFF h P) (hH : IsCircleAvgVersion h 
   norm_num
 
 
-theorem avgSup_exp_lintegral_lt_top [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P)
+/-- explicit constant of the exponential moment of `avgSup` (depends on `a, c` only) -/
+def avgSupConst (a c : ℝ) : ℝ≥0∞ :=
+  tailConst (Real.exp (c * (20 * √5 * √(2 / a) * √2)))
+    (Real.exp (2 * c * (20 * √5 * √(2 / a) * √2) + 2 * c ^ 2 * (√(2 / a)) ^ 2)) 2 1
+
+theorem avgSup_exp_lintegral_le [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P)
     (hH : IsCircleAvgVersion h P H) {a : ℝ} (ha0 : 0 < a) (ha1 : a ≤ 1) {c : ℝ} (hc : 0 < c) :
-    ∫⁻ ω, ENNReal.ofReal (Real.exp (c * avgSup H a ω)) ∂P < ∞ := by
+    ∫⁻ ω, ENNReal.ofReal (Real.exp (c * avgSup H a ω)) ∂P ≤ avgSupConst a c := by
   have : Nonempty (Icc a 1) := ⟨⟨1, ha1, le_rfl⟩⟩
   obtain ⟨hint, hM⟩ := avgSup_integrable hh hH ha0 ha1
   set M : ℝ := 20 * √5 * √(2 / a) * √2 with hMdef
@@ -124,11 +129,11 @@ theorem avgSup_exp_lintegral_lt_top [IsProbabilityMeasure P] (hh : IsWholePlaneG
   have hmeas : AEMeasurable (fun ω => ENNReal.ofReal (Real.exp (c * avgSup H a ω))) P :=
     ENNReal.measurable_ofReal.comp_aemeasurable
       (Real.measurable_exp.comp_aemeasurable (hint.aemeasurable.const_mul c))
-  have key := lintegral_rpow_lt_top_of_tail (P := P) (X := fun ω => ENNReal.ofReal
+  have key := lintegral_rpow_le_tailConst (P := P) (X := fun ω => ENNReal.ofReal
     (Real.exp (c * avgSup H a ω))) hmeas (t₁ := Real.exp (c * M))
     (K := Real.exp (2 * c * M + 2 * c ^ 2 * σ ^ 2)) (β := 2) (η := 1) (Real.exp_pos _)
     (Real.exp_pos _).le one_pos one_lt_two ?_
-  · simpa using key
+  · simpa [avgSupConst, hMdef, hσ] using key
   intro t ht
   have ht0 : 0 < t := lt_of_lt_of_le (Real.exp_pos _) ht
   have hlog : c * M ≤ Real.log t := by
@@ -161,5 +166,13 @@ theorem avgSup_exp_lintegral_lt_top [IsProbabilityMeasure P] (hh : IsWholePlaneG
     rw [div_le_iff₀ (by positivity)]
     nlinarith
   nlinarith
+
+theorem avgSupConst_lt_top {a : ℝ} (c : ℝ) (ha0 : 0 < a) (hc : 0 < c) : avgSupConst a c < ∞ :=
+  tailConst_lt_top (Real.exp_pos _) one_pos one_lt_two
+
+theorem avgSup_exp_lintegral_lt_top [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P)
+    (hH : IsCircleAvgVersion h P H) {a : ℝ} (ha0 : 0 < a) (ha1 : a ≤ 1) {c : ℝ} (hc : 0 < c) :
+    ∫⁻ ω, ENNReal.ofReal (Real.exp (c * avgSup H a ω)) ∂P < ∞ :=
+  lt_of_le_of_lt (avgSup_exp_lintegral_le hh hH ha0 ha1 hc) (avgSupConst_lt_top c ha0 hc)
 
 end LQGBallBdyDim

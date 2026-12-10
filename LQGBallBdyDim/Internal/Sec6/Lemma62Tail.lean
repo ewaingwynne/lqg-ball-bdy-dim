@@ -21,12 +21,17 @@ open scoped ENNReal
 
 namespace LQGBallBdyDim
 
+/-- the explicit moment constant of a polynomial tail bound -/
+def tailConst (t₁ K β η : ℝ) : ℝ≥0∞ :=
+  ENNReal.ofReal η * ((∫⁻ t in Ioc 0 t₁, ENNReal.ofReal (t ^ (η - 1))) +
+    ∫⁻ t in Ioi t₁, ENNReal.ofReal (K * t ^ (η - 1 - β)))
+
 /-- A polynomial tail bound `P[t < X] ≤ K t^{-β}` for large `t` gives a finite `η`-th moment, `η < β`. -/
-theorem lintegral_rpow_lt_top_of_tail {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
+theorem lintegral_rpow_le_tailConst {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     [IsProbabilityMeasure P] {X : Ω → ℝ≥0∞} (hX : AEMeasurable X P) {t₁ K β η : ℝ}
     (ht₁ : 0 < t₁) (hK : 0 ≤ K) (hη : 0 < η) (hηβ : η < β)
     (htail : ∀ t : ℝ, t₁ ≤ t → P {ω | ENNReal.ofReal t < X ω} ≤ ENNReal.ofReal (K * t ^ (-β))) :
-    ∫⁻ ω, X ω ^ η ∂P < ∞ := by
+    ∫⁻ ω, X ω ^ η ∂P ≤ tailConst t₁ K β η := by
   have hβ : 0 < β := hη.trans hηβ
   -- X is a.s. finite
   have hfin : ∀ᵐ ω ∂P, X ω < ∞ := by
@@ -54,7 +59,8 @@ theorem lintegral_rpow_lt_top_of_tail {Ω : Type*} [MeasurableSpace Ω] {P : Mea
     simp only [hf]
     rw [← ENNReal.ofReal_rpow_of_nonneg ENNReal.toReal_nonneg hη.le, ENNReal.ofReal_toReal hω.ne]
   rw [hcongr, lintegral_rpow_eq_lintegral_meas_lt_mul P hf0 hfm hη]
-  refine ENNReal.mul_lt_top ENNReal.ofReal_lt_top ?_
+  unfold tailConst
+  refine mul_le_mul' le_rfl ?_
   have hsub : ∀ t : ℝ, 0 < t → P {ω | t < f ω} ≤ P {ω | ENNReal.ofReal t < X ω} := by
     intro t ht
     refine measure_mono fun ω hω => ?_
@@ -63,34 +69,41 @@ theorem lintegral_rpow_lt_top_of_tail {Ω : Type*} [MeasurableSpace Ω] {P : Mea
     · rw [hx]; exact ENNReal.ofReal_lt_top
     · exact (ENNReal.ofReal_lt_iff_lt_toReal ht.le hx).2 hω
   rw [← Ioc_union_Ioi_eq_Ioi ht₁.le, lintegral_union measurableSet_Ioi (Set.disjoint_left.2 fun x hx hx' => absurd hx.2 (not_le.2 hx'))]
-  refine ENNReal.add_lt_top.2 ⟨?_, ?_⟩
-  · calc ∫⁻ t in Ioc 0 t₁, P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
-        ≤ ∫⁻ t in Ioc 0 t₁, ENNReal.ofReal (t ^ (η - 1)) := by
-          refine setLIntegral_mono' measurableSet_Ioc fun t ht => ?_
-          calc P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
-              ≤ 1 * ENNReal.ofReal (t ^ (η - 1)) := by gcongr; exact prob_le_one
-            _ = _ := one_mul _
-      _ < ∞ := by
-          have hint : IntegrableOn (fun t : ℝ => t ^ (η - 1)) (Ioc 0 t₁) := by
-            have := intervalIntegral.intervalIntegrable_rpow' (a := 0) (b := t₁) (r := η - 1)
-              (by linarith)
-            exact (intervalIntegrable_iff_integrableOn_Ioc_of_le ht₁.le).1 this
-          exact hint.lintegral_lt_top
-  · calc ∫⁻ t in Ioi t₁, P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
-        ≤ ∫⁻ t in Ioi t₁, ENNReal.ofReal (K * t ^ (η - 1 - β)) := by
-          refine setLIntegral_mono' measurableSet_Ioi fun t ht => ?_
-          have ht0 : 0 < t := lt_trans ht₁ ht
-          calc P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
-              ≤ ENNReal.ofReal (K * t ^ (-β)) * ENNReal.ofReal (t ^ (η - 1)) := by
-                gcongr
-                exact (hsub t ht0).trans (htail t (le_of_lt ht))
-            _ = ENNReal.ofReal (K * t ^ (η - 1 - β)) := by
-                rw [← ENNReal.ofReal_mul (by positivity)]
-                congr 1
-                rw [mul_assoc, ← Real.rpow_add ht0]; congr 2; ring
-      _ < ∞ := by
-          have hint : IntegrableOn (fun t : ℝ => K * t ^ (η - 1 - β)) (Ioi t₁) :=
-            (_root_.integrableOn_Ioi_rpow_of_lt (by linarith) ht₁).const_mul K
-          exact hint.lintegral_lt_top
+  refine add_le_add ?_ ?_
+  · refine setLIntegral_mono' measurableSet_Ioc fun t ht => ?_
+    calc P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
+        ≤ 1 * ENNReal.ofReal (t ^ (η - 1)) := by gcongr; exact prob_le_one
+      _ = _ := one_mul _
+  · refine setLIntegral_mono' measurableSet_Ioi fun t ht => ?_
+    have ht0 : 0 < t := lt_trans ht₁ ht
+    calc P {ω | t < f ω} * ENNReal.ofReal (t ^ (η - 1))
+        ≤ ENNReal.ofReal (K * t ^ (-β)) * ENNReal.ofReal (t ^ (η - 1)) := by
+          gcongr
+          exact (hsub t ht0).trans (htail t (le_of_lt ht))
+      _ = ENNReal.ofReal (K * t ^ (η - 1 - β)) := by
+          rw [← ENNReal.ofReal_mul (by positivity)]
+          congr 1
+          rw [mul_assoc, ← Real.rpow_add ht0]; congr 2; ring
+
+theorem tailConst_lt_top {t₁ K β η : ℝ} (ht₁ : 0 < t₁) (hη : 0 < η) (hηβ : η < β) :
+    tailConst t₁ K β η < ∞ := by
+  unfold tailConst
+  refine ENNReal.mul_lt_top ENNReal.ofReal_lt_top (ENNReal.add_lt_top.2 ⟨?_, ?_⟩)
+  · have hint : IntegrableOn (fun t : ℝ => t ^ (η - 1)) (Ioc 0 t₁) := by
+      have := intervalIntegral.intervalIntegrable_rpow' (a := 0) (b := t₁) (r := η - 1)
+        (by linarith)
+      exact (intervalIntegrable_iff_integrableOn_Ioc_of_le ht₁.le).1 this
+    exact hint.lintegral_lt_top
+  · have hint : IntegrableOn (fun t : ℝ => K * t ^ (η - 1 - β)) (Ioi t₁) :=
+      (_root_.integrableOn_Ioi_rpow_of_lt (by linarith) ht₁).const_mul K
+    exact hint.lintegral_lt_top
+
+/-- A polynomial tail bound `P[t < X] ≤ K t^{-β}` for large `t` gives a finite `η`-th moment, `η < β`. -/
+theorem lintegral_rpow_lt_top_of_tail {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
+    [IsProbabilityMeasure P] {X : Ω → ℝ≥0∞} (hX : AEMeasurable X P) {t₁ K β η : ℝ}
+    (ht₁ : 0 < t₁) (hK : 0 ≤ K) (hη : 0 < η) (hηβ : η < β)
+    (htail : ∀ t : ℝ, t₁ ≤ t → P {ω | ENNReal.ofReal t < X ω} ≤ ENNReal.ofReal (K * t ^ (-β))) :
+    ∫⁻ ω, X ω ^ η ∂P < ∞ :=
+  lt_of_le_of_lt (lintegral_rpow_le_tailConst hX ht₁ hK hη hηβ htail) (tailConst_lt_top ht₁ hη hηβ)
 
 end LQGBallBdyDim

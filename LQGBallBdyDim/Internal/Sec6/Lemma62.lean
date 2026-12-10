@@ -71,14 +71,15 @@ theorem internalDiam_le_of_chainHyp {D : ContMetric} {a ε χ : ℝ} (ha0 : 0 < 
   refine iSup₂_le fun u hu => iSup₂_le fun v hv => ?_
   exact internal_le_of_chainHyp ha0 ha1 hε hε4 hχ0 hχ1 hE hu hv
 
-theorem lemma_6_2 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+theorem lemma_6_2_unif {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
     (hD : IsStrongLQGMetric γ Dm) :
-    ∃ η : ℝ, 0 < η ∧ ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
-      {h : Ω → DistC}, IsNormalizedWPGFF h P → ∀ a : ℝ, 0 < a → a < 1 →
+    ∃ η : ℝ, 0 < η ∧ ∀ a : ℝ, 0 < a → a < 1 → ∃ M : ℝ≥0∞, M < ∞ ∧
+      ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+      {h : Ω → DistC}, IsNormalizedWPGFF h P →
       AEMeasurable (fun ω => Blueprint.internalDiam (Dm (h ω))
         (Blueprint.annulus 0 a 1 : Set ℂ) (Blueprint.annulus 0 a 1 : Set ℂ)) P ∧
       ∫⁻ ω, (Blueprint.internalDiam (Dm (h ω))
-        (Blueprint.annulus 0 a 1 : Set ℂ) (Blueprint.annulus 0 a 1 : Set ℂ)) ^ η ∂P < ∞ := by
+        (Blueprint.annulus 0 a 1 : Set ℂ) (Blueprint.annulus 0 a 1 : Set ℂ)) ^ η ∂P ≤ M := by
   have hξQ := Params.xi_mul_Q_sub_two_pos hγ0 hγ2
   set χ : ℝ := min (1 / 2) (xiGamma γ * (Q γ - 2) / 2) with hχ
   have hχ0 : 0 < χ := lt_min (by norm_num) (by linarith)
@@ -92,9 +93,7 @@ theorem lemma_6_2 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → Con
   set β : ℝ := p / (1 - χ) with hβ
   have hβ0 : 0 < β := div_pos hp h1χ
   refine ⟨β / 2, by positivity, ?_⟩
-  intro Ω _ P _ h hh a ha0 ha1
-  have hAm := aemeasurable_internalDiam hγ0 hγ2 hD P hh (Blueprint.annulus 0 a 1).isOpen
-  refine ⟨hAm, ?_⟩
+  intro a ha0 ha1
   set K0 : ℝ := 9 + 2 * cχ χ with hK0
   have hK0pos : 0 < K0 := by have := cχ_nonneg hχ0; rw [hK0]; linarith
   set ε₁ : ℝ := min (ε₀ / 2) ((1 - a) / 4) with hε₁
@@ -103,7 +102,11 @@ theorem lemma_6_2 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → Con
   have hε₁b : ε₁ ≤ ε₀ / 2 := min_le_left _ _
   set t₁ : ℝ := K0 * ε₁ ^ (χ - 1) with ht₁
   have ht₁0 : 0 < t₁ := by positivity
-  refine lintegral_rpow_lt_top_of_tail hAm (t₁ := t₁) (K := |C| * ε₁ ^ p * t₁ ^ β) (β := β)
+  refine ⟨tailConst t₁ (|C| * ε₁ ^ p * t₁ ^ β) β (β / 2), tailConst_lt_top ht₁0 (by positivity) (by linarith), ?_⟩
+  intro Ω _ P _ h hh
+  have hAm := aemeasurable_internalDiam hγ0 hγ2 hD P hh (Blueprint.annulus 0 a 1).isOpen
+  refine ⟨hAm, ?_⟩
+  refine lintegral_rpow_le_tailConst hAm (t₁ := t₁) (K := |C| * ε₁ ^ p * t₁ ^ β) (β := β)
     ht₁0 (by positivity) (by positivity) (by linarith) ?_
   intro t ht
   have ht0 : 0 < t := lt_of_lt_of_le ht₁0 ht
@@ -159,5 +162,19 @@ theorem lemma_6_2 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → Con
     calc C * (ε₁ ^ p * t₁ ^ β * t ^ (-β)) ≤ |C| * (ε₁ ^ p * t₁ ^ β * t ^ (-β)) :=
           mul_le_mul_of_nonneg_right (le_abs_self C) (by positivity)
       _ = |C| * ε₁ ^ p * t₁ ^ β * t ^ (-β) := by ring
+
+theorem lemma_6_2 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+    (hD : IsStrongLQGMetric γ Dm) :
+    ∃ η : ℝ, 0 < η ∧ ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+      {h : Ω → DistC}, IsNormalizedWPGFF h P → ∀ a : ℝ, 0 < a → a < 1 →
+      AEMeasurable (fun ω => Blueprint.internalDiam (Dm (h ω))
+        (Blueprint.annulus 0 a 1 : Set ℂ) (Blueprint.annulus 0 a 1 : Set ℂ)) P ∧
+      ∫⁻ ω, (Blueprint.internalDiam (Dm (h ω))
+        (Blueprint.annulus 0 a 1 : Set ℂ) (Blueprint.annulus 0 a 1 : Set ℂ)) ^ η ∂P < ∞ := by
+  obtain ⟨η, hη, H⟩ := lemma_6_2_unif hγ0 hγ2 hD
+  refine ⟨η, hη, fun {Ω} _ P _ h hh a ha0 ha1 => ?_⟩
+  obtain ⟨M, hM, HM⟩ := H a ha0 ha1
+  obtain ⟨h1, h2⟩ := HM P hh
+  exact ⟨h1, lt_of_le_of_lt h2 hM⟩
 
 end LQGBallBdyDim

@@ -68,6 +68,9 @@ Statement packet `review/approvals/M1-M2.md` (commit e71f637), answered 2026-12-
   Lemma 6.8 (scale/translation invariance) and the locality (6.22) are unchanged; (6.35) is by definition. `E_{z,j}` is an
   internal definition: no frozen statement changes. The source graph nodes `def:E-zj`, `lem:5.15#circle-path`, `lem:6.1*`,
   `lem:6.8` keep their source text; the Lean proof follows AUTO-11.
+- AUTO-12 (2026-12-09, M4): the Lean Lemma 6.1 (AUTO-11 form) carries `r ≠ 1` (circle radius ≠ 1): the bump must vanish on
+  ∂𝔻 so that adding it keeps the normalized field's law mutually absolutely continuous (S4-02, the same repair as Lemma A.2).
+  Internal lemma only; every application (Lemma 6.8 after rescaling, radii 4, 5, 11/2, 6 in units of ε_j) has r ≠ 1.
 
 ## Source errata
 
