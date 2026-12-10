@@ -40,17 +40,17 @@ def Prop48DagLoc (γ : ℝ) (Dm : DistC → ContMetric) : Prop :=
     (hH : DFGPS.IsCircleAvgVersion h P H) (z : ℂ) (j : ℕ), 1 ≤ j →
       AEEventIn P (latSigma (fun ω => rescaledField (epsJ (j - 1)) z (h ω))) (EdagΩ ps κ hH z j)
 
-/-- **Lemma 4.6**: `H^{out}_{z,j-1} ∩ H^{in}_{z,j-1}` is a.s. an event of
+/-- **Lemma 4.6** (for normalized fields; `Prop48Lower` only quantifies over normalized fields): `H^{out}_{z,j-1} ∩ H^{in}_{z,j-1}` is a.s. an event of
 `σ((h - h_{ε_{j-1}}(z))|_{A_{ε_{j-1}/3,ε_{j-1}}(z)})`. -/
 def Prop48HHLoc (γ : ℝ) (Dm : DistC → ContMetric) : Prop :=
   ∀ (ps : EvPar), ps.γ = γ → ps.D = Dm → ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω)
-    [IsProbabilityMeasure P] {h : Ω → DistC}, IsWholePlaneGFF h P → ∀ (z : ℂ) (j : ℕ), 1 ≤ j →
+    [IsProbabilityMeasure P] {h : Ω → DistC}, IsNormalizedWPGFF h P → ∀ (z : ℂ) (j : ℕ), 1 ≤ j →
       AEEventIn P (outSig h z j) (h ⁻¹' (Hout ps z (j - 1) ∩ Hin ps z (j - 1)))
 
-/-- **Condition 10 from items d** (Markov property, Lemma 4.5/4.6): a.s. `EinD ∩ EoutD ⊆ cond10`. -/
+/-- **Condition 10 from items d** (Markov property, Lemma 4.5/4.6, for normalized fields): a.s. `EinD ∩ EoutD ⊆ cond10`. -/
 def Prop48C10 (γ : ℝ) (Dm : DistC → ContMetric) : Prop :=
   ∀ (ps : EvPar), ps.γ = γ → ps.D = Dm → ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω)
-    [IsProbabilityMeasure P] {h : Ω → DistC}, IsWholePlaneGFF h P → ∀ {μ : Measure DistC}, μ = P.map h →
+    [IsProbabilityMeasure P] {h : Ω → DistC}, IsNormalizedWPGFF h P → ∀ {μ : Measure DistC}, μ = P.map h →
       ∀ (z : ℂ) (j : ℕ), 1 ≤ j →
         ∀ᵐ f ∂μ, f ∈ EinD ps μ z j → f ∈ EoutD ps μ z j → f ∈ cond10 ps μ z j
 
@@ -123,9 +123,9 @@ theorem prop_4_8_of_cond10 {γ α : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : D
     have hOut := (H11' L₀ (le_max_left _ _) ps hsD hsγ hAsA11 P hh (μ := P.map h) rfl z j).1
     have hDagP := H12 P hh hH ps hsD hsγ hAsA12 z j hj
     have hc6 := H13 P hh ps rfl hAsA13 z j hj
-    have hHH' := hHH ps hsγ hsD P hh z j hj
+    have hHH' := hHH ps hsγ hsD P hn z j hj
     have hDag' := hDag ps hsγ hsD κ P hh hH z j hj
-    have hC10' := hC10 ps hsγ hsD P hh rfl z j hj
+    have hC10' := hC10 ps hsγ hsD P hn rfl z j hj
     have hpA' : p.A = A₀ := hpA
     have hconst := prop48_hconst p (γ := γ) (As := As) (α := α) (αp := αp) (κ := κ) hξ hpγ hAs0 hκ1
       (by rw [hpA']; exact hIA) (by rw [hpA']; exact hCA) (le_trans hMA hK) hj
