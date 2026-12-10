@@ -104,9 +104,9 @@ theorem prop_5_1_of_prop48 {γ α A β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) (h
       ∀ ζ : ℝ, 0 < ζ → ∃ N : ℕ, ∀ n ≥ N, ∀ z ∈ (annulus 0 (1 / 4) (1 / 3) : Set ℂ),
         ENNReal.ofReal (epsJ n ^ (α ^ 2 / 2 + β + ζ)) ≤
           P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L) s β n z) := by
-  obtain ⟨S, hS1, hS⟩ := lemma_5_5_of_prop48 (γ := γ) (α := α) (A := A) (β := β) 1 hγ0 hγ2 hA hα hβ
+  obtain ⟨S, hS1, hS⟩ := lemma_5_5_of_prop48 (γ := γ) (α := α) (A := A) (β := β) hγ0 hγ2 hA hα hβ
   refine ⟨S, hS1, fun s hs => ?_⟩
-  obtain ⟨R, hR, h55⟩ := hS s hs
+  obtain ⟨R, hR, h55⟩ := hS 1 s hs
   refine ⟨kZero A γ R, fun p hγ hα' hA' hK hD L hL hP hPK Ω _ P _ h hh hM hHH hMK hHHK ζ hζ => ?_⟩
   obtain ⟨c, hc, hcP⟩ := h55 p hγ hα' hA' hK hD hL hPK P h hh hMK hHHK
   obtain ⟨N₁, hN₁⟩ := lemma_4_9_lower_of_prop48 p (hγ ▸ hD) hL hP (ζ := ζ / 2) (by positivity)
@@ -159,9 +159,9 @@ theorem hone_of_one_point {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {G :
 /-- **Proposition 5.3 (truncated one-point estimate), conditional form.**  In addition to the hypotheses of
 `prop_5_1_of_prop48`, the upper bound of Lemma 5.16, `P[𝒢^n(z)] ≤ C₁ ε_n^β P[E^n(z)]` (`hupper`, packet S5b),
 is an explicit hypothesis.  Conclusion: `c P[𝒢^n(z)] ≤ P[𝒢^n(z) ∩ F_C]` for all `n ≥ 1`, `z ∈ A_{1/4,1/3}(0)`. -/
-theorem prop_5_3_of_prop48 {γ α A β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) (hA : 0 < A) (hα : α < Q γ)
+theorem prop_5_3_of_prop48 {γ α A β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) (hA : 0 < A) (hα : α < Q γ)
     (hβ : 0 ≤ β) :
-    ∃ S : ℝ, 1 < S ∧ ∀ s : ℝ, S < s → ∃ K₀ : ℝ,
+    ∃ S : ℝ, 1 < S ∧ ∀ (C s : ℝ), S < s → ∃ K₀ : ℝ,
       ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → K₀ ≤ p.K → IsStrongLQGMetric γ p.D →
       ∀ {L : ℝ}, 0 < L → Prop48Lower p.withK L →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
@@ -174,9 +174,9 @@ theorem prop_5_3_of_prop48 {γ α A β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : 
       ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 1 ≤ n → ∀ z ∈ (annulus 0 (1 / 4) (1 / 3) : Set ℂ),
         ENNReal.ofReal c * P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L) s β n z) ≤
           P (h ⁻¹' (calGn p (P.map h) (Trace.c7can p.A L) s β n z ∩ FC p C)) := by
-  obtain ⟨S, hS1, hS⟩ := lemma_5_5_of_prop48 (γ := γ) (α := α) (A := A) (β := β) C hγ0 hγ2 hA hα hβ
-  refine ⟨S, hS1, fun s hs => ?_⟩
-  obtain ⟨R, hR, h55⟩ := hS s hs
+  obtain ⟨S, hS1, hS⟩ := lemma_5_5_of_prop48 (γ := γ) (α := α) (A := A) (β := β) hγ0 hγ2 hA hα hβ
+  refine ⟨S, hS1, fun C s hs => ?_⟩
+  obtain ⟨R, hR, h55⟩ := hS C s hs
   refine ⟨kZero A γ R, fun p hγ hα' hA' hK hD L hL hPK Ω _ P _ h hh hMK hHHK ⟨C₁, hC₁, hup⟩ => ?_⟩
   obtain ⟨c, hc, hcP⟩ := h55 p hγ hα' hA' hK hD hL hPK P h hh hMK hHHK
   refine ⟨c / C₁, div_pos hc hC₁, fun n hn z hz => ?_⟩

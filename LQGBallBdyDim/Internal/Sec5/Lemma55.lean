@@ -69,9 +69,9 @@ theorem ae_prod_fst' {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} [SFinite 
 theorem epsJ_one_mul_le : 7 * epsJ 1 / 2 ≤ 7 / 114 := by
   have := epsJ_one_le; linarith
 
-theorem lemma_5_5_of_prop48 {γ α A β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) (hA : 0 < A) (hα : α < Q γ)
+theorem lemma_5_5_of_prop48 {γ α A β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) (hA : 0 < A) (hα : α < Q γ)
     (hβ : 0 ≤ β) :
-    ∃ S : ℝ, 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
+    ∃ S : ℝ, 1 < S ∧ ∀ (C s : ℝ), S < s → ∃ R : ℝ, 0 < R ∧
       ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → kZero A γ R ≤ p.K → IsStrongLQGMetric γ p.D →
       ∀ {L : ℝ}, 0 < L → Prop48Lower p.withK L →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
@@ -82,7 +82,7 @@ theorem lemma_5_5_of_prop48 {γ α A β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 :
         ENNReal.ofReal (c * epsJ n ^ β) * P (h ⁻¹' Enm p (P.map h) (Trace.c7can p.A L) n 2 z) ≤
           P (h ⁻¹' (calGn p (P.map h) (Trace.c7can p.A L) s β n z ∩ FC p C)) := by
   obtain ⟨S, hS1, hS⟩ := lemma_5_7 hγ0 hA hα hβ
-  refine ⟨S, hS1, fun s hs => ?_⟩
+  refine ⟨S, hS1, fun C s hs => ?_⟩
   obtain ⟨R, hR, hR7⟩ := hS s hs
   refine ⟨R, hR, fun p hγ hα' hA' hK hD L hL hP Ω _ P _ h hh hM hHH => ?_⟩
   subst hγ hα' hA'

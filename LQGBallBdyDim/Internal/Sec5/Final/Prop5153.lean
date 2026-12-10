@@ -9,7 +9,10 @@ import LQGBallBdyDim.Internal.Sec6.Sec64.HHMarkovFinal
 
 Gwynne, arXiv:1909.08588, Propositions 5.1, 5.3 (`source/paper.txt` L2211-L2245), audits S3-01, S3-06, S3-13, S3-17.
 
-* the constants are chosen in the order `(α, γ) → A₀, L₀` (`section4_package`) `→ S → s > S → K₀`;
+* the constants are chosen in the order `(α, γ) → A₀, L₀` (`section4_package`) `→ S` (independent of `C`, as in the paper:
+  `S = S_A` comes from Lemma 4.15 alone) `→ C, s > S → K₀`;
+* the conclusion also records `∀ p, … A₀ ≤ p.K → Prop48Lower p L₀` (from `section4_package`), the property of `(A₀, L₀)` the
+  two-point estimate is consumed with;
 * `Prop48Lower` for `p` and `p.withK` is `section4_package` (`A₀ ≤ p.withK.K = A₀`), `Meas410` is `meas410`,
   `HoutHinMarkovAll` is `houtHinMarkovAll`;
 * Lemma 5.16 (`lemma_5_16`) discharges the hypothesis `hupper` of `prop_5_3_of_prop48`;
@@ -66,9 +69,11 @@ theorem frostmanLattice_subset_annulus (n : ℕ) :
 whole-plane GFF `h` (law `P`):
 * (5.1) for every `ζ > 0`, eventually in `n`, uniformly in `z ∈ A_{1/4,1/3}(0)`: `P[𝒢^n(z)] ≥ ε_n^{α²/2 + β + ζ}`;
 * (5.3) `P[𝒢^n(z) ∩ F_C] ≥ c P[𝒢^n(z)]` for all `n ≥ 1`, `z ∈ A_{1/4,1/3}(0)`. -/
-theorem prop_5_1_5_3 {γ α β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+theorem prop_5_1_5_3 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
     (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
-    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ K₀ : ℝ,
+    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧
+      (∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → A₀ ≤ p.K → Prop48Lower p L₀) ∧
+      1 < S ∧ ∀ (C s : ℝ), S < s → ∃ K₀ : ℝ,
       ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → K₀ ≤ p.K →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
         IsNormalizedWPGFF h P →
@@ -80,10 +85,11 @@ theorem prop_5_1_5_3 {γ α β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) 
             P (h ⁻¹' (calGn p (P.map h) (Trace.c7can p.A L₀) s β n z ∩ FC p C))) := by
   obtain ⟨A₀, L₀, hA₀, hL₀, H⟩ := section4_package hγ0 hγ2 hD hα
   obtain ⟨S₁, hS₁1, hS₁⟩ := prop_5_1_of_prop48 (γ := γ) (α := α) (A := A₀) (β := β) hγ0 hγ2 hA₀ hα hβ
-  obtain ⟨S₃, hS₃1, hS₃⟩ := prop_5_3_of_prop48 (γ := γ) (α := α) (A := A₀) (β := β) C hγ0 hγ2 hA₀ hα hβ
-  refine ⟨A₀, L₀, max S₁ S₃, hA₀, hL₀, lt_max_of_lt_left hS₁1, fun s hs => ?_⟩
+  obtain ⟨S₃, hS₃1, hS₃⟩ := prop_5_3_of_prop48 (γ := γ) (α := α) (A := A₀) (β := β) hγ0 hγ2 hA₀ hα hβ
+  refine ⟨A₀, L₀, max S₁ S₃, hA₀, hL₀,
+    fun p hpγ hpD hpα hpA hAK => (H p hpγ hpD hpα hpA hAK).1, lt_max_of_lt_left hS₁1, fun C s hs => ?_⟩
   obtain ⟨K₁, hK₁⟩ := hS₁ s (lt_of_le_of_lt (le_max_left _ _) hs)
-  obtain ⟨K₃, hK₃⟩ := hS₃ s (lt_of_le_of_lt (le_max_right _ _) hs)
+  obtain ⟨K₃, hK₃⟩ := hS₃ C s (lt_of_le_of_lt (le_max_right _ _) hs)
   refine ⟨max (max K₁ K₃) A₀, fun p hpγ hpD hpα hpA hKp Ω _ P _ h hh => ?_⟩
   have hAK : A₀ ≤ p.K := le_trans (le_max_right _ _) hKp
   have hK1 : K₁ ≤ p.K := le_trans (le_trans (le_max_left _ _) (le_max_left _ _)) hKp
@@ -112,9 +118,11 @@ theorem prop_5_1_5_3 {γ α β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) 
 /-- **Propositions 5.1 and 5.3 in the `hone` and `hfirst` shapes of `prop_5_19_of_estimates`**, on the Frostman lattice
 `Z_n = frostmanLattice epsJ z₀ n` with `ε := epsJ` and `z₀ = frostmanCentre`; here `G n z = h ⁻¹' 𝒢^n(z)` and
 `F = h ⁻¹' F_C`.  (`hε0`, `hεs` of `prop_5_19_of_estimates` hold for `epsJ` by `epsJ_zero`, `epsJ_succ`.) -/
-theorem prop_5_1_5_3_frostman {γ α β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+theorem prop_5_1_5_3_frostman {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
     (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
-    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ K₀ : ℝ,
+    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧
+      (∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → A₀ ≤ p.K → Prop48Lower p L₀) ∧
+      1 < S ∧ ∀ (C s : ℝ), S < s → ∃ K₀ : ℝ,
       ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → K₀ ≤ p.K →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
         IsNormalizedWPGFF h P →
@@ -125,9 +133,9 @@ theorem prop_5_1_5_3_frostman {γ α β : ℝ} (C : ℝ) (hγ0 : 0 < γ) (hγ2 :
         (∃ c : ℝ, 0 < c ∧ ∀ᶠ n in atTop, ∀ z ∈ frostmanLattice epsJ frostmanCentre n,
           ENNReal.ofReal c * P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z) ≤
             P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z ∩ h ⁻¹' FC p C)) := by
-  obtain ⟨A₀, L₀, S, hA₀, hL₀, hS, H⟩ := prop_5_1_5_3 C hγ0 hγ2 hD hα hβ
-  refine ⟨A₀, L₀, S, hA₀, hL₀, hS, fun s hs => ?_⟩
-  obtain ⟨K₀, hK₀⟩ := H s hs
+  obtain ⟨A₀, L₀, S, hA₀, hL₀, hpkg, hS, H⟩ := prop_5_1_5_3 hγ0 hγ2 hD hα hβ
+  refine ⟨A₀, L₀, S, hA₀, hL₀, hpkg, hS, fun C s hs => ?_⟩
+  obtain ⟨K₀, hK₀⟩ := H C s hs
   refine ⟨K₀, fun p hpγ hpD hpα hpA hKp Ω _ P _ h hh => ?_⟩
   obtain ⟨h1, c, hc, h3⟩ := hK₀ p hpγ hpD hpα hpA hKp P h hh
   refine ⟨?_, c, hc, ?_⟩

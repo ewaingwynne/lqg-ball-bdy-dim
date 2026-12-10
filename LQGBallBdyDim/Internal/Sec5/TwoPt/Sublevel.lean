@@ -175,4 +175,74 @@ theorem lemma_5_14_off {f : DistC} (hW : WeylScalingAt p f) (hξ : 0 < xiGamma p
   congr 1
   field_simp
 
+/-- **Lemma 5.14 with an offset, deterministic form** (cf. `lemma_5_14_det`): `f + a₀ + xφ_{c,M}` with `a₀`
+vanishing on the closed annulus; the hypothesis is condition 4 of `E_{c,M}(f + g₀)`. -/
+theorem lemma_5_14_off_det {f : DistC} (hW : WeylScalingAt p f) (hξ : 0 < xiGamma p.γ) {z : ℂ}
+    (hz : 1 / 4 < ‖z‖) {m n : ℕ} (hm : 1 ≤ m) (hmn : m ≤ n) (hA : 0 < p.A) {L₀ : ℝ} {g₀ : C(ℂ, ℝ)}
+    (hg₀ : ∀ x, |g₀ x| ≤ L₀) (h4 : addFun f g₀ ∈ cond4 p z m) (hreg : CircReg f z (epsJ m))
+    {a₀ : C(ℂ, ℝ)} (ha₀ : ∀ w, 2 * epsJ m ≤ ‖w - z‖ → ‖w - z‖ ≤ 3 * epsJ m → a₀ w = 0) (s β : ℝ) :
+    volume {x : ℝ | 0 ≤ x ∧ x ≤ 1 ∧ addFun f (a₀ + x • testCont (phiZJ z m)) ∈ Gzn p s β z n} ≤
+      ENNReal.ofReal (epsJ n ^ β * (Real.exp (2 * xiGamma p.γ * L₀) * p.A *
+        (epsJ m ^ (xiGamma p.γ * Q p.γ))⁻¹ * Real.exp (-(xiGamma p.γ * circleAvg f (epsJ m) z))) /
+          xiGamma p.γ) := by
+  have hεm := epsJ_pos m
+  set κ := Real.exp (-(2 * xiGamma p.γ * L₀)) *
+    (p.A⁻¹ * epsJ m ^ (xiGamma p.γ * Q p.γ) * Real.exp (xiGamma p.γ * circleAvg f (epsJ m) z)) with hκ
+  have hκ0 : 0 < κ := by positivity
+  have h := lemma_5_14_off hW hξ hz hm hmn ha₀ hκ0
+    (annulusGap_ge_of_shift_cond4 hW hξ hA hg₀ h4 hreg) s β
+  refine h.trans (le_of_eq ?_)
+  congr 1
+  rw [hκ, Real.exp_neg, Real.exp_neg]
+  field_simp
+
+/-- **Lemma 5.14 with an offset**, with the explicit decay of Lemma 4.14 (cf. `lemma_5_14`) -/
+theorem lemma_5_14_off_full {γ α A L₀ : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) :
+    ∃ χ : ℕ → ℝ, (∀ j, 0 < χ j) ∧ Tendsto χ atTop (𝓝 0) ∧
+      ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → ∀ (μ : Measure DistC)
+        (c7 : Set (DistOn (Blueprint.ballO 0 (1 / 3)))) (f : DistC), WeylScalingAt p f → ∀ {z : ℂ},
+        1 / 4 < ‖z‖ → ∀ {m n : ℕ}, 1 ≤ m → m ≤ n → ∀ {g₀ : C(ℂ, ℝ)}, (∀ x, |g₀ x| ≤ L₀) →
+        addFun f g₀ ∈ En p μ c7 m z → CircReg f z (epsJ m) →
+        ∀ {a₀ : C(ℂ, ℝ)}, (∀ w, 2 * epsJ m ≤ ‖w - z‖ → ‖w - z‖ ≤ 3 * epsJ m → a₀ w = 0) → ∀ s β : ℝ,
+        volume {x : ℝ | 0 ≤ x ∧ x ≤ 1 ∧ addFun f (a₀ + x • testCont (phiZJ z m)) ∈ Gzn p s β z n} ≤
+          ENNReal.ofReal (C514 γ A L₀ * epsJ n ^ β *
+            epsJ m ^ (-(xiGamma γ * (Q γ - α)) - xiGamma γ * χ m)) := by
+  obtain ⟨χ, hχ0, hχ1, hχ, -⟩ := ae_lemma_4_14 A α hA
+  refine ⟨χ, hχ0, hχ1, fun p hγ hα hA' μ c7 f hW z hz m n hm hmn g₀ hg₀ hE hreg a₀ ha₀ s β => ?_⟩
+  have hξ : 0 < xiGamma γ := DG.xiGamma_pos hγ0
+  have hξp : 0 < xiGamma p.γ := by rw [hγ]; exact hξ
+  have hεm := epsJ_pos m
+  have h4 : addFun f g₀ ∈ cond4 p z m := Ezj_cond4 (mem_Ezj_of_En hE hm le_rfl)
+  have h := lemma_5_14_off_det hW hξp hz hm hmn (by rw [hA']; exact hA) hg₀ h4 hreg ha₀ s β
+  refine h.trans (ENNReal.ofReal_le_ofReal ?_)
+  obtain ⟨-, havg⟩ := circReg_addFun hreg g₀
+  have hav : |Real.circleAverage g₀ z (epsJ m)| ≤ L₀ := abs_circleAverage_le hg₀ z _
+  have hc := (hχ p hA' hα μ c7 m z (addFun f g₀) hE m le_rfl).1
+  have hlow : (α - χ m) * Real.log (epsJ m)⁻¹ - L₀ ≤ circleAvg f (epsJ m) z := by
+    rw [havg] at hc
+    linarith [(abs_le.1 hav).2]
+  rw [hγ, hA']
+  have hL : Real.log (epsJ m)⁻¹ = Lscale m := by rw [Lscale, one_div]
+  rw [hL] at hlow
+  have e1 : Real.exp (-(xiGamma γ * circleAvg f (epsJ m) z)) ≤
+      Real.exp (xiGamma γ * L₀) * epsJ m ^ (xiGamma γ * (α - χ m)) := by
+    rw [epsJ_rpow, ← Real.exp_add]
+    apply Real.exp_le_exp.2
+    nlinarith [mul_le_mul_of_nonneg_left hlow hξ.le]
+  have e2 : (epsJ m ^ (xiGamma γ * Q γ))⁻¹ = epsJ m ^ (-(xiGamma γ * Q γ)) := by
+    rw [Real.rpow_neg hεm.le]
+  have e3 : epsJ m ^ (-(xiGamma γ * (Q γ - α)) - xiGamma γ * χ m) =
+      epsJ m ^ (-(xiGamma γ * Q γ)) * epsJ m ^ (xiGamma γ * (α - χ m)) := by
+    rw [← Real.rpow_add hεm]; congr 1; ring
+  have hη := epsJ_rpow_pos β n
+  have hpos : 0 < epsJ m ^ (-(xiGamma γ * Q γ)) := Real.rpow_pos_of_pos hεm _
+  calc epsJ n ^ β * (Real.exp (2 * xiGamma γ * L₀) * A * (epsJ m ^ (xiGamma γ * Q γ))⁻¹ *
+        Real.exp (-(xiGamma γ * circleAvg f (epsJ m) z))) / xiGamma γ
+      ≤ epsJ n ^ β * (Real.exp (2 * xiGamma γ * L₀) * A * epsJ m ^ (-(xiGamma γ * Q γ)) *
+        (Real.exp (xiGamma γ * L₀) * epsJ m ^ (xiGamma γ * (α - χ m)))) / xiGamma γ := by
+        rw [e2]; gcongr
+    _ = C514 γ A L₀ * epsJ n ^ β * epsJ m ^ (-(xiGamma γ * (Q γ - α)) - xiGamma γ * χ m) := by
+        rw [e3, C514, show 3 * xiGamma γ * L₀ = 2 * xiGamma γ * L₀ + xiGamma γ * L₀ by ring, Real.exp_add]
+        field_simp
+
 end LQGBallBdyDim
