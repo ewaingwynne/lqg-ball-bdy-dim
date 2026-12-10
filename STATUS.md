@@ -16,13 +16,13 @@ SEALED_THIS_TURN: 13
 | `supDistBall` | definition | SEALED | paper.txt:L314-L318 | – |
 | `metricThickPts` | definition | SEALED | paper.txt:L314-L318 | – |
 | `hypotheses_satisfiable` | theorem | PROVED | paper.txt:L423-L426 | AU-1 ACCEPT |
-| `thm_1_1_euclid` | theorem | SEALED | paper.txt:L203-L207 | AU-6 pending |
+| `thm_1_1_euclid` | theorem | PROVED | paper.txt:L203-L207 | AU-6 ACCEPT |
 | `thm_1_1_euclid_ae_le` | theorem | PROVED | paper.txt:L203-L207 | AU-2 ACCEPT |
-| `thm_1_1_euclid_lower` | theorem | SEALED | paper.txt:L203-L207 | AU-6 pending |
-| `thm_1_1_quantum` | theorem | SEALED | paper.txt:L203-L207 | AU-6 pending |
+| `thm_1_1_euclid_lower` | theorem | PROVED | paper.txt:L203-L207 | AU-6 ACCEPT |
+| `thm_1_1_quantum` | theorem | PROVED | paper.txt:L203-L207 | AU-6 ACCEPT |
 | `thm_1_1_quantum_ae_le` | theorem | PROVED | paper.txt:L203-L207 | AU-2 ACCEPT |
-| `thm_1_1_quantum_lower` | theorem | SEALED | paper.txt:L203-L207 | AU-6 pending |
-| `thm_1_1_sqrt83_of_dGamma` | theorem | SEALED | paper.txt:L282-L283 | AU-6 pending |
+| `thm_1_1_quantum_lower` | theorem | PROVED | paper.txt:L203-L207 | AU-6 ACCEPT |
+| `thm_1_1_sqrt83_of_dGamma` | theorem | PROVED | paper.txt:L282-L283 | AU-6 ACCEPT |
 | `thm_1_2_empty` | theorem | PROVED | paper.txt:L327-L340 | AU-3 ACCEPT |
 | `thm_1_2_euclid_both` | theorem | SEALED | paper.txt:L327-L340 | AU-5 pending |
 | `thm_1_2_euclid_both_ae_le` | theorem | PROVED | paper.txt:L327-L340 | AU-3 ACCEPT |
