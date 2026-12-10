@@ -12,10 +12,13 @@ the conventions of `review/plans/S1-events-design.md`.
   on `B_{1/3}(0)`: the paper's condition `RN ∈ [L⁻¹, L] for all f ∈ F_A` realised as the good set
   `cond7 lo hi L` of `Internal/Sec6/RN/Comparison.lean`); the event is the preimage of `c7` under the
   rescaled field `h(ε_{j-1}·+z) - h_{ε_{j-1}}(z)` restricted to `B_{1/3}`.
-* Condition 10 is the explicit conditional-probability event
-  `{3/4 ≤ μ[1_{H^{out}_{z,j-1} ∩ H^{in}_{z,j}} | (f - f_{ε_{j-1}}(z))|_{A_{ε_j,ε_{j-1}/3}}]}` for a
-  probability measure `μ` on fields (the law of the whole-plane GFF), with the canonical
-  (strongly measurable, hence `σ`-measurable) version of the conditional expectation.
+* Condition 10 (AUTO-13) is the explicit conditional-probability event
+  `{3/4 ≤ μ[1_{H^{out}_{z,j-1} ∩ H^{in}_{z,j}} | σ(traces of f - f_{ε_{j-1}}(z) on ∂B_{ε_j}(z), ∂B_{ε_{j-1}/3}(z))]}`
+  for a probability measure `μ` on fields (the law of the whole-plane GFF), with the canonical
+  (strongly measurable) version of the conditional expectation.  The σ-algebra is `annTraceSigma`, the
+  pull-back along the two-circle trace map `annTrace`; by Markov this agrees a.s. with the paper's conditioning
+  on the annulus field `annSigma`, and the event is a function of the two traces (`mem_cond10_iff_of_annTrace_eq`),
+  hence invariant under shifts which vanish near the two circles (Lemma 5.6).
 * The scale-0 event `E_{z,0}` conditions on the circle trace σ-algebra `traceSigma z ε_0`.
 -/
 
@@ -56,6 +59,33 @@ theorem measurable_trace (z : ℂ) (r : ℝ) : Measurable fun f : DistC =>
 theorem traceSigma_le (z : ℂ) (r : ℝ) : traceSigma z r ≤ (inferInstance : MeasurableSpace DistC) :=
   (measurable_trace z r).comap_le
 
+/-- the trace of a field on `∂B_r(z)`: circle average and the cosine and sine modes -/
+def circTrace (z : ℂ) (r : ℝ) (f : DistC) : (ℝ × (ℕ → ℝ)) × (ℕ → ℝ) :=
+  ((circleAvg f r z, fun k => cmode f z r k), fun k => smode f z r k)
+
+theorem measurable_circTrace (z : ℂ) (r : ℝ) : Measurable (circTrace z r) := measurable_trace z r
+
+theorem traceSigma_eq_comap (z : ℂ) (r : ℝ) :
+    traceSigma z r = MeasurableSpace.comap (circTrace z r) inferInstance := rfl
+
+/-- the pair of traces of the centred field `f - f_{ε_{j-1}}(z)` on `∂B_{ε_j}(z)` and `∂B_{ε_{j-1}/3}(z)` -/
+def annTrace (z : ℂ) (j : ℕ) (f : DistC) :
+    ((ℝ × (ℕ → ℝ)) × (ℕ → ℝ)) × ((ℝ × (ℕ → ℝ)) × (ℕ → ℝ)) :=
+  (circTrace z (epsJ j) (centerAt (epsJ (j - 1)) z f),
+    circTrace z (epsJ (j - 1) / 3) (centerAt (epsJ (j - 1)) z f))
+
+theorem measurable_annTrace (z : ℂ) (j : ℕ) : Measurable (annTrace z j) :=
+  ((measurable_circTrace z _).comp (measurable_centerAt _ z)).prodMk
+    ((measurable_circTrace z _).comp (measurable_centerAt _ z))
+
+/-- `σ(traces of (f - f_{ε_{j-1}}(z)) on ∂B_{ε_j}(z) and ∂B_{ε_{j-1}/3}(z))` (AUTO-13) -/
+def annTraceSigma (z : ℂ) (j : ℕ) : MeasurableSpace DistC :=
+  MeasurableSpace.comap (annTrace z j) inferInstance
+
+theorem annTraceSigma_le (z : ℂ) (j : ℕ) :
+    annTraceSigma z j ≤ (inferInstance : MeasurableSpace DistC) :=
+  (measurable_annTrace z j).comap_le
+
 /-! ### Conditions 7 and 10 -/
 
 /-- Condition 7: the rescaled field `h(ε_{j-1}·+z) - h_{ε_{j-1}}(z)` restricted to `B_{1/3}(0)` lies in `c7`. -/
@@ -71,14 +101,42 @@ theorem measurableSet_cond7Ev {c7 : Set (DistOn (ballO 0 (1 / 3)))} (hc : Measur
     (j : ℕ) : MeasurableSet (cond7Ev c7 z j) :=
   ((measurable_restrictTo _).comp (measurable_rescaledField _ z)) hc
 
-/-- Condition 10 for `j ≥ 1`: `μ[1_{H^{out}_{z,j-1} ∩ H^{in}_{z,j}} | (f - f_{ε_{j-1}}(z))|_{A_{ε_j,ε_{j-1}/3}}] ≥ 3/4`
+/-- Condition 10 for `j ≥ 1` (AUTO-13):
+`μ[1_{H^{out}_{z,j-1} ∩ H^{in}_{z,j}} | σ(traces of f - f_{ε_{j-1}}(z) on ∂B_{ε_j}(z), ∂B_{ε_{j-1}/3}(z))] ≥ 3/4`
 (`μ` = law of the field; canonical strongly measurable version of the conditional expectation). -/
 def cond10 (μ : Measure DistC) (z : ℂ) (j : ℕ) : Set DistC :=
-  {f | (3 / 4 : ℝ) ≤ (μ[(Hout p z (j - 1) ∩ Hin p z j).indicator (fun _ => (1 : ℝ)) | annSigma z j]) f}
+  {f | (3 / 4 : ℝ) ≤
+    (μ[(Hout p z (j - 1) ∩ Hin p z j).indicator (fun _ => (1 : ℝ)) | annTraceSigma z j]) f}
 
 theorem measurableSet_cond10 (μ : Measure DistC) (z : ℂ) (j : ℕ) : MeasurableSet (cond10 p μ z j) :=
-  annSigma_le z j _ (measurableSet_le measurable_const
-    ((stronglyMeasurable_condExp (m := annSigma z j)).measurable))
+  annTraceSigma_le z j _ (measurableSet_le measurable_const
+    ((stronglyMeasurable_condExp (m := annTraceSigma z j)).measurable))
+
+/-- the canonical version of the conditional expectation given `annTraceSigma` is a function of the traces -/
+theorem condExp_annTrace_eq (μ : Measure DistC) (X : DistC → ℝ) (z : ℂ) (j : ℕ) {f g : DistC}
+    (hfg : annTrace z j f = annTrace z j g) :
+    (μ[X | annTraceSigma z j]) f = (μ[X | annTraceSigma z j]) g :=
+  (stronglyMeasurable_condExp (m := annTraceSigma z j)).measurable.factorsThrough hfg
+
+/-- condition 10 is a function of the two traces: it is unchanged under any modification of the field
+which leaves the traces of the centred field on `∂B_{ε_j}(z)` and `∂B_{ε_{j-1}/3}(z)` unchanged -/
+theorem mem_cond10_iff_of_annTrace_eq (μ : Measure DistC) (z : ℂ) (j : ℕ) {f g : DistC}
+    (hfg : annTrace z j f = annTrace z j g) : f ∈ cond10 p μ z j ↔ g ∈ cond10 p μ z j := by
+  simp only [cond10, mem_ofPred_eq]
+  rw [condExp_annTrace_eq μ _ z j hfg]
+
+/-- Doob-Dynkin: the conditional probability in condition 10 is a Borel function of the two traces -/
+theorem exists_cond10_factor (μ : Measure DistC) (z : ℂ) (j : ℕ) :
+    ∃ Φ : (((ℝ × (ℕ → ℝ)) × (ℕ → ℝ)) × ((ℝ × (ℕ → ℝ)) × (ℕ → ℝ))) → ℝ, Measurable Φ ∧
+      cond10 p μ z j = annTrace z j ⁻¹' (Φ ⁻¹' Ici (3 / 4)) := by
+  obtain ⟨Φ, hΦ, e⟩ := Measurable.exists_eq_measurable_comp
+    (stronglyMeasurable_condExp (m := annTraceSigma z j)
+      (μ := μ) (f := (Hout p z (j - 1) ∩ Hin p z j).indicator (fun _ => (1 : ℝ)))).measurable
+  refine ⟨Φ, hΦ, ?_⟩
+  ext f
+  simp only [cond10, mem_ofPred_eq, mem_preimage, mem_Ici]
+  rw [show (μ[(Hout p z (j - 1) ∩ Hin p z j).indicator (fun _ => (1 : ℝ)) | annTraceSigma z j]) f =
+    Φ (annTrace z j f) from congrFun e f]
 
 /-- Condition 10 for `E_{z,0}`: `μ[1_{H^{in}_{z,0}} | σ(f|_{∂B_{ε_0}(z)})] ≥ 3/4`. -/
 def cond10Zero (μ : Measure DistC) (z : ℂ) : Set DistC :=

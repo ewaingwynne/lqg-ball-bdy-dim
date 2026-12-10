@@ -8,7 +8,7 @@ import LQGMetric.Papers.GM.S5.Event3Loc
 Gwynne, arXiv:1909.08588, Lemma 4.3 (`source/paper.txt` L1441-L1457): `E_{z,j}` is measurable w.r.t.
 `σ((h - h_{ε_{j-1}}(z))|_{A_{ε_j,ε_{j-1}/3}(z)})`.  In Lean, for a whole-plane GFF `h` on `(Ω, P)`:
 `AEEventIn P (comap h (annSigma z j)) (h ⁻¹' E)` ("a.s. equal to an event of the pull-back of the annulus
-σ-algebra").  This file proves it for conditions 1, 2, 5, 10 (`aeEventIn_circle_part`); the circle averages on
+σ-algebra").  This file proves it for conditions 1, 2, 5 (`aeEventIn_circle_part`; condition 10 is in `Lemma43Trace`); the circle averages on
 the boundary circles of the annulus use the a.s. continuity of the circle average process
 (`exists_measurable_circleAvg_closed`).  Conditions 3, 4, 6 (metric), 7, 8, 9 are *not* covered here; see the
 report of the packet.
@@ -230,26 +230,13 @@ theorem aeEventIn_cond5 {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {h : �
     ⟨_, measurableSet_cond5_annSigma p z hj, rfl⟩
   ⟨h ⁻¹' cond5 p z j, hm, Filter.EventuallyEq.rfl⟩
 
-/-! ### Condition 10 -/
-
-theorem measurableSet_cond10_annSigma (μ : Measure DistC) (z : ℂ) (j : ℕ) :
-    MeasurableSet[annSigma z j] (cond10 p μ z j) :=
-  measurableSet_le measurable_const ((stronglyMeasurable_condExp (m := annSigma z j)).measurable)
-
-theorem aeEventIn_cond10 {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {h : Ω → DistC}
-    (μ : Measure DistC) (z : ℂ) (j : ℕ) :
-    AEEventIn P (MeasurableSpace.comap h (annSigma z j)) (h ⁻¹' cond10 p μ z j) :=
-  have hm : MeasurableSet[MeasurableSpace.comap h (annSigma z j)] (h ⁻¹' cond10 p μ z j) :=
-    ⟨_, measurableSet_cond10_annSigma p μ z j, rfl⟩
-  ⟨h ⁻¹' cond10 p μ z j, hm, Filter.EventuallyEq.rfl⟩
-
-/-- **Lemma 4.3, circle-average / Dirichlet / conditional-probability part**: conditions 1, 2, 5, 10 of
-`E_{z,j}` are, almost surely, events of `σ((h - h_{ε_{j-1}}(z))|_{A_{ε_j,ε_{j-1}/3}(z)})`. -/
+/-- **Lemma 4.3, circle-average / Dirichlet part**: conditions 1, 2, 5 of `E_{z,j}` are, almost surely,
+events of `σ((h - h_{ε_{j-1}}(z))|_{A_{ε_j,ε_{j-1}/3}(z)})`.  (Condition 10, AUTO-13, is in `Lemma43Trace`.) -/
 theorem aeEventIn_circle_part {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {h : Ω → DistC}
-    (hh : IsWholePlaneGFF h P) (μ : Measure DistC) (z : ℂ) {j : ℕ} (hj : 1 ≤ j) :
+    (hh : IsWholePlaneGFF h P) (z : ℂ) {j : ℕ} (hj : 1 ≤ j) :
     AEEventIn P (MeasurableSpace.comap h (annSigma z j))
-      (h ⁻¹' (cond1 p z j ∩ cond2 p z j ∩ cond5 p z j ∩ cond10 p μ z j)) :=
-  aeEventIn_inter (aeEventIn_inter (aeEventIn_inter (aeEventIn_cond1 p hh z hj)
-    (aeEventIn_cond2 p hh z hj)) (aeEventIn_cond5 p z hj)) (aeEventIn_cond10 p μ z j)
+      (h ⁻¹' (cond1 p z j ∩ cond2 p z j ∩ cond5 p z j)) :=
+  aeEventIn_inter (aeEventIn_inter (aeEventIn_cond1 p hh z hj) (aeEventIn_cond2 p hh z hj))
+    (aeEventIn_cond5 p z hj)
 
 end LQGBallBdyDim
