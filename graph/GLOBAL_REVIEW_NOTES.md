@@ -33,3 +33,16 @@ Records that no fresh agent has reviewed in their final form. Slice reviews are 
 
 - F1's replacement DEPS for `prop:5.19` added `prop:5.19#exponent-ineq` without an EDGE, contrary to its prose ("the other
   DEPS ... are unchanged"); removed it (`exponent-ineq` stays reachable through the consumers the review lists).
+
+## After the slice-A review
+
+- F1–F12 repointed every `.ae-le` / `.lower` root at its Euclidean or quantum sub-assembly, leaving the combined
+  assemblies `thm:1.1#proof-upper`, `thm:1.2#proof-upper` (slice B) and `thm:1.1#proof-lower`, `thm:1.2#proof-lower`
+  (slice D) without consumers. They were pure conjunctions of their sub-assemblies; deleted, and removed from the coverage
+  dispositions `inv:proof:L853`-area items of B and D that listed them (the sub-assemblies stay listed). This departs from
+  the assembly-ID list of `graph/EXTRACTION_SPEC.md` §9 (the canonical assemblies are now the `-euclid`,
+  `-euclid-total`, `-quantum` sub-assemblies).
+- F14/F15 made `ext:base-normalized-wpgff` depend on `ext:base-gff-existence`; externals must be leaves, so that DEPS was
+  removed and `ext:base-gff-existence` (subsumed by the normalized-GFF external, as the review says) was deleted.
+  `aux:nonvacuity` depends on `ext:base-normalized-wpgff`.
+- Removed `inv:L309:thick-heuristic`, superseded by F17's `inv:L321:thick-heuristic`.

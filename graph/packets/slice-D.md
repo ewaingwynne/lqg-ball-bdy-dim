@@ -2928,34 +2928,6 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Application step (carrier change Euclidean to quantum, a premise-discharge of a cited result). S3-27(b): X = partial B_s cap T-hat^alpha is random (depends on omega); the proposition is quantified over deterministic Borel X inside the a.s., so it applies pathwise to X(omega) (KPZ prop25_normalized holds for ALL X, no Borel hypothesis). S3-27(d): intersect the Euclidean event with the a.s. event of Prop 2.5 and the version-independence event; value arithmetic c(alpha)/(xi(Q-alpha)) = (2 - alpha^2/2)/(xi(Q-alpha)) - 1.
 
-NODE: thm:1.2#proof-lower
-KIND: step
-TITLE: Assembly: lower bound of Thm 1.2 (Euclidean and quantum, T^alpha cap T-hat^alpha), L3105-L3117
-STATEMENT_SOURCE: source/paper.txt#thm1.2-proof-lower@L3105-L3117
-PROOF_SOURCE: source/paper.txt#thm1.2-proof-lower@L3105-L3117
-CONTRACT_ID: D.thm.1.2.proof-lower
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: s > 0; alpha in I; Delta below the Thm 1.2 value
-SOURCE_QUANTIFIERS: s, alpha, Delta
-SOURCE_CONCLUSION: for every Delta < 2 - xi(Q-alpha) - alpha^2/2 there is a measurable event of positive probability on which dim^0_H(partial B_s cap T^alpha cap T-hat^alpha) >= Delta; for every Delta < (2 - alpha^2/2)/(xi(Q-alpha)) - 1 there is a measurable event of positive probability on which dim^gamma_H(partial B_s cap T^alpha cap T-hat^alpha) >= Delta (and the same for partial B_s cap T-hat^alpha by monotonicity)
-CONSTANT_SCOPE: events depend on all data
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: thm:1.2#proof-lower-euclid, thm:1.2#proof-lower-quantum
-ROUTES: -
-ROUTE_FOR: -
-EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Euclidean case
-EDGE: thm:1.2#proof-lower-quantum | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | quantum case
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-D/sonnet
-REVIEWER: reviewer-D/sonnet
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Assembly node (the Thm 1.2 lower roots of slice A depend on it). The deduction to the metric-only variant is by aux:thick-mono (slice A). Measurable-event discussion: see thm:1.2#proof-lower-event (SOURCE_GAP S3-23/S3-25/S3-27(d)). The ess sup form of the root is assembled by slice A via aux:esssup-of-bounds with the ae-le companion from slice B.
-
 NODE: thm:1.1#proof-lower-monotone
 KIND: step
 TITLE: Monotonicity of Hausdorff dimension under inclusion: partial B_s cap T^alpha cap T-hat^alpha subset partial B_s
@@ -3040,34 +3012,6 @@ LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Step (parameter choice alpha = gamma plus arithmetic, S1-10b). S3-27(c): gamma in I iff d_gamma > 1; so Thm 1.1 quantum needs d_gamma > 1 (S1-41), supplied via aux:xi-mem-interval and ext:dg-dgamma-gt-two (inside slice A).
-
-NODE: thm:1.1#proof-lower
-KIND: step
-TITLE: Assembly: lower bound of Thm 1.1 (L3118-L3121)
-STATEMENT_SOURCE: source/paper.txt#thm1.1-proof-lower@L3118-L3121
-PROOF_SOURCE: source/paper.txt#thm1.1-proof-lower@L3118-L3121
-CONTRACT_ID: D.thm.1.1.proof-lower
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: s > 0
-SOURCE_QUANTIFIERS: s, Delta
-SOURCE_CONCLUSION: ess sup dim^0_H(partial B_s) >= 2 - xi Q + xi^2/2 and ess sup dim^gamma_H(partial B_s) >= d_gamma - 1, each in the form: for every Delta below the value, a measurable event of positive probability on which the dimension is at least Delta
-CONSTANT_SCOPE: events depend on all data
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: thm:1.1#proof-lower-euclid, thm:1.1#proof-lower-quantum
-ROUTES: -
-ROUTE_FOR: -
-EDGE: thm:1.1#proof-lower-euclid | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | alpha = xi
-EDGE: thm:1.1#proof-lower-quantum | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | alpha = gamma
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-D/sonnet
-REVIEWER: reviewer-D/sonnet
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Assembly node (the Thm 1.1 lower roots of slice A depend on it). The dependency on aux:xi-mem-interval and on the Thm 1.2 lower bound at alpha = xi and alpha = gamma is carried by the two step nodes (no transitive shortcut). The measurable event is that of thm:1.2#proof-lower-event.
 
 NODE: ext:hmp10-prop2.1
 KIND: external
@@ -4280,7 +4224,7 @@ REVIEWER: reviewer-D/sonnet
 ITEM: inv:proof:L3105
 KIND: proof-region
 SOURCE: source/paper.txt#thm1.2-proof-lower@L3105-L3117
-DISPOSITION: NODE thm:1.2#proof-lower, thm:1.2#proof-lower-euclid, thm:1.2#proof-lower-quantum, thm:1.2#proof-lower-event, thm:1.2#proof-lower-alpha-range
+DISPOSITION: NODE thm:1.2#proof-lower-euclid, thm:1.2#proof-lower-quantum, thm:1.2#proof-lower-event, thm:1.2#proof-lower-alpha-range
 REASON: proof of Thm 1.2, lower bound
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
@@ -4298,7 +4242,7 @@ REVIEWER: reviewer-D/sonnet
 ITEM: inv:proof:L3118
 KIND: proof-region
 SOURCE: source/paper.txt#thm1.1-proof-lower@L3118-L3121
-DISPOSITION: NODE thm:1.1#proof-lower, thm:1.1#proof-lower-euclid, thm:1.1#proof-lower-quantum, thm:1.1#proof-lower-monotone
+DISPOSITION: NODE thm:1.1#proof-lower-euclid, thm:1.1#proof-lower-quantum, thm:1.1#proof-lower-monotone
 REASON: proof of Thm 1.1, lower bound
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet

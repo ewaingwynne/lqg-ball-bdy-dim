@@ -20,9 +20,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: ASSUMED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -46,9 +46,9 @@ FROZEN_ABI_SHA256: 013ce982ae2560a90d967bb2723eaeaf8acb8f0156719f47bce0bfb55bd8e
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -72,9 +72,9 @@ FROZEN_ABI_SHA256: a6e7fa363b56815559e80f0571f75b30807b8c70b65c49892b64b0afbd732
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -98,9 +98,9 @@ FROZEN_ABI_SHA256: cc362f43df8c99d1a551f7dcaa89186951ef68aa338340ba399b48ed0d3c9
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -125,9 +125,9 @@ DEPS: def:supDistBall
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:supDistBall | source/paper.txt#metric-thick-pts@L310-L319 | the limit in (1.10) is taken of log of the supremum S_ε(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -148,15 +148,15 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_1_euclid_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_1_euclid_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_1_euclid_ae_le.v1
 FROZEN_ABI_SHA256: f653fb366d2ca9b72021240b0a6105c077c6534277b4ddffff4c2410fd1d3b2f
-DEPS: asm:setting, def:ballBdy, thm:1.1#proof-upper
+DEPS: asm:setting, def:ballBdy, thm:1.1#proof-upper-euclid
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.1-proof-upper@L853-L908 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.1-proof-upper@L853-L908 | statement is about the boundary ∂B_s of the D_h-ball
-EDGE: thm:1.1#proof-upper | source/paper.txt#thm1.1-proof-upper@L853-L908 | the a.s. upper bound (2.28) is the content of this proof (assembly owned by slice B)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.1#proof-upper-euclid | source/paper.txt#thm1.1-proof-upper@L861-L880 | the a.s. Euclidean upper bound (2.28) is the content of this sub-assembly (owned by slice B); the quantum half is not used
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -177,15 +177,15 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_1_euclid_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_1_euclid_lower
 FROZEN_ANCHOR_ID: thm.thm_1_1_euclid_lower.v1
 FROZEN_ABI_SHA256: 42126db212f6c4e5863456027d9464503b0b4b479a298044411bb84f9bdb1f75
-DEPS: asm:setting, def:ballBdy, thm:1.1#proof-lower
+DEPS: asm:setting, def:ballBdy, thm:1.1#proof-lower-euclid
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | statement is about the boundary ∂B_s of the D_h-ball
-EDGE: thm:1.1#proof-lower | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | the lower bound is deduced from Thm 1.2 at α = ξ (Euclidean) or α = γ (quantum), assembly owned by slice D
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.1#proof-lower-euclid | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | the Euclidean lower bound is Thm 1.2 at alpha = xi (measurable event of positive probability), owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -215,9 +215,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.1@L203-L205 | the ess sup (1.5) is the
 EDGE: thm:1.1.euclid.ae-le | source/paper.txt#thm1.1-proof-upper@L853-L908 | upper half of the equality: a.s. dimension at most the value, proved in the upper-bound proof
 EDGE: thm:1.1.euclid.lower | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | lower half of the equality: positive probability of dimension at least any Δ below the value
 EDGE: aux:esssup-of-bounds | source/paper.txt#thm1.1-esssup-remark@L207-L214 | the two bounds are combined into the ess sup identity (the paper only states the lower bound gives ess sup, L207-L214)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -238,15 +238,15 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_1_quantum_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_1_quantum_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_1_quantum_ae_le.v1
 FROZEN_ABI_SHA256: fa75f58cbf9beecf7ff0e91cde74279c19053599dca8a2bce8d64d3b1ffec899
-DEPS: asm:setting, def:ballBdy, thm:1.1#proof-upper
+DEPS: asm:setting, def:ballBdy, thm:1.1#proof-upper-quantum
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.1-proof-upper@L853-L908 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.1-proof-upper@L853-L908 | statement is about the boundary ∂B_s of the D_h-ball
-EDGE: thm:1.1#proof-upper | source/paper.txt#thm1.1-proof-upper@L853-L908 | the a.s. upper bound (2.28) is the content of this proof (assembly owned by slice B)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.1#proof-upper-quantum | source/paper.txt#thm1.1-proof-upper@L885-L908 | the a.s. quantum upper bound d_gamma - 1 is the content of this sub-assembly (owned by slice B); the Euclidean half is not used
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -267,15 +267,15 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_1_quantum_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_1_quantum_lower
 FROZEN_ANCHOR_ID: thm.thm_1_1_quantum_lower.v1
 FROZEN_ABI_SHA256: e7c875a5c2c5adb13ab926633658451d213021d5173e69cc9025e1b70306033d
-DEPS: asm:setting, def:ballBdy, thm:1.1#proof-lower
+DEPS: asm:setting, def:ballBdy, thm:1.1#proof-lower-quantum
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | statement is about the boundary ∂B_s of the D_h-ball
-EDGE: thm:1.1#proof-lower | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | the lower bound is deduced from Thm 1.2 at α = ξ (Euclidean) or α = γ (quantum), assembly owned by slice D
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.1#proof-lower-quantum | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | the quantum lower bound is Thm 1.2 at alpha = gamma (measurable event of positive probability), owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -305,9 +305,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.1@L203-L205 | the ess sup (1.5) is the
 EDGE: thm:1.1.quantum.ae-le | source/paper.txt#thm1.1-proof-upper@L853-L908 | upper half of the equality: a.s. dimension at most the value, proved in the upper-bound proof
 EDGE: thm:1.1.quantum.lower | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | lower half of the equality: positive probability of dimension at least any Δ below the value
 EDGE: aux:esssup-of-bounds | source/paper.txt#thm1.1-esssup-remark@L207-L214 | the two bounds are combined into the ess sup identity (the paper only states the lower bound gives ess sup, L207-L214)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -331,9 +331,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -363,9 +363,9 @@ EDGE: def:esssupP | source/paper.txt#sqrt83@L282-L283 | statement is about the e
 EDGE: thm:1.1.euclid | source/paper.txt#sqrt83@L282-L283 | the Euclidean ess sup of Thm 1.1 specialised at γ = √(8/3)
 EDGE: thm:1.1.quantum | source/paper.txt#sqrt83@L282-L283 | the quantum ess sup of Thm 1.1 specialised at γ = √(8/3)
 EDGE: thm:1.1.sqrt83#arith | source/paper.txt#sqrt83@L282-L283 | evaluates 2 − ξQ + ξ²/2 and d_γ − 1 to 5/4 and 3 using d_γ = 4
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -386,16 +386,16 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_metric_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_euclid_metric_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_2_euclid_metric_ae_le.v1
 FROZEN_ABI_SHA256: 3050113dcdb295b3c5c14a5d443e79496656bc08e4c54f90f72da5fdd1fb23db
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper-euclid-total
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-upper@L949-L1017 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-upper | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the upper bound (2.37) for dim⁰_H (∂B_s ∩ T̂^α) and, via Lemma 2.8, for dim^γ_H, proved in the upper-bound assembly (slice B)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-upper-euclid-total | source/paper.txt#thm1.2-proof-upper@L951-L1011 | the Euclidean upper bound (2.35)/(2.37) for dim0_H(boundary of B_s cap T-hat^alpha), alpha in the closed interval, owned by slice B
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -416,18 +416,18 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_metric_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_euclid_metric_lower
 FROZEN_ANCHOR_ID: thm.thm_1_2_euclid_metric_lower.v1
 FROZEN_ABI_SHA256: 840aedfd3f94bd1e750221ce7e1798d61a5c4cc4efbf17ff321ccbc75050df1b
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower, aux:thick-mono, ext:base-circleavg-version
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower-euclid, aux:thick-mono, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the lower bound for T^α ∩ T̂^α from Prop 5.20 (Euclidean) and [GP19b, Prop 2.5] (quantum), assembly owned by slice D
 EDGE: aux:thick-mono | source/paper.txt#thm1.2-versions@L327-L336 | the lower bound for ∂B_s ∩ T^α ∩ T̂^α gives the lower bound for the superset ∂B_s ∩ T̂^α
 EDGE: ext:base-circleavg-version | source/paper.txt#thick-pts@L298-L309 | some continuous circle-average version H must exist to apply the T^α ∩ T̂^α lower bound and then drop T^α
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Prop 5.20 in measurable-event form for T^alpha cap T-hat^alpha (any continuous version H), owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -458,9 +458,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.2@L327-L340 | the ess sup (1.5) is the
 EDGE: thm:1.2.euclid.metric.ae-le | source/paper.txt#thm1.2-proof-upper@L949-L1017 | upper half of the equality; the open interval I is inside the closed interval Ī of the companion
 EDGE: thm:1.2.euclid.metric.lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | lower half of the equality
 EDGE: aux:esssup-of-bounds | source/paper.txt#esssup@L197-L199 | combines the a.s. upper bound and the positive-probability lower bounds into the ess sup identity (1.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -481,17 +481,17 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_both_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_euclid_both_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_2_euclid_both_ae_le.v1
 FROZEN_ABI_SHA256: c68217b9e2aedeac5c84236b1e878a4e722c0f63ee853113d92774162ab0e088
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper, aux:thick-mono
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper-euclid-total, aux:thick-mono
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-upper@L949-L1017 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-upper | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the upper bound (2.37) for dim⁰_H (∂B_s ∩ T̂^α) and, via Lemma 2.8, for dim^γ_H, proved in the upper-bound assembly (slice B)
 EDGE: aux:thick-mono | source/paper.txt#thm1.2-versions@L327-L336 | ∂B_s ∩ T^α ∩ T̂^α is a subset of ∂B_s ∩ T̂^α, so its dimension is bounded by that of the metric version
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-upper-euclid-total | source/paper.txt#thm1.2-proof-upper@L951-L1011 | the Euclidean upper bound for the metric thick set T-hat^alpha, which contains the both-set (owned by slice B)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -512,17 +512,16 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_euclid_both_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_euclid_both_lower
 FROZEN_ANCHOR_ID: thm.thm_1_2_euclid_both_lower.v1
 FROZEN_ABI_SHA256: 87f5bd8c60b81566e89868cf64059b16d972a617ad164c348a9a2c6db604979e
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower, aux:thickpts-version
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower-euclid
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the lower bound for T^α ∩ T̂^α from Prop 5.20 (Euclidean) and [GP19b, Prop 2.5] (quantum), assembly owned by slice D
-EDGE: aux:thickpts-version | source/paper.txt#thick-pts@L298-L309 | Prop 5.20 is stated for the paper's circle average h_ε(z); the anchor quantifies over every continuous version H, so T^α is version independent a.s.
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Prop 5.20 in measurable-event form for T^alpha cap T-hat^alpha with any continuous version H (the version transfer aux:thickpts-version is consumed inside thm:1.2#proof-lower-event), owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -553,9 +552,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.2@L327-L340 | the ess sup (1.5) is the
 EDGE: thm:1.2.euclid.both.ae-le | source/paper.txt#thm1.2-proof-upper@L949-L1017 | upper half of the equality; the open interval I is inside the closed interval Ī of the companion
 EDGE: thm:1.2.euclid.both.lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | lower half of the equality
 EDGE: aux:esssup-of-bounds | source/paper.txt#esssup@L197-L199 | combines the a.s. upper bound and the positive-probability lower bounds into the ess sup identity (1.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -576,16 +575,16 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_metric_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_quantum_metric_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_2_quantum_metric_ae_le.v1
 FROZEN_ABI_SHA256: 506ac1fc01661640d3d68b78eb9fc2b3bb10dd342d80e43546ba432736ad1136
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper-quantum
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-upper@L949-L1017 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-upper | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the upper bound (2.37) for dim⁰_H (∂B_s ∩ T̂^α) and, via Lemma 2.8, for dim^γ_H, proved in the upper-bound assembly (slice B)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-upper-quantum | source/paper.txt#thm1.2-proof-upper@L949-L950 | the quantum upper bound for dimQ(boundary of B_s cap T-hat^alpha) via Lemma 2.8 from the Euclidean bound (sub-assembly owned by slice B)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -606,18 +605,18 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_metric_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_quantum_metric_lower
 FROZEN_ANCHOR_ID: thm.thm_1_2_quantum_metric_lower.v1
 FROZEN_ABI_SHA256: 932545fe3ffcd425713a584b725e26a3d29317f349250120603f47e0dd42706d
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower, aux:thick-mono, ext:base-circleavg-version
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower-quantum, aux:thick-mono, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the lower bound for T^α ∩ T̂^α from Prop 5.20 (Euclidean) and [GP19b, Prop 2.5] (quantum), assembly owned by slice D
 EDGE: aux:thick-mono | source/paper.txt#thm1.2-versions@L327-L336 | the lower bound for ∂B_s ∩ T^α ∩ T̂^α gives the lower bound for the superset ∂B_s ∩ T̂^α
 EDGE: ext:base-circleavg-version | source/paper.txt#thick-pts@L298-L309 | some continuous circle-average version H must exist to apply the T^α ∩ T̂^α lower bound and then drop T^α
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-lower-quantum | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | [GP19b, Prop 2.5] applied pathwise to X = boundary of B_s cap T-hat^alpha on the measurable event of the Euclidean bound, owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -648,9 +647,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.2@L327-L340 | the ess sup (1.5) is the
 EDGE: thm:1.2.quantum.metric.ae-le | source/paper.txt#thm1.2-proof-upper@L949-L1017 | upper half of the equality; the open interval I is inside the closed interval Ī of the companion
 EDGE: thm:1.2.quantum.metric.lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | lower half of the equality
 EDGE: aux:esssup-of-bounds | source/paper.txt#esssup@L197-L199 | combines the a.s. upper bound and the positive-probability lower bounds into the ess sup identity (1.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -671,17 +670,17 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_both_ae_le.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_quantum_both_ae_le
 FROZEN_ANCHOR_ID: thm.thm_1_2_quantum_both_ae_le.v1
 FROZEN_ABI_SHA256: 1490245b6aa8afbaed50f3f8638af5971638d8ded7e3fdfe361b399a87369564
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper, aux:thick-mono
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-upper-quantum, aux:thick-mono
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-upper@L949-L1017 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-upper | source/paper.txt#thm1.2-proof-upper@L949-L1017 | the upper bound (2.37) for dim⁰_H (∂B_s ∩ T̂^α) and, via Lemma 2.8, for dim^γ_H, proved in the upper-bound assembly (slice B)
 EDGE: aux:thick-mono | source/paper.txt#thm1.2-versions@L327-L336 | ∂B_s ∩ T^α ∩ T̂^α is a subset of ∂B_s ∩ T̂^α, so its dimension is bounded by that of the metric version
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-upper-quantum | source/paper.txt#thm1.2-proof-upper@L949-L950 | the quantum upper bound for the metric thick set T-hat^alpha, which contains the both-set (owned by slice B)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -702,17 +701,16 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/thm_1_2_quantum_both_lower.lean
 FROZEN_DECL: LQGBallBdyDim.thm_1_2_quantum_both_lower
 FROZEN_ANCHOR_ID: thm.thm_1_2_quantum_both_lower.v1
 FROZEN_ABI_SHA256: 029e6bea7cb25be424d47229059184a9d554ab20a2ee8aa5d7e3cdd019830cc4
-DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower, aux:thickpts-version
+DEPS: asm:setting, def:ballBdy, def:metricThickPts, thm:1.2#proof-lower-quantum
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.2@L327-L340 | statement and proof are stated and proved in the standing setting (γ, D, h)
 EDGE: def:ballBdy | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | statement is about the boundary ∂B_s of the D_h-ball
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the intersected set T̂^α is the metric thick point set of (1.10)
-EDGE: thm:1.2#proof-lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | the lower bound for T^α ∩ T̂^α from Prop 5.20 (Euclidean) and [GP19b, Prop 2.5] (quantum), assembly owned by slice D
-EDGE: aux:thickpts-version | source/paper.txt#thick-pts@L298-L309 | Prop 5.20 is stated for the paper's circle average h_ε(z); the anchor quantifies over every continuous version H, so T^α is version independent a.s.
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.2#proof-lower-quantum | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | [GP19b, Prop 2.5] on the measurable event of the Euclidean lower bound, for any continuous version H (version transfer consumed inside thm:1.2#proof-lower-event), owned by slice D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -743,9 +741,9 @@ EDGE: def:esssupP | source/paper.txt#thm1.2@L327-L340 | the ess sup (1.5) is the
 EDGE: thm:1.2.quantum.both.ae-le | source/paper.txt#thm1.2-proof-upper@L949-L1017 | upper half of the equality; the open interval I is inside the closed interval Ī of the companion
 EDGE: thm:1.2.quantum.both.lower | source/paper.txt#thm1.2-proof-lower@L3105-L3117 | lower half of the equality
 EDGE: aux:esssup-of-bounds | source/paper.txt#esssup@L197-L199 | combines the a.s. upper bound and the positive-probability lower bounds into the ess sup identity (1.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -773,9 +771,9 @@ EDGE: asm:setting | source/paper.txt#thm1.2-empty-proof@L951-L1017 | statement a
 EDGE: def:ballBdy | source/paper.txt#thm1.2-empty@L338-L340 | statement is about ∂B_s
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-empty@L338-L340 | statement is about T̂^α
 EDGE: thm:1.2.empty#proof | source/paper.txt#thm1.2-empty-proof@L951-L1017 | the emptiness is shown at the end of Step 3 of the upper-bound proof (assembly owned by slice B)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -788,9 +786,9 @@ STATEMENT_SOURCE: source/paper.txt#thm1.1-esssup-remark@L207-L214
 PROOF_SOURCE: source/paper.txt#esssup@L197-L199
 CONTRACT_ID: aux.esssup_of_bounds
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: Y : Ω → [0,∞] an arbitrary function (not assumed measurable); c ∈ [0,∞); a.s. Y ≤ c; for every real Δ < c there is a measurable E with P[E] > 0 and Y ≥ Δ on E
-SOURCE_QUANTIFIERS: ∀ P probability measure; ∀ Y; ∀ c
-SOURCE_CONCLUSION: esssupP P Y = c
+SOURCE_HYPOTHESES: Y : Ω → [0,∞] an arbitrary function (not assumed measurable); c a real number; a.s. Y ≤ ofReal c; for every real Δ < c there is a measurable E with P[E] > 0 and ofReal Δ ≤ Y on E
+SOURCE_QUANTIFIERS: ∀ P probability measure; ∀ Y; ∀ c real
+SOURCE_CONCLUSION: esssupP P Y = ofReal c (outer-measure esssupP; for c ≤ 0 both sides are 0 and the lower hypothesis is vacuous)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -800,9 +798,9 @@ DEPS: def:esssupP
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:esssupP | source/paper.txt#esssup@L197-L199 | unfolds the ess sup (1.5) as the sup of {x : P[x ≤ Y] > 0} with P an outer measure
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -826,9 +824,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -853,9 +851,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thick-pts@L298-L309 | h and P are the setting objects whose circle-average versions are compared (equality at rational (ε,z), then continuity)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -880,9 +878,9 @@ DEPS: ext:kpz-thm1.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:kpz-thm1.3 | source/paper.txt#thm1.5-proof@L427-L434 | the paper cites [GM19c, Thm 1.2] and companions; in this project the statement is the sealed KPZ anchor (ruling R1), re-exported
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -903,16 +901,15 @@ FROZEN_FILE: LQGBallBdyDim/Frozen/Anchors/hypotheses_satisfiable.lean
 FROZEN_DECL: LQGBallBdyDim.hypotheses_satisfiable
 FROZEN_ANCHOR_ID: thm.hypotheses_satisfiable.v1
 FROZEN_ABI_SHA256: 16a4edfeda0032a5fc2482ca48856775b5da49df69dd68ebccb0916c5209341e
-DEPS: thm:1.5, ext:base-gff-existence, ext:base-normalized-wpgff, ext:base-circleavg-version
+DEPS: thm:1.5, ext:base-normalized-wpgff, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5 | source/paper.txt#thm1.5@L423-L426 | existence of D
-EDGE: ext:base-gff-existence | source/paper.txt#setting@L187-L189 | existence of a whole-plane GFF on a probability space
 EDGE: ext:base-normalized-wpgff | source/paper.txt#setting@L187-L189 | the unit-circle normalization can be imposed on a whole-plane GFF
 EDGE: ext:base-circleavg-version | source/paper.txt#thick-pts@L298-L309 | existence of a continuous circle-average version H of h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -937,9 +934,9 @@ DEPS: ext:dg-dgamma-gt-two
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dg-dgamma-gt-two | source/paper.txt#xi-mem@L342-L354 | r = 2(2 − ξQ + ξ²/2) > 0 needs d_γ > 1, supplied by d_γ > 2; the remaining checks (abs(γ − ξ) < √r) are γ-only arithmetic
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -963,9 +960,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -989,39 +986,13 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Quoted in the corpus at S1-10/S1-41 and in the pinned secondary DFG+19 (d_γ > 2 from DG18). Base provides d_γ > 1 only conditionally (S1-41).
-
-NODE: ext:base-gff-existence
-KIND: external
-TITLE: Base library: existence of a whole-plane GFF on a probability space
-STATEMENT_SOURCE: external:base-LQGMetric#gff-existence
-PROOF_SOURCE: external:base-LQGMetric#proof
-CONTRACT_ID: ext.base_gff_existence
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: see statement
-SOURCE_CONCLUSION: there exist a probability space and a random distribution h that is a whole-plane GFF
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: -
-ROUTES: -
-ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
-EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
-LEAN_STATUS: EXTERNAL
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Base-formalization fact (Lean-orchestration input for aux:nonvacuity); the paper takes existence of the GFF for granted (Appendix A).
 
 NODE: ext:base-normalized-wpgff
 KIND: external
@@ -1041,13 +1012,13 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: See S1 'K1.5 gap' note: audit records that this witness may need to be supplied; Lean orchestration, not a graph gap.
+NOTE: See S1 'K1.5 gap' note: audit records that this witness may need to be supplied; Lean orchestration, not a graph gap. Depends on plain GFF existence plus the normalization constant.
 
 NODE: ext:base-circleavg-version
 KIND: external
@@ -1056,9 +1027,9 @@ STATEMENT_SOURCE: external:base-LQGMetric#circleavg-version
 PROOF_SOURCE: external:base-LQGMetric#proof
 CONTRACT_ID: ext.base_circleavg_version
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: h a random distribution with circle averages defined a.s. (e.g. whole-plane GFF)
+SOURCE_HYPOTHESES: h a normalized whole-plane GFF on a probability space (Ω, P) (base IsNormalizedWPGFF)
 SOURCE_QUANTIFIERS: see statement
-SOURCE_CONCLUSION: there exists H jointly continuous on (0,∞) × C with H(ε,z) = h_ε(z) a.s. for each (ε,z)
+SOURCE_CONCLUSION: there exists H : ℝ → ℂ → Ω → ℝ with DFGPS.IsCircleAvgVersion h P H, i.e. H jointly continuous on (0,∞) × C and H(ε,z) = h_ε(z) a.s. for each fixed (ε,z)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -1067,9 +1038,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1082,441 +1053,442 @@ KIND: heading
 SOURCE: source/paper.txt#heading-L169@L169-L169
 DISPOSITION: EXCLUDED
 REASON: section heading (1.2); no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.3
 KIND: display
 SOURCE: source/paper.txt#eq-1.3@L172-L172
 DISPOSITION: NODE asm:setting
 REASON: definition of ξ = γ/d_γ and Q = 2/γ + γ/2; parameters of the standing setting (spec §4), with d_γ the base dGamma
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.4
 KIND: display
 SOURCE: source/paper.txt#eq-1.4@L180-L180
 DISPOSITION: EXCLUDED
 REASON: standard definition of Hausdorff content and dimension; realised by Mathlib dimH and the KPZ dimQ (S1-02), no independent obligation and no graph node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L186:MP10
 KIND: citation
 SOURCE: source/paper.txt#cite-L186-MP10@L186-L186
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution (background on Hausdorff dimension)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.5
 KIND: display
 SOURCE: source/paper.txt#eq-1.5@L199-L199
 DISPOSITION: NODE def:esssupP, aux:esssup-of-bounds
 REASON: the ess sup definition is the frozen definition anchor; the step aux:esssup-of-bounds extracts the equality from the two bounds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.1
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.1@L203-L203
 DISPOSITION: NODE thm:1.1.euclid, thm:1.1.euclid.ae-le, thm:1.1.euclid.lower, thm:1.1.quantum, thm:1.1.quantum.ae-le, thm:1.1.quantum.lower, thm:1.1.sqrt83, aux:esssup-of-bounds
 REASON: Thm 1.1 splits into the ess sup roots and their ae-le and lower companions (R2); the sqrt(8/3) values are an R3 root
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.6
 KIND: display
 SOURCE: source/paper.txt#eq-1.6@L205-L205
 DISPOSITION: NODE thm:1.1.euclid, thm:1.1.euclid.ae-le, thm:1.1.euclid.lower, thm:1.1.quantum, thm:1.1.quantum.ae-le, thm:1.1.quantum.lower
 REASON: the displayed ess sup equalities of Thm 1.1 are the Euclidean and quantum roots and their companions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:figure:1
 KIND: heading
 SOURCE: source/paper.txt#figure-1@L268-L268
 DISPOSITION: EXCLUDED
 REASON: Figure 1 and caption (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L271:DG18
 KIND: citation
 SOURCE: source/paper.txt#cite-L271-DG18@L271-L271
 DISPOSITION: EXCLUDED
 REASON: Figure 1 caption citation (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L286:DG18
 KIND: citation
 SOURCE: source/paper.txt#cite-L286-DG18@L286-L286
 DISPOSITION: EXCLUDED
 REASON: numerical bounds (1.7)/(1.8) from known d_gamma estimates (exposition; not a root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.7
 KIND: display
 SOURCE: source/paper.txt#eq-1.7@L288-L288
 DISPOSITION: EXCLUDED
 REASON: numerical bound from known d_gamma estimates (exposition; not a root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.8
 KIND: display
 SOURCE: source/paper.txt#eq-1.8@L292-L292
 DISPOSITION: EXCLUDED
 REASON: numerical bound from known d_gamma estimates (exposition; not a root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L295:GP19b
 KIND: citation
 SOURCE: source/paper.txt#cite-L295-GP19b@L295-L295
 DISPOSITION: EXCLUDED
 REASON: attribution in the remark that Euclidean and quantum dimensions of ∂B_s are not KPZ-related (exposition; feeds no root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L297
 KIND: heading
 SOURCE: source/paper.txt#heading-L297@L297-L297
 DISPOSITION: EXCLUDED
 REASON: section heading (1.3); no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L299:HMP10
 KIND: citation
 SOURCE: source/paper.txt#cite-L299-HMP10@L299-L299
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution (origin of the definition of thick points)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.9
 KIND: display
 SOURCE: source/paper.txt#eq-1.9@L305-L305
 DISPOSITION: NODE aux:thickpts-version
 REASON: definition of T^α needs a version of the circle average (S1-05, AUTO-2); the thick point set itself is the reused KPZ thickPts, the step records version independence
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.10
 KIND: display
 SOURCE: source/paper.txt#eq-1.10@L318-L318
 DISPOSITION: NODE def:metricThickPts, def:supDistBall
 REASON: the metric thick points and the ball diameter in (1.10) are the two frozen definition anchors
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.2
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.2@L327-L327
 DISPOSITION: NODE thm:1.2.euclid.metric, thm:1.2.euclid.metric.ae-le, thm:1.2.euclid.metric.lower, thm:1.2.euclid.both, thm:1.2.euclid.both.ae-le, thm:1.2.euclid.both.lower, thm:1.2.quantum.metric, thm:1.2.quantum.metric.ae-le, thm:1.2.quantum.metric.lower, thm:1.2.quantum.both, thm:1.2.quantum.both.ae-le, thm:1.2.quantum.both.lower, thm:1.2.empty, aux:thick-mono, aux:thickpts-version, aux:esssup-of-bounds
 REASON: Thm 1.2 splits into esssup roots, ae-le and lower companions for the four (dimension, variant) combinations, plus the emptiness root; variants related by aux:thick-mono, T^α version by aux:thickpts-version
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.11
 KIND: display
 SOURCE: source/paper.txt#eq-1.11@L335-L335
 DISPOSITION: NODE thm:1.2.euclid.metric, thm:1.2.euclid.metric.ae-le, thm:1.2.euclid.metric.lower, thm:1.2.euclid.both, thm:1.2.euclid.both.ae-le, thm:1.2.euclid.both.lower, thm:1.2.quantum.metric, thm:1.2.quantum.metric.ae-le, thm:1.2.quantum.metric.lower, thm:1.2.quantum.both, thm:1.2.quantum.both.ae-le, thm:1.2.quantum.both.lower
 REASON: the displayed equalities (1.11) are the eight ess sup roots and their companions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L356:GP19b
 KIND: citation
 SOURCE: source/paper.txt#cite-L356-GP19b@L356-L356
 DISPOSITION: EXCLUDED
 REASON: remark (1.12) on dim^gamma of metric thick points and expectations (exposition; not proved here)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.12
 KIND: display
 SOURCE: source/paper.txt#eq-1.12@L359-L359
 DISPOSITION: EXCLUDED
 REASON: remark (1.12) on dim^gamma of metric thick points and expectations (exposition; not proved here)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L369
 KIND: heading
 SOURCE: source/paper.txt#heading-L369@L369-L369
 DISPOSITION: EXCLUDED
 REASON: section heading (1.4); no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:definition:1.3
 KIND: definition
 SOURCE: source/paper.txt#definition-1.3@L374-L374
 DISPOSITION: NODE asm:setting
 REASON: definition of length, length space, internal metric and continuous metric; covered by the standing setting (spec §4)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.13
 KIND: display
 SOURCE: source/paper.txt#eq-1.13@L386-L386
 DISPOSITION: NODE asm:setting
 REASON: internal metric; covered by the standing setting (spec §4)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:definition:1.4
 KIND: definition
 SOURCE: source/paper.txt#definition-1.4@L395-L395
 DISPOSITION: NODE asm:setting
 REASON: definition of the γ-LQG metric (Axioms I-IV); covered by the standing setting (spec §4), base IsStrongLQGMetric
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.14
 KIND: display
 SOURCE: source/paper.txt#eq-1.14@L410-L410
 DISPOSITION: NODE asm:setting
 REASON: Weyl scaling formula of Axiom III; part of the LQG metric definition (standing setting)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.15
 KIND: display
 SOURCE: source/paper.txt#eq-1.15@L420-L420
 DISPOSITION: NODE asm:setting
 REASON: conformal coordinate change of Axiom IV; part of the LQG metric definition (standing setting)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L422:DDDF19
 KIND: citation
 SOURCE: source/paper.txt#cite-L422-DDDF19@L422-L422
 DISPOSITION: NODE ext:kpz-thm1.3
 REASON: list of the papers proving Thm 1.5; the combined result is the single external leaf (sealed KPZ anchor)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.5
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.5@L423-L423
 DISPOSITION: NODE thm:1.5, ext:kpz-thm1.3
 REASON: re-export of the existence and uniqueness result; its proof is the cited external result
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L427:DDDF19
 KIND: citation
 SOURCE: source/paper.txt#cite-L427-DDDF19@L427-L427
 DISPOSITION: NODE ext:kpz-thm1.3
 REASON: tightness input of the cited proof of Thm 1.5; subsumed by the external leaf
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L427:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L427-GM19c@L427-L427
 DISPOSITION: NODE ext:kpz-thm1.3
 REASON: [GM19c, Thm 1.2] is the whole-plane existence and uniqueness result that is the content of the external leaf
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L428:GM19d
 KIND: citation
 SOURCE: source/paper.txt#cite-L428-GM19d@L428-L428
 DISPOSITION: NODE ext:kpz-thm1.3
 REASON: supporting inputs of [GM19c, Thm 1.2]; subsumed by the external leaf
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L431:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L431-GM19c@L431-L431
 DISPOSITION: EXCLUDED
 REASON: [GM19c, Remark 1.5] extends D_h to other domains U; every root is stated for U = C (S1-13), so it feeds no root
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L433:GM19b
 KIND: citation
 SOURCE: source/paper.txt#cite-L433-GM19b@L433-L433
 DISPOSITION: EXCLUDED
 REASON: [GM19b, Thm 1.1] gives Axiom IV for non-affine conformal maps; roots only use U = C where φ is affine (S1-13), so it feeds no root
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L441
 KIND: heading
 SOURCE: source/paper.txt#heading-L441@L441-L441
 DISPOSITION: EXCLUDED
 REASON: Section 1.5 outline (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L454
 KIND: heading
 SOURCE: source/paper.txt#heading-L454@L454-L454
 DISPOSITION: EXCLUDED
 REASON: Section 1.6 basic notation (notation is tracked in CONVENTIONS)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.16
 KIND: display
 SOURCE: source/paper.txt#eq-1.16@L470-L470
 DISPOSITION: EXCLUDED
 REASON: Section 1.6 basic notation (notation is tracked in CONVENTIONS)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L187:setting-normalization
 KIND: proof-region
 SOURCE: source/paper.txt#setting-normalization@L187-L190
 DISPOSITION: NODE asm:setting
 REASON: restriction to U = C and the whole-plane GFF h with unit-circle average 0; the remark that other cases follow by absolute continuity is exposition and unused
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L190:dimension-definitions
 KIND: definition
 SOURCE: source/paper.txt#dimension-definitions@L190-L194
 DISPOSITION: EXCLUDED
 REASON: definitions of dim⁰_H and dim^γ_H (Euclidean and quantum Hausdorff dimension), realised by Mathlib dimH and KPZ dimQ (S1-02); no independent obligation
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L195:ball
 KIND: definition
 SOURCE: source/paper.txt#ball-bdy@L195-L196
 DISPOSITION: NODE def:ballBdy
 REASON: definition of B_s and its boundary ∂B_s (the remark that ∂B_s is typically disconnected is exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L207:esssup-remark
 KIND: proof-region
 SOURCE: source/paper.txt#thm1.1-esssup-remark@L207-L217
 DISPOSITION: EXCLUDED
 REASON: exposition on why only ess sup is computed (Frostman lower bound, missing zero-one law); consumed as the justification of aux:esssup-of-bounds but states no claim used by a proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L282:sqrt83
 KIND: claim
 SOURCE: source/paper.txt#sqrt83@L282-L283
 DISPOSITION: NODE thm:1.1.sqrt83, thm:1.1.sqrt83#arith
 REASON: special case γ = √(8/3): ξ = 1/√6, Q = 5/√6 and the ess sups are 5/4 and 3; modelled as the R3 root and its arithmetic step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L294:kpz-remark
 KIND: proof-region
 SOURCE: source/paper.txt#kpz-remark@L294-L295
 DISPOSITION: EXCLUDED
 REASON: remark that Thm 1.1 dimensions are not related by the KPZ formula (exposition; feeds no root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
-
-ITEM: inv:L309:thick-heuristic
-KIND: proof-region
-SOURCE: source/paper.txt#thick-heuristic@L321-L324
-DISPOSITION: EXCLUDED
-REASON: heuristic comparison of T^α and T̂^α (heavy tail, sets differ, similar properties expected); exposition feeding no root
-COVERAGE_STATUS: PROPOSED
-EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L338:thm1.2-empty-clause
 KIND: theorem
 SOURCE: source/paper.txt#thm1.2-empty@L338-L340
 DISPOSITION: NODE thm:1.2.empty
 REASON: the last sentence of Thm 1.2 (emptiness for α outside the closed interval) is the emptiness root; its proof assembly is owned by slice B
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L342:interval-remark
 KIND: proof-region
 SOURCE: source/paper.txt#interval-remark@L342-L346
 DISPOSITION: EXCLUDED
 REASON: remark that the open interval is exactly where the right sides of (1.11) are positive; not used by any proof and not a root (S1-08 advises not formalising it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L347:maximizers
 KIND: claim
 SOURCE: source/paper.txt#maximizers@L347-L354
 DISPOSITION: NODE aux:xi-mem-interval
 REASON: the formula is maximised at α = ξ (Euclidean) and α = γ (quantum), recovering Thm 1.1; the membership of ξ and γ in the open interval is the root aux:xi-mem-interval (S1-10b); the value identity at α = γ belongs to slice D's lower-bound assembly
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L361:expect-T-version
 KIND: proof-region
 SOURCE: source/paper.txt#expect-T-version@L361-L363
 DISPOSITION: EXCLUDED
 REASON: analogous statements with T^α ∩ T̂^α and the expectation that Thm 1.2 holds for T^α alone (exposition; not proved here)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L435:multiplicative-constant
 KIND: proof-region
 SOURCE: source/paper.txt#multiplicative-constant@L435-L439
 DISPOSITION: EXCLUDED
 REASON: normalization convention for the multiplicative constant of D_h (exposition; every root quantifies over all strong LQG metrics D)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
+REVIEWER: reviewer-A/sonnet
+
+ITEM: inv:L321:thick-heuristic
+KIND: proof-region
+SOURCE: source/paper.txt#thick-heuristic@L321-L324
+DISPOSITION: EXCLUDED
+REASON: heuristic comparison of T^α and T̂^α (heavy tail, sets differ, similar properties expected); exposition feeding no root (spec section 7 lists L321-L324)
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
 REVIEWER: -
+
 
 ## Report
 

@@ -1581,35 +1581,6 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Sub-assembly 'quantum' of thm:1.1#proof-upper (L885-L908).
 
-NODE: thm:1.1#proof-upper
-KIND: step
-TITLE: Upper bounds of Theorem 1.1 (assembly: Euclidean and quantum)
-STATEMENT_SOURCE: source/paper.txt#thm-1.1@L203-L207
-PROOF_SOURCE: source/paper.txt#proof-thm-1.1-upper@L853-L908
-CONTRACT_ID: B.thm.1.1.proof.upper
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: s>0
-SOURCE_CONCLUSION: a.s. dim^0_H(boundary of B_s) <= 2-xi Q+xi^2/2 and a.s. dim^gamma_H(boundary of B_s) <= d_gamma-1
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: asm:setting, thm:1.1#proof-upper-euclid, thm:1.1#proof-upper-quantum
-ROUTES: -
-ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#proof-thm-1.1-upper@L853-L908 | standing setting
-EDGE: thm:1.1#proof-upper-euclid | source/paper.txt#proof-thm-1.1-upper@L861-L880 | Euclidean upper bound
-EDGE: thm:1.1#proof-upper-quantum | source/paper.txt#proof-thm-1.1-upper@L885-L908 | quantum upper bound
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Consumed by thm:1.1.euclid.ae-le and thm:1.1.quantum.ae-le (slice A); the sub-assemblies -euclid and -quantum exist so A may cite only the relevant half.
-
 NODE: lem:2.8
 KIND: lemma
 TITLE: Quantum dimension of a set of metric thick points vs Euclidean dimension
@@ -1928,35 +1899,6 @@ LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Countable union over n of V_n and delta=1/n (countable stability).
-
-NODE: thm:1.2#proof-upper
-KIND: step
-TITLE: Upper bounds of Theorem 1.2 for alpha in the closed interval (assembly)
-STATEMENT_SOURCE: source/paper.txt#thm-1.2@L327-L340
-PROOF_SOURCE: source/paper.txt#proof-thm-1.2-upper@L949-L1011
-CONTRACT_ID: B.thm.1.2.proof.upper
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: s>0, alpha in I-bar
-SOURCE_CONCLUSION: a.s. dim^0_H(boundary of B_s intersect T-hat^alpha) <= 2-xi(Q-alpha)-alpha^2/2 and a.s. dim^gamma_H(boundary of B_s intersect T-hat^alpha) <= (2-alpha^2/2)/(xi(Q-alpha))-1
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: asm:setting, thm:1.2#proof-upper-euclid-total, thm:1.2#proof-upper-quantum
-ROUTES: -
-ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#proof-thm-1.2-upper@L949-L1011 | standing setting
-EDGE: thm:1.2#proof-upper-euclid-total | source/paper.txt#proof-thm-1.2-upper@L951-L1011 | Euclidean part
-EDGE: thm:1.2#proof-upper-quantum | source/paper.txt#proof-thm-1.2-upper@L949-L950 | quantum part via Lemma 2.8
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Consumed by the ae-le companions of Thm 1.2 (slice A), through aux:thick-mono for the 'both' variants (slice A). The source proves the bound for T-hat^alpha only. The emptiness outside I-bar is thm:1.2.empty#proof, not part of this assembly.
 
 NODE: thm:1.2.empty#positive-exponent
 KIND: step
@@ -3263,7 +3205,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proof:L853
 KIND: proof-region
 SOURCE: source/paper.txt#proof-thm-1.1-upper@L853-L860
-DISPOSITION: NODE thm:1.1#proof-upper, thm:1.1#proof-upper-reduce
+DISPOSITION: NODE thm:1.1#proof-upper-reduce
 REASON: opening of the proof of Thm 1.1 upper bound
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -3362,7 +3304,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proof:L949
 KIND: proof-region
 SOURCE: source/paper.txt#proof-thm-1.2-upper@L949-L1017
-DISPOSITION: NODE thm:1.2#proof-upper, thm:1.2#proof-upper-reduce, thm:1.2#proof-upper-step2, thm:1.2#proof-upper-step3-count, thm:1.2#proof-upper-euclid, thm:1.2#proof-upper-euclid-total, thm:1.2#proof-upper-quantum, thm:1.2#interval-in-range, thm:1.2.empty#proof, thm:1.2.empty#positive-exponent, thm:1.2.empty#no-points, thm:1.2.empty#large-alpha
+DISPOSITION: NODE thm:1.2#proof-upper-reduce, thm:1.2#proof-upper-step2, thm:1.2#proof-upper-step3-count, thm:1.2#proof-upper-euclid, thm:1.2#proof-upper-euclid-total, thm:1.2#proof-upper-quantum, thm:1.2#interval-in-range, thm:1.2.empty#proof, thm:1.2.empty#positive-exponent, thm:1.2.empty#no-points, thm:1.2.empty#large-alpha
 REASON: Thm 1.2 upper-bound proof including the emptiness clause
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
