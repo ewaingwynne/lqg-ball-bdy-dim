@@ -1,12 +1,12 @@
 import LQGBallBdyDim.Internal.Sec4.Lemma43Metric
+import LQGBallBdyDim.Internal.Sec4.Lemma43Harm
 
 /-!
 # Lemma 4.3 (assembly) and the scale-0 locality (4.8)
 
-* `lemma_4_3_of_rest` : the locality of `E_{z,j}` follows from the locality of the remaining conditions
-  7, 8, 9 (hypothesis `hrest`; the conditions 1-6 and 10 are proved in `Lemma43Circle`, `Lemma43Metric`).
-  This is a *conditional helper*: `hrest` is not proved in this file (condition 7 needs Lemma 4.4, and
-  conditions 8, 9 need the a.s. continuity of the circle Fourier modes in the radius).
+* `lemma_4_3_of_cond7` : the locality of `E_{z,j}` (Lemma 4.3), whose only hypothesis is the locality of the
+  condition-7 event `h ⁻¹' cond7Ev c7 z j` (Lemma 4.4; to be supplied by the trace-determined condition 7).
+  Conditions 1-6 and 10 are proved in `Lemma43Circle`, `Lemma43Metric`, conditions 8, 9 in `Lemma43Harm`.
 * `measurableSet_Ez0_traceSigma` : `E_{z,0} ∈ σ(h|_{∂B_{ε_0}(z)})` (4.8), exactly (no a.s. needed).
 -/
 
@@ -33,16 +33,17 @@ theorem preimage_Ezj_eq {Ω : Type} (h : Ω → DistC) (μ : Measure DistC)
   simp only [Ezj, Ezj16, mem_preimage, mem_inter_iff]
   tauto
 
-/-- **Lemma 4.3** for `E_{z,j}` (`j ≥ 1`), conditional on the locality `hrest` of conditions 7, 8, 9. -/
-theorem lemma_4_3_of_rest (hD : IsStrongLQGMetric p.γ p.D) {Ω : Type} [MeasurableSpace Ω]
+/-- **Lemma 4.3** for `E_{z,j}` (`j ≥ 1`), modulo the locality `h7` of condition 7 (Lemma 4.4). -/
+theorem lemma_4_3_of_cond7 (hD : IsStrongLQGMetric p.γ p.D) {Ω : Type} [MeasurableSpace Ω]
     {P : Measure Ω} [IsProbabilityMeasure P] {h : Ω → DistC} (hh : IsWholePlaneGFF h P)
     (μ : Measure DistC) (c7 : Set (DistOn (ballO 0 (1 / 3)))) (z : ℂ) {j : ℕ} (hj : 1 ≤ j)
-    (hrest : AEEventIn P (MeasurableSpace.comap h (annSigma z j))
-      (h ⁻¹' (cond7Ev c7 z j ∩ cond8 p z j ∩ cond9 p z j))) :
+    (h7 : AEEventIn P (MeasurableSpace.comap h (annSigma z j)) (h ⁻¹' cond7Ev c7 z j)) :
     AEEventIn P (MeasurableSpace.comap h (annSigma z j)) (h ⁻¹' Ezj p μ c7 z j) := by
   rw [preimage_Ezj_eq]
-  exact aeEventIn_inter (aeEventIn_inter (aeEventIn_circle_part p hh μ z hj)
-    (aeEventIn_metric_part p hD hh z hj)) hrest
+  refine aeEventIn_inter (aeEventIn_inter (aeEventIn_circle_part p hh μ z hj)
+    (aeEventIn_metric_part p hD hh z hj)) ?_
+  rw [preimage_inter, preimage_inter]
+  exact aeEventIn_inter (aeEventIn_inter h7 (aeEventIn_cond8 p hh z hj)) (aeEventIn_cond9 p hh z hj)
 
 /-! ### (4.8): `E_{z,0} ∈ σ(h|_{∂B_{ε_0}(z)})` -/
 
