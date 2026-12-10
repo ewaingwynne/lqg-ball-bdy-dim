@@ -71,15 +71,84 @@ theorem cond10_mono_ae {p p' : EvPar} (μ : Measure DistC) [IsProbabilityMeasure
 
 variable {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω} {h : Ω → DistC} {H : ℝ → ℂ → Ω → ℝ}
 
+/-- the deterministic core with a general majorant `αp ≥ max α 0` of the exponent: diameter of `A_{ε_j,ε_{j-1}/3}(z)` from the diameters of the lateral metric on the cover. -/
+theorem diam_annJ_le_of_cover_gen {ξ A κ α αp c Ct B : ℝ} (hξ : 0 < ξ) (hA : 0 ≤ A) (hB : 0 ≤ B) (hαp : α ≤ αp) (h0αp : 0 ≤ αp)
+    (hq : ξ * αp / 2 < κ)
+    {z : ℂ} {j : ℕ} (hj : 1 ≤ j) {D D' : ContMetric} {F : C(ℂ, ℝ)} {G : ℝ → ℝ}
+    (hweyl : ∀ x y : ℂ, ENNReal.ofReal (D'.1 (x, y)) = weylScale ξ F D x y)
+    (hF : ∀ k < dagM j, ∀ w ∈ dagAnn z j k, F w = -G ‖w - z‖)
+    (hG : ∀ r, epsJ j ≤ r → r ≤ epsJ (j - 1) / 3 →
+      G r ≤ c + α * Real.log (epsJ (j - 1) / r) + Ct)
+    (hE : ∀ k < dagM j, Blueprint.internalDiam D' (dagAnn z j k : Set ℂ) (dagAnn z j k) ≤
+      ENNReal.ofReal (A * Real.exp (-(κ * k)) * B)) :
+    Blueprint.internalDiam D (annJ z j) (annJ z j) ≤
+      ENNReal.ofReal (A * B * Real.exp (ξ * (c + αp * (Real.log 3 + 1) + Ct)) /
+        (1 - Real.exp (ξ * αp / 2 - κ))) := by
+  set q : ℝ := Real.exp (ξ * αp / 2 - κ) with hqdef
+  have hq1 : q < 1 := by rw [hqdef, ← Real.exp_zero]; exact Real.exp_lt_exp.2 (by linarith)
+  have hq0 : 0 < q := Real.exp_pos _
+  set K0 : ℝ := Real.exp (ξ * (c + αp * (Real.log 3 + 1) + Ct)) with hK0
+  -- per-annulus bound
+  have hk : ∀ k < dagM j, Blueprint.internalDiam D (dagAnn z j k : Set ℂ) (dagAnn z j k) ≤
+      ENNReal.ofReal (A * B * K0 * q ^ k) := by
+    intro k hkM
+    set s : ℝ := c + αp * (Real.log 3 + 1 + (k : ℝ) / 2) + Ct with hs
+    have hopen : IsOpen (dagAnn z j k) := (Blueprint.annulus z _ _).isOpen
+    have hlow : ∀ x ∈ dagAnn z j k, -(ξ * s) ≤ ξ * F x := by
+      intro x hx
+      have hx' := mem_dagAnn.1 hx
+      rw [hF k hkM x hx]
+      have hr1 : epsJ j ≤ ‖x - z‖ := (epsJ_le_dagA j k).trans hx'.1.le
+      have hr2 : ‖x - z‖ ≤ epsJ (j - 1) / 3 := hx'.2.le.trans (dagB_le hj k)
+      have hr0 : 0 < ‖x - z‖ := lt_of_lt_of_le (epsJ_pos j) hr1
+      have hGx := hG _ hr1 hr2
+      have hl1 := log_ratio_le_cover hj hkM hx'.1
+      have hl0 := log_ratio_nonneg_cover hj hr2 hr0
+      have : α * Real.log (epsJ (j - 1) / ‖x - z‖) ≤ αp * (Real.log 3 + 1 + (k : ℝ) / 2) :=
+        calc _ ≤ αp * Real.log (epsJ (j - 1) / ‖x - z‖) :=
+              mul_le_mul_of_nonneg_right hαp hl0
+          _ ≤ _ := mul_le_mul_of_nonneg_left hl1 h0αp
+      have : G ‖x - z‖ ≤ s := by rw [hs]; linarith
+      nlinarith
+    have hW := internalDiam_ge_addFun hopen hweyl hlow
+    have e1 : ENNReal.ofReal (Real.exp (ξ * s)) * ENNReal.ofReal (Real.exp (-(ξ * s))) = 1 := by
+      rw [← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]; simp
+    calc Blueprint.internalDiam D (dagAnn z j k : Set ℂ) (dagAnn z j k)
+        = ENNReal.ofReal (Real.exp (ξ * s)) * (ENNReal.ofReal (Real.exp (-(ξ * s))) *
+            Blueprint.internalDiam D (dagAnn z j k : Set ℂ) (dagAnn z j k)) := by
+          rw [← mul_assoc, e1, one_mul]
+      _ ≤ ENNReal.ofReal (Real.exp (ξ * s)) * ENNReal.ofReal (A * Real.exp (-(κ * k)) * B) :=
+          mul_le_mul' le_rfl (hW.trans (hE k hkM))
+      _ = ENNReal.ofReal (A * B * K0 * q ^ k) := by
+          rw [← ENNReal.ofReal_mul (Real.exp_pos _).le]
+          congr 1
+          have e2 : Real.exp (ξ * s) * Real.exp (-(κ * k)) = K0 * q ^ k := by
+            rw [hK0, hqdef, ← Real.exp_nat_mul, ← Real.exp_add, ← Real.exp_add]
+            congr 1; rw [hs]; ring
+          calc Real.exp (ξ * s) * (A * Real.exp (-(κ * k)) * B)
+              = A * B * (Real.exp (ξ * s) * Real.exp (-(κ * k))) := by ring
+            _ = _ := by rw [e2]; ring
+  have hcov := internalDiam_le_sum_cover D (fun k => (dagAnn z j k : Set ℂ)) (dagM j)
+    (fun k _ => dagAnn_subset hj k) (annJ_subset_cover hj) (fun k _ => dagAnn_overlap k)
+  refine hcov.trans ((Finset.sum_le_sum fun k hk' => hk k (Finset.mem_range.1 hk')).trans ?_)
+  rw [← ENNReal.ofReal_sum_of_nonneg (fun k _ => by positivity)]
+  apply ENNReal.ofReal_le_ofReal
+  have hsum : ∑ k ∈ Finset.range (dagM j), A * B * K0 * q ^ k ≤ A * B * K0 / (1 - q) := by
+    rw [← Finset.mul_sum, div_eq_mul_inv, ← tsum_geometric_of_lt_one hq0.le hq1]
+    refine mul_le_mul_of_nonneg_left ?_ (by positivity)
+    exact (summable_geometric_of_lt_one hq0.le hq1).sum_le_tsum _ (fun k _ => by positivity)
+  calc _ ≤ A * B * K0 / (1 - q) := hsum
+    _ = _ := by rw [hK0]
+
 /-- **Condition 6 of the inclusion (6.35)** with an explicit constant `Ct` for the circle-average bound
 (condition 2 at all rational radii with constant `Ct`), as `incl_cond6_ae` but decoupled from `kA`. -/
 theorem incl_cond6_ae' {γ : ℝ} {Dm : DistC → ContMetric} (hD : IsStrongLQGMetric γ Dm)
     [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P) (hH : DFGPS.IsCircleAvgVersion h P H)
     (p p' : EvPar) (hpD : p.D = Dm) (hpγ : p.γ = γ) (hp'D : p'.D = Dm) (hp'γ : p'.γ = γ)
-    (hA : 0 ≤ p.A) (hξ : 0 < xiGamma γ) {κ : ℝ}
-    (hκ : xiGamma γ * |p.α| / 2 < κ) (z : ℂ) {j : ℕ} (hj : 1 ≤ j) (Ct : ℝ)
-    (hconst : p.A * Real.exp (xiGamma γ * (|p.α| * (Real.log 3 + 1) + Ct)) /
-      (1 - Real.exp (xiGamma γ * |p.α| / 2 - κ)) ≤ c6 p' j) :
+    (hA : 0 ≤ p.A) (hξ : 0 < xiGamma γ) {κ : ℝ} (αp : ℝ) (hαp : p.α ≤ αp) (h0αp : 0 ≤ αp)
+    (hκ : xiGamma γ * αp / 2 < κ) (z : ℂ) {j : ℕ} (hj : 1 ≤ j) (Ct : ℝ)
+    (hconst : p.A * Real.exp (xiGamma γ * (αp * (Real.log 3 + 1) + Ct)) /
+      (1 - Real.exp (xiGamma γ * αp / 2 - κ)) ≤ c6 p' j) :
     ∀ᵐ ω ∂P, ω ∈ EdagΩ p κ hH z j →
       (∀ r ∈ ratRadii (epsJ j) (epsJ (j - 1) / 3),
         |circleAvg (h ω) r z - circleAvg (h ω) (epsJ (j - 1)) z - p.α * Real.log (epsJ (j - 1) / r)| ≤ Ct) →
@@ -114,10 +183,10 @@ theorem incl_cond6_ae' {γ : ℝ} {Dm : DistC → ContMetric} (hD : IsStrongLQGM
     intro x y
     rw [hpD, hpγ] at *
     exact (hw (latF hH z j ω) x y).symm
-  have hdiam := diam_annJ_le_of_cover (D := p.D (h ω)) (D' := p.D (addFun (h ω) (latF hH z j ω)))
+  have hdiam := diam_annJ_le_of_cover_gen (D := p.D (h ω)) (D' := p.D (addFun (h ω) (latF hH z j ω)))
     (F := latF hH z j ω) (G := fun r => H r z ω) (c := circleAvg (h ω) E1 z) (Ct := Ct)
-    (B := E1 ^ (ξ * Q γ)) (A := p.A) (α := p.α) (κ := κ) (z := z) hξ hA
-    (Real.rpow_nonneg hE1pos.le _) hκ hj hweyl
+    (B := E1 ^ (ξ * Q γ)) (A := p.A) (α := p.α) (αp := αp) (κ := κ) (z := z) hξ hA
+    (Real.rpow_nonneg hE1pos.le _) hαp h0αp hκ hj hweyl
     (fun k _ w hw' => latF_apply_of_mem hj hw') hG
     (fun k hk => by
       have := hE k (Finset.mem_range.2 hk)
@@ -129,13 +198,13 @@ theorem incl_cond6_ae' {γ : ℝ} {Dm : DistC → ContMetric} (hD : IsStrongLQGM
   refine hdiam.trans (ENNReal.ofReal_le_ofReal ?_)
   have hpos : 0 ≤ E1 ^ (ξ * Q γ) * Real.exp (ξ * circleAvg (h ω) E1 z) :=
     mul_nonneg (Real.rpow_nonneg hE1pos.le _) (Real.exp_pos _).le
-  have e0 : Real.exp (ξ * (circleAvg (h ω) E1 z + |p.α| * (Real.log 3 + 1) + Ct)) =
-      Real.exp (ξ * (|p.α| * (Real.log 3 + 1) + Ct)) * Real.exp (ξ * circleAvg (h ω) E1 z) := by
+  have e0 : Real.exp (ξ * (circleAvg (h ω) E1 z + αp * (Real.log 3 + 1) + Ct)) =
+      Real.exp (ξ * (αp * (Real.log 3 + 1) + Ct)) * Real.exp (ξ * circleAvg (h ω) E1 z) := by
     rw [← Real.exp_add]; congr 1; ring
-  have e1 : p.A * E1 ^ (ξ * Q γ) * Real.exp (ξ * (circleAvg (h ω) E1 z + |p.α| * (Real.log 3 + 1) + Ct)) /
-      (1 - Real.exp (ξ * |p.α| / 2 - κ)) =
-      (p.A * Real.exp (ξ * (|p.α| * (Real.log 3 + 1) + Ct)) /
-        (1 - Real.exp (ξ * |p.α| / 2 - κ))) * (E1 ^ (ξ * Q γ) * Real.exp (ξ * circleAvg (h ω) E1 z)) := by
+  have e1 : p.A * E1 ^ (ξ * Q γ) * Real.exp (ξ * (circleAvg (h ω) E1 z + αp * (Real.log 3 + 1) + Ct)) /
+      (1 - Real.exp (ξ * αp / 2 - κ)) =
+      (p.A * Real.exp (ξ * (αp * (Real.log 3 + 1) + Ct)) /
+        (1 - Real.exp (ξ * αp / 2 - κ))) * (E1 ^ (ξ * Q γ) * Real.exp (ξ * circleAvg (h ω) E1 z)) := by
     rw [e0]; ring
   rw [e1]
   have := mul_le_mul_of_nonneg_right hconst hpos
@@ -155,12 +224,12 @@ Condition 10 enters through `hC10` (the a.s. inclusion `EinD ∩ EoutD ⊆ cond1
 theorem prop48_incl_ae {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
     (hD : IsStrongLQGMetric γ Dm) [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P)
     (hH : DFGPS.IsCircleAvgVersion h P H) (ps p : EvPar) (hsD : ps.D = Dm) (hsγ : ps.γ = γ)
-    (hpD : p.D = Dm) (hpγ : p.γ = γ) (hα : p.α = ps.α) (hA0 : 0 < ps.A) (hξ : 0 < xiGamma γ) {κ : ℝ}
-    (hκ : xiGamma γ * |ps.α| / 2 < κ) (hAA : inclA2 ps.A ps.α ≤ p.A) (hKK : inclA2 ps.A ps.α ≤ p.K)
+    (hpD : p.D = Dm) (hpγ : p.γ = γ) (hα : p.α = ps.α) (hA0 : 0 < ps.A) (hξ : 0 < xiGamma γ) {κ : ℝ} (αp : ℝ) (hαp : ps.α ≤ αp) (h0αp : 0 ≤ αp)
+    (hκ : xiGamma γ * αp / 2 < κ) (hAA : inclA2 ps.A ps.α ≤ p.A) (hKK : inclA2 ps.A ps.α ≤ p.K)
     {j : ℕ} (hj : 1 ≤ j)
-    (hconst : ps.A * Real.exp (xiGamma γ * (|ps.α| * (Real.log 3 + 1) +
+    (hconst : ps.A * Real.exp (xiGamma γ * (αp * (Real.log 3 + 1) +
         inclA2 ps.A ps.α * logGap j ^ ((3 : ℝ) / 4))) /
-      (1 - Real.exp (xiGamma γ * |ps.α| / 2 - κ)) ≤ c6 p j)
+      (1 - Real.exp (xiGamma γ * αp / 2 - κ)) ≤ c6 p j)
     {μ : Measure DistC} (hμ : μ = P.map h) (c7 : Set (DistOn (ballO 0 (1 / 3)))) (z : ℂ)
     (hC10 : ∀ᵐ f ∂μ, f ∈ EinD ps μ z j → f ∈ EoutD ps μ z j → f ∈ cond10 ps μ z j) :
     ∀ᵐ ω ∂P, ω ∈ EdagΩ ps κ hH z j →
@@ -206,7 +275,7 @@ theorem prop48_incl_ae {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC �
           (inclAux p ps.A ps.α).kA j * logGap j ^ ((3 : ℝ) / 4) := h2
     rw [inclAux_kA] at h3
     exact h3
-  have h6 := incl_cond6_ae' hD hh hH ps p hsD hsγ hpD hpγ hA0.le hξ hκ z hj
+  have h6 := incl_cond6_ae' hD hh hH ps p hsD hsγ hpD hpγ hA0.le hξ αp hαp h0αp hκ z hj
     (inclA2 ps.A ps.α * logGap j ^ ((3 : ℝ) / 4)) hconst
   filter_upwards [hμP, h6] with ω ⟨hc10, hc10m⟩ h6' hdag hmem
   obtain ⟨⟨⟨h3, hin⟩, hout⟩, hcirc⟩ := hmem
