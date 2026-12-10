@@ -19,9 +19,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -45,9 +45,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -71,9 +71,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -97,9 +97,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -123,9 +123,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -149,9 +149,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -176,9 +176,9 @@ DEPS: ext:ds11-circleavg
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg | source/paper.txt#app-A-circleavg@L3842-L3846 | continuity of the circle-average process and its Gaussian law are quoted from [DS11, Section 3.1]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -203,9 +203,9 @@ DEPS: app:A#circleavg-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-def | source/paper.txt#app-A-facts@L3848-L3850 | the centring term h_r(z) is the (continuous version of the) circle average
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -231,9 +231,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-def | source/paper.txt#app-A-facts@L3853-L3855 | the circle-average process (continuous version)
 EDGE: ext:ds11-circleavg | source/paper.txt#app-A-facts@L3842-L3846 | Brownian motion in log-radius, [DS11, Section 3.1]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -258,9 +258,9 @@ DEPS: app:A#circleavg-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-def | source/paper.txt#app-A-facts@L3856-L3858 | circle averages of h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -281,13 +281,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:gms19-lem2.2
+DEPS: ext:gms19-lem2.2, app:A#gff-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:gms19-lem2.2 | source/paper.txt#lem-A.1@L3875-L3876 | Lemma A.1 is [GMS19, Lemma 2.2] verbatim (the paper says it is proven there)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#gff-def | source/paper.txt#lem-A.1@L3876-L3881 | the whole-plane and zero-boundary GFF named in the statement
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -312,9 +313,9 @@ DEPS: ext:ms17-prop2.9
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ms17-prop2.9 | source/paper.txt#lem-A.2@L3886-L3887 | the paper says Lemma A.2 'follows from [MS17, Proposition 2.9]'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -335,14 +336,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ms17-prop2.9, lem:A.2#normalised
+DEPS: ext:ms17-prop2.9, lem:A.2#normalised, app:A#gff-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ms17-prop2.9 | source/paper.txt#lem-A.2@L3886-L3887 | the lemma follows from [MS17, Proposition 2.9]
 EDGE: lem:A.2#normalised | source/paper.txt#lem-A.2@L3887-L3893 | passage to the normalised field and to the second density
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#gff-def | source/paper.txt#lem-A.2@L3887-L3894 | the Dirichlet product (.,.)_nabla and the pairing (h,f)_nabla in (A.3)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -363,17 +365,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ms17-prop2.9
+DEPS: app:A#gff-def
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:ms17-prop2.9 | source/paper.txt#lem-6.5-proof@L3297-L3299 | the zero-boundary GFF analogue of the Cameron-Martin shift (MS17 Prop 2.9 is whole-plane only)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#gff-def | source/paper.txt#lem-6.5-proof@L3297-L3302 | the zero-boundary GFF on D and the pairing (h,F)_nabla in the RN derivative
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S4-G11: the paper invokes 'the zero-boundary GFF analog of Lemma A.2' (L3297, L3372) without stating or citing it; it is in no pinned source. Standard Cameron-Martin for the zero-boundary GFF with F in C_c^infty(D) (base: MQ.map_tiltMeasure_cmSigma and restriction MQ.mqLem4_1Gen, S4-G11). The dependency on ext:ms17-prop2.9 records the analogy only.
+NOTE: SOURCE_GAP: S4-G11: the paper invokes 'the zero-boundary GFF analog of Lemma A.2' (L3297, L3372) without stating or citing it; it is in no pinned source (MS17 Prop 2.9 is whole-plane only), so this is a leaf step with no source dependency. Standard Cameron-Martin for the zero-boundary GFF with F in C_c^infty(D) (base: MQ.map_tiltMeasure_cmSigma and restriction MQ.mqLem4_1Gen, S4-G11).
 
 NODE: lem:6.1
 KIND: lemma
@@ -390,14 +392,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: -
+DEPS: asm:setting
 ROUTES: lem:6.1#route-paper, lem:6.1#route-bump
 ROUTE_FOR: -
 EDGE: lem:6.1#route-paper | source/paper.txt#lem-6.1-proof@L3136-L3151 | the literal proof of the source (constant shift)
 EDGE: lem:6.1#route-bump | source/paper.txt#lem-6.1-proof@L3139-L3151 | the adopted proof: shift by xi^{-1} log(delta/C^2) times the bump phi (AUTO-7)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: asm:setting | source/paper.txt#lem-6.1@L3132-L3134 | the metric D_h and its length structure (Axioms I-III) in the statement, consumed inside both routes
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -424,9 +427,9 @@ ROUTE_FOR: lem:6.1
 EDGE: lem:6.1#EC-positive | source/paper.txt#lem-6.1-proof@L3136-L3139 | positivity of P[E_C] for some C
 EDGE: lem:6.1#paper-shift | source/paper.txt#lem-6.1-proof@L3141-L3148 | the shifted field and the claimed length/distance comparison
 EDGE: lem:6.1#paper-abscont | source/paper.txt#lem-6.1-proof@L3148-L3151 | the final absolute-continuity step
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -455,9 +458,9 @@ EDGE: lem:6.1#bump-choice | source/paper.txt#lem-6.1-proof@L3139-L3142 | the bum
 EDGE: lem:6.1#bump-length | source/paper.txt#lem-6.1-proof@L3145-L3146 | length of the separating path under the shifted metric
 EDGE: lem:6.1#bump-distance | source/paper.txt#lem-6.1-proof@L3147-L3148 | D_{h~}(dB_a,dB_b) = D_h(dB_a,dB_b) because phi vanishes on A_{a,b}
 EDGE: lem:6.1#bump-abscont | source/paper.txt#lem-6.1-proof@L3148-L3151 | transfer of the positive-probability event from h~ to h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -482,9 +485,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-6.1-proof@L3138-L3139 | D_h induces the Euclidean topology (so D_h(dB_a,dB_b) in (0,infinity)) and is a length metric (Axioms I, II)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -505,13 +508,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting
+DEPS: lem:6.1#EC-positive, asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-6.1-proof@L3145-L3147 | Weyl scaling (Axiom III) for the shifted metric
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.1#EC-positive | source/paper.txt#lem-6.1-proof@L3145-L3146 | 'if E_C occurs then there is a path ...': the event on which the shifted-field claims are made
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -537,9 +541,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.2 | source/paper.txt#lem-6.1-proof@L3149-L3150 | mutual absolute continuity of the laws of h and h + f (the source does not name the lemma here; Lemma A.2 is the relevant statement)
 EDGE: lem:6.1#paper-shift | source/paper.txt#lem-6.1-proof@L3148-L3149 | positive probability for the shifted field
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -563,9 +567,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -592,9 +596,9 @@ ROUTE_FOR: -
 EDGE: lem:6.1#EC-positive | source/paper.txt#lem-6.1-proof@L3145-L3146 | the path in A_{r1,r2} of D_h-length <= C
 EDGE: lem:6.1#bump-choice | source/paper.txt#lem-6.1-proof@L3145-L3146 | phi = 1 on A_{r1,r2}
 EDGE: asm:setting | source/paper.txt#lem-6.1-proof@L3145-L3146 | Weyl scaling (Axiom III): D_{h+f} <= e^{xi sup_P f} along P
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -615,14 +619,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.1#bump-choice, asm:setting
+DEPS: lem:6.1#bump-choice, lem:6.1#EC-positive, asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.1#bump-choice | source/paper.txt#lem-6.1-proof@L3147-L3148 | phi = 0 on the closure of A_{a,b}
 EDGE: asm:setting | source/paper.txt#lem-6.1-proof@L3147-L3148 | Weyl scaling with f = 0 on the closed annulus; locality
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.1#EC-positive | source/paper.txt#lem-6.1-proof@L3147-L3148 | the bound D_h(dB_a,dB_b) >= C^{-1} is part of the definition of E_C
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -643,15 +648,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:A.2, lem:6.1#bump-length, lem:6.1#bump-distance
+DEPS: lem:A.2, lem:6.1#bump-choice, lem:6.1#bump-length, lem:6.1#bump-distance
 ROUTES: -
 ROUTE_FOR: -
-EDGE: lem:A.2 | source/paper.txt#lem-6.1-proof@L3149-L3150 | f = c phi is continuous, finite energy and zero mean on dD, so law(h) ~ law(h + c phi) (Lemma A.2)
+EDGE: lem:A.2 | source/paper.txt#lem-6.1-proof@L3149-L3150 | mutual absolute continuity of the laws of h and h + c phi (Lemma A.2)
 EDGE: lem:6.1#bump-length | source/paper.txt#lem-6.1-proof@L3148-L3149 | path length bound for h~
 EDGE: lem:6.1#bump-distance | source/paper.txt#lem-6.1-proof@L3148-L3149 | distance lower bound for h~
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.1#bump-choice | source/paper.txt#lem-6.1-proof@L3148-L3150 | phi is continuous with finite Dirichlet energy and zero mean over dD: the hypotheses of Lemma A.2 for f = c phi
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -678,9 +684,9 @@ ROUTE_FOR: -
 EDGE: lem:6.2#moment | source/paper.txt#lem-6.2-proof@L3209-L3211 | the tail bound (6.6) gives the moment for eta < eta_0/2
 EDGE: lem:6.2#measurable | source/paper.txt#lem-6.2@L3164-L3168 | measurability of the sup (so that the expectation makes sense)
 EDGE: asm:setting | source/paper.txt#lem-6.2@L3164-L3168 | the metric D_h and its internal metrics on A_{a,1}(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -706,9 +712,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dfg19-lem3.20 | source/paper.txt#lem-6.2-proof@L3176-L3178 | (3.67) with r = 1, K = closure of D: probability bound for all squares at all dyadic levels
 EDGE: asm:setting | source/paper.txt#lem-6.2-proof@L3176-L3178 | normalisation h_1(0) = 0 and c_1 = 1 for the strong metric (S4-03)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -732,9 +738,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -759,9 +765,9 @@ DEPS: lem:6.2#squares
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.2#squares | source/paper.txt#lem-6.2-proof@L3194-L3198 | the squares meeting the radial segment / middle circle
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -788,9 +794,9 @@ ROUTE_FOR: -
 EDGE: eq:6.3 | source/paper.txt#lem-6.2-proof@L3187-L3191 | each of the O(eps^{-1}) level-0 squares has internal diameter <= eps^chi
 EDGE: lem:6.2#squares | source/paper.txt#lem-6.2-proof@L3187-L3191 | the middle circle lies in at most O(eps^{-1}) level-0 squares
 EDGE: lem:6.2#chain-triangle | source/paper.txt#lem-6.2-proof@L3187-L3191 | chaining along the circle
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -817,9 +823,9 @@ ROUTE_FOR: -
 EDGE: eq:6.3 | source/paper.txt#lem-6.2-proof@L3194-L3203 | diameters of the squares met by the radial segment
 EDGE: lem:6.2#squares | source/paper.txt#lem-6.2-proof@L3194-L3198 | O(1) squares per level k >= 1, and at most O(eps^{-2}) at level 0
 EDGE: lem:6.2#chain-triangle | source/paper.txt#lem-6.2-proof@L3194-L3203 | chaining along the radial segment
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -845,9 +851,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.4 | source/paper.txt#lem-6.2-proof@L3206-L3208 | distance along the middle circle
 EDGE: eq:6.5 | source/paper.txt#lem-6.2-proof@L3206-L3208 | distance from each point to the middle circle
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -873,9 +879,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.2#chain | source/paper.txt#lem-6.2-proof@L3206-L3209 | the diameter bound holds on the event (6.3)
 EDGE: eq:6.3 | source/paper.txt#lem-6.2-proof@L3206-L3209 | the complement of (6.3) has probability O(eps^{eta_0})
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -900,9 +906,9 @@ DEPS: eq:6.6
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.6 | source/paper.txt#lem-6.2-proof@L3209-L3211 | (6.6) with t = eps^{-2} gives P[X > t] <= C t^{-eta_0/2} for large t
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -927,9 +933,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-6.2@L3164-L3168 | continuity of the internal metric D_h(.,.;A) on A x A and measurability of D_h(u,v;A) via locality
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -956,9 +962,9 @@ ROUTE_FOR: -
 EDGE: lem:6.3#invariance | source/paper.txt#lem-6.3-proof@L3226-L3232 | reduction to z = 0, r = 1
 EDGE: lem:6.3#holder | source/paper.txt#lem-6.3-proof@L3240-L3243 | Holder inequality closes the estimate
 EDGE: asm:setting | source/paper.txt#lem-6.3@L3215-L3222 | the metric D_h and Weyl scaling used to define D_{h - h_{abs(. - z)}(z)}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -984,9 +990,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#invariance | source/paper.txt#lem-6.3-proof@L3226-L3229 | law of h(r . + z) - h_{abs(r . + z - z)}(z) does not depend on r, z (exact invariance of the field, not modulo constants)
 EDGE: asm:setting | source/paper.txt#lem-6.3-proof@L3229-L3232 | LQG coordinate change formula (Axiom IV; the source writes Axiom III)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1007,14 +1013,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, lem:6.3#invariance
+DEPS: asm:setting, lem:6.3#invariance, app:A#circleavg-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-6.3-proof@L3233-L3239 | Weyl scaling (Axiom III): D_{h+f} <= e^{xi sup f} D_h with f = -h_{abs(.)}(0)
 EDGE: lem:6.3#invariance | source/paper.txt#lem-6.3-proof@L3232-L3233 | reduction to z = 0, r = 1
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#circleavg-def | source/paper.txt#lem-6.3-proof@L3233-L3239 | f = -h_{abs(.)}(0) is continuous on A_{a,1}(0) (continuous version of the circle average), as Weyl scaling requires
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1035,14 +1042,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: app:A#circleavg-bm, ext:ds11-circleavg
+DEPS: app:A#circleavg-bm
 ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-bm | source/paper.txt#lem-6.3-proof@L3240-L3241 | t -> h_{e^{-t}}(0) is standard Brownian motion
-EDGE: ext:ds11-circleavg | source/paper.txt#lem-6.3-proof@L3240-L3241 | circle-average process
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1069,9 +1075,9 @@ ROUTE_FOR: -
 EDGE: lem:6.2 | source/paper.txt#lem-6.3-proof@L3241-L3243 | the second factor has a finite moment of some order
 EDGE: eq:6.9 | source/paper.txt#lem-6.3-proof@L3241-L3243 | the diameter is bounded by the product (6.9)
 EDGE: lem:6.3#bm-moment | source/paper.txt#lem-6.3-proof@L3240-L3243 | the first factor has finite moments of all orders
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1097,9 +1103,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.6#cauchy-estimate | source/paper.txt#lem-6.6-proof@L3283-L3285 | case m = 1
 EDGE: lem:6.6#induction | source/paper.txt#lem-6.6-proof@L3285-L3293 | induction on m
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1124,9 +1130,9 @@ DEPS: ext:standard-harmonic-gradient
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-harmonic-gradient | source/paper.txt#lem-6.6-proof@L3283-L3285 | 'a standard estimate for harmonic functions, easily deduced from the mean value property'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1151,9 +1157,9 @@ DEPS: lem:6.6#cauchy-estimate
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.6#cauchy-estimate | source/paper.txt#eq-6.13@L3290-L3293 | the case m = 1 with s' in place of r
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1178,9 +1184,9 @@ DEPS: lem:A.2#zero-boundary
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.2#zero-boundary | source/paper.txt#lem-6.5-proof@L3297-L3302 | zero-boundary GFF analogue of Lemma A.2 with F = psi f in C_c^infty(D)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1205,9 +1211,9 @@ DEPS: eq:6.14
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.14 | source/paper.txt#lem-6.5-proof@L3307-L3313 | the full RN derivative whose conditional expectation is taken
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1232,9 +1238,9 @@ DEPS: lem:6.6
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.6 | source/paper.txt#lem-6.5-proof@L3315-L3317 | Lemma 6.6 with s = (r+s0)/2 and the product rule (psi supported on B_{(r+s0)/2})
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1259,9 +1265,9 @@ DEPS: eq:6.16
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.16 | source/paper.txt#lem-6.5-proof@L3332-L3337 | (6.17): all derivatives of psi f are uniformly bounded over F, and a distribution is continuous for uniform convergence of derivatives
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1289,9 +1295,9 @@ EDGE: eq:6.14 | source/paper.txt#lem-6.5-proof@L3339-L3341 | M~_f = exp((h ring,
 EDGE: eq:6.15 | source/paper.txt#lem-6.5-proof@L3341-L3350 | conditional-expectation representation of M ring^s_f
 EDGE: eq:6.16 | source/paper.txt#lem-6.5-proof@L3339-L3341 | (6.18): sup_f (psi f, psi f) < infinity
 EDGE: eq:6.19 | source/paper.txt#lem-6.5-proof@L3339-L3341 | (6.19): sup_f (h ring, psi f) < infinity
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1318,9 +1324,9 @@ ROUTE_FOR: -
 EDGE: ext:at07-borell-tis | source/paper.txt#lem-6.5-proof@L3355-L3357 | Borell-TIS inequality
 EDGE: eq:6.16 | source/paper.txt#lem-6.5-proof@L3354-L3357 | (6.18): bounded variances
 EDGE: eq:6.19 | source/paper.txt#lem-6.5-proof@L3354-L3357 | (6.19): the sup is a.s. finite
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1347,9 +1353,9 @@ ROUTE_FOR: -
 EDGE: eq:6.14 | source/paper.txt#lem-6.5-proof@L3357-L3358 | M~_f = exp((h ring, psi f) - (psi f, psi f)/2) <= exp((h ring, psi f))
 EDGE: eq:6.15 | source/paper.txt#lem-6.5-proof@L3357-L3358 | M ring^s_f is the conditional expectation of M~_f
 EDGE: lem:6.5#borell-tis | source/paper.txt#lem-6.5-proof@L3355-L3358 | E[exp(sup_f (h ring, psi f))] < infinity
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1375,9 +1381,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.20 | source/paper.txt#eq-6.20@L3352-L3353 | lower bound with a positive random variable
 EDGE: eq:6.21 | source/paper.txt#lem-6.5-proof@L3368-L3371 | upper bound with a finite random variable
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1398,15 +1404,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.5#prob-from-as, eq:6.20, eq:6.21
+DEPS: lem:6.5#prob-from-as, app:A#gff-def
 ROUTES: -
 ROUTE_FOR: -
-EDGE: lem:6.5#prob-from-as | source/paper.txt#lem-6.5-proof@L3352-L3371 | from the a.s. bounds to the probability statement (6.11)
-EDGE: eq:6.20 | source/paper.txt#lem-6.5-proof@L3339-L3353 | lower bound
-EDGE: eq:6.21 | source/paper.txt#lem-6.5-proof@L3354-L3371 | upper bound
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.5#prob-from-as | source/paper.txt#lem-6.5-proof@L3352-L3371 | from the a.s. bounds (6.20), (6.21) to the probability statement (6.11)
+EDGE: app:A#gff-def | source/paper.txt#lem-6.5@L3260-L3262 | the zero-boundary GFF on D in the statement
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1432,9 +1437,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.1 | source/paper.txt#lem-6.4-proof@L3372-L3374 | Markov property of h with V = D (disjoint from the unit circle): h restricted to D = frak h + h~' with h~' a zero-boundary GFF independent of the smooth harmonic frak h
 EDGE: lem:A.2#zero-boundary | source/paper.txt#lem-6.4-proof@L3372-L3374 | zero-boundary GFF analogue of Lemma A.2 to shift by psi times the random harmonic part
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1460,9 +1465,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.4#plane-ac | source/paper.txt#lem-6.4-proof@L3374-L3377 | the second factor
 EDGE: lem:6.5 | source/paper.txt#lem-6.4-proof@L3375-L3378 | the first factor M ring^s_f from Lemma 6.5
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1489,9 +1494,9 @@ ROUTE_FOR: -
 EDGE: lem:6.4#rn-product | source/paper.txt#lem-6.4-proof@L3374-L3378 | the product formula for M^s_f
 EDGE: lem:6.4#plane-ac | source/paper.txt#lem-6.4-proof@L3374-L3378 | bounds on the density factor and absolute continuity of the integral of one density
 EDGE: lem:6.5 | source/paper.txt#lem-6.4-proof@L3377-L3378 | 'Combining this with Lemma 6.5'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1512,16 +1517,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.4#transfer, lem:6.4#rn-product, lem:6.4#plane-ac, lem:6.5
+DEPS: lem:6.4#transfer
 ROUTES: -
 ROUTE_FOR: -
-EDGE: lem:6.4#transfer | source/paper.txt#lem-6.4-proof@L3374-L3378 | the transferred probability bound (6.10)
-EDGE: lem:6.4#rn-product | source/paper.txt#lem-6.4-proof@L3374-L3378 | the product formula for M^s_f
-EDGE: lem:6.4#plane-ac | source/paper.txt#lem-6.4-proof@L3372-L3374 | absolute continuity between h restricted to B_s and h ring restricted to B_s
-EDGE: lem:6.5 | source/paper.txt#lem-6.4-proof@L3375-L3378 | the zero-boundary version
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.4#transfer | source/paper.txt#lem-6.4-proof@L3372-L3378 | the proof of Lemma 6.4: absolute continuity, the product formula and Lemma 6.5 combined, with the transfer repair
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1546,9 +1548,9 @@ DEPS: ext:dms14-lem4.9
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dms14-lem4.9 | source/paper.txt#lem-6.7-proof@L3393-L3394 | orthogonality of the radial and mean-zero-on-circles subspaces
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1573,9 +1575,9 @@ DEPS: app:A#circleavg-bm
 ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-bm | source/paper.txt#lem-6.7-proof@L3393-L3397 | standard Brownian motion in log-radius, with independent increments
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1601,9 +1603,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.7#bm-increments | source/paper.txt#lem-6.7-proof@L3396-L3399 | the radial processes whose functionals these are
 EDGE: lem:6.7#orthogonal-independence | source/paper.txt#lem-6.7-proof@L3396-L3399 | the lateral part h - h_{abs(.)}(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1630,9 +1632,9 @@ ROUTE_FOR: -
 EDGE: lem:6.7#orthogonal-independence | source/paper.txt#lem-6.7-proof@L3391-L3394 | independence of radial and lateral parts
 EDGE: lem:6.7#bm-increments | source/paper.txt#lem-6.7-proof@L3394-L3397 | independent increments
 EDGE: lem:6.7#determination | source/paper.txt#lem-6.7-proof@L3396-L3399 | the triple is a function of the lateral part and the two outer/inner radial pieces
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1647,7 +1649,7 @@ CONTRACT_ID: S2.prop.4.8#invariance-reduction
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: h the normalised whole-plane GFF with metric D_h; z in C; j in N; the event is a function of (h - h_{eps}(z)) rescaled by eps
 SOURCE_QUANTIFIERS: z; j
-SOURCE_CONCLUSION: P[E^*_{z,j}] does not depend on z or j for each of the events E^3, E^in, E^out, E^dagger (and for H^out_{z,j}, H^in_{z,j}), because h(eps . + z) - h_eps(z) has the law of h and D_h(eps u + z, eps v + z) = eps^{xi Q} e^{xi h_eps(z)} D_{h~}(u,v)
+SOURCE_CONCLUSION: P[E^*_{z,j}] does not depend on z or j for each of the events E^3, E^in, E^out (and for H^out_{z,j}, H^in_{z,j}), because h(eps . + z) - h_eps(z) has the law of h and D_h(eps u + z, eps v + z) = eps^{xi Q} e^{xi h_eps(z)} D_{h~}(u,v)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -1658,13 +1660,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#invariance | source/paper.txt#reduction@L3436-L3438 | law of h(eps . + z) - h_eps(z) equals law of h
 EDGE: asm:setting | source/paper.txt#reduction@L3436-L3438 | Weyl scaling and coordinate change (Axioms III, IV) transport the metric
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Shared reduction used in the proofs of Lemmas 6.8 (L3436-L3439), 6.9 (L3482-L3485), 6.10 (L3518-L3521), 6.11 (L3576) and 6.12 (via Lemma 6.3's scaling). S2-G13: mechanical; the D_h transformation law is D_h(eps . + z) = eps^{xi Q} e^{xi h_eps(z)} D_{h~}; for D_{h - h_{abs(.-z)}(z)} the invariance holds as a law of a field (tex:L2763). Reused intermediate claim (step threshold).
+NOTE: Shared reduction used in the proofs of Lemmas 6.8 (L3436-L3439), 6.9 (L3482-L3485), 6.10 (L3518-L3521) and 6.11 (L3576). Not used for E^dagger: Lemma 6.12 bounds it through Lemma 6.3, whose own scaling is lem:6.3#invariance. S2-G13: mechanical; the D_h transformation law is D_h(eps . + z) = eps^{xi Q} e^{xi h_eps(z)} D_{h~}. Reused intermediate claim (step threshold).
 
 NODE: prop:4.8#zeta-choice
 KIND: step
@@ -1684,9 +1686,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1701,7 +1703,7 @@ CONTRACT_ID: S2.prop.4.8#apply-6.7
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: h~ := h(eps_{j-1} . + z) - h_{eps_{j-1}}(z) =_d h; a = 6 eps_j/eps_{j-1} < b = 1/3
 SOURCE_QUANTIFIERS: z; j
-SOURCE_CONCLUSION: E^in in sigma((h~ - h~_a(0)) restricted to B_a(0)), E^out in sigma(h~ restricted to C minus B_{1/3}(0)), E^dagger in sigma(h~ - h~_{abs(.)}(0)), E^circ in sigma({h~_r(0) - h~_{1/3}(0)}_{r in [a,1/3]}), so Lemma 6.7 gives independence of E^circ from the triple
+SOURCE_CONCLUSION: Lemma 6.7 applies to h~ := h(eps_{j-1} . + z) - h_{eps_{j-1}}(z) =_d h with a = 6 eps_j/eps_{j-1} < b = 1/3: {h~_r(0) - h~_{1/3}(0)}_{r in [a,1/3]} is independent of the triple ((h~ - h~_a(0)) restricted to B_a(0), h~ restricted to C minus B_{1/3}(0), h~ - h~_{abs(.)}(0)); the four parts of the field are those of E^3 and E^in (inner), E^out (outer), E^dagger (lateral) and E^circ (middle radial increments), whose measurability statements are (6.22), (6.23), (6.25), (6.29), (6.33)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -1713,9 +1715,9 @@ ROUTE_FOR: -
 EDGE: lem:6.7 | source/paper.txt#apply-6.7@L3400-L3402 | Lemma 6.7 applied to h~
 EDGE: app:A#invariance | source/paper.txt#apply-6.7@L3400-L3401 | h~ has the law of h
 EDGE: def:eps-j | source/paper.txt#apply-6.7@L3400-L3402 | a = 6 eps_j/eps_{j-1} < 1/3 needs eps_{j-1}/eps_j >= 19
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1740,9 +1742,9 @@ DEPS: def:E-zj#cond3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-zj#cond3 | source/paper.txt#E3@L3421-L3423 | E^3 is exactly condition 3
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1768,9 +1770,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:4.8#E-3 | source/paper.txt#eq-6.22@L3421-L3426 | the event whose measurability is claimed
 EDGE: asm:setting | source/paper.txt#eq-6.22@L3424-L3426 | locality of the metric (Axiom II; the source writes 'Axiom III')
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1797,9 +1799,9 @@ ROUTE_FOR: -
 EDGE: prop:4.8#E-3 | source/paper.txt#lem-6.8@L3431-L3434 | the event
 EDGE: prop:4.8#invariance-reduction | source/paper.txt#lem-6.8-proof@L3436-L3438 | P[E^3_{z,j}] does not depend on z or j
 EDGE: lem:6.1 | source/paper.txt#lem-6.8-proof@L3438-L3439 | Lemma 6.1 with (a,b,c,delta) = (4,5,6,1/100) gives positive probability
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1820,20 +1822,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-zj#cond4, def:E-zj#cond5, def:E-zj#cond8, def:E-zj#cond1, def:E-zj#cond9, def:E-zj#cond10, def:H-zj, def:h-in-out
+DEPS: def:E-zj#cond4, def:E-zj#cond5, def:E-zj#cond8, def:H-zj, def:h-in-out, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-zj#cond4 | source/paper.txt#E-in@L3444-L3445 | item a
 EDGE: def:E-zj#cond5 | source/paper.txt#E-in@L3444-L3445 | item a, with K = A
 EDGE: def:E-zj#cond8 | source/paper.txt#E-in@L3444-L3445 | item a
-EDGE: def:E-zj#cond1 | source/paper.txt#E-in@L3446-L3447 | item b is 'related to condition 1'
-EDGE: def:E-zj#cond9 | source/paper.txt#E-in@L3448-L3449 | item c is part of condition 9
-EDGE: def:E-zj#cond10 | source/paper.txt#E-in@L3450-L3451 | item d is related to condition 10
-EDGE: def:H-zj | source/paper.txt#E-in@L3450-L3451 | H^in_{z,j} in item d
-EDGE: def:h-in-out | source/paper.txt#E-in@L3448-L3449 | frak h^out_{z,j} in item c
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:H-zj | source/paper.txt#E-in@L3452-L3455 | H^in_{z,j} in item d
+EDGE: def:h-in-out | source/paper.txt#E-in@L3448-L3450 | frak h^out_{z,j} in item c
+EDGE: def:eps-j | source/paper.txt#E-in@L3446-L3447 | radii eps_j, 6 eps_j and the annulus A_{eps_j,6 eps_j}(z)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1860,9 +1860,9 @@ ROUTE_FOR: -
 EDGE: prop:4.8#E-in | source/paper.txt#eq-6.23@L3456-L3458 | the event
 EDGE: lem:4.6 | source/paper.txt#eq-6.23@L3456-L3458 | H^in_{z,j} is determined by the field on the annulus modulo constants
 EDGE: asm:setting | source/paper.txt#eq-6.23@L3456-L3458 | Weyl scaling and locality of the metric (Axioms II and III)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1891,9 +1891,9 @@ EDGE: def:H-zj | source/paper.txt#lem-6.9-proof@L3483-L3485 | the events (4.6)
 EDGE: def:h-in-out | source/paper.txt#lem-6.9-proof@L3483-L3485 | the fields h^out, h^in
 EDGE: prop:4.8#invariance-reduction | source/paper.txt#lem-6.9-proof@L3483-L3485 | P[H^out_{z,j}] does not depend on z or j
 EDGE: app:A#circleavg-def | source/paper.txt#lem-6.9-proof@L3486-L3488 | continuity of the circle average process (finite sup over a compact radius range)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1918,9 +1918,9 @@ DEPS: lem:6.9#choose-A
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.9#choose-A | source/paper.txt#lem-6.9-proof@L3498-L3507 | P[(H^out_{z,j-1})^c] <= (1-p)^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1946,9 +1946,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.9#choose-A | source/paper.txt#lem-6.9-proof@L3482-L3498 | first two inequalities
 EDGE: lem:6.9#markov-conditional | source/paper.txt#lem-6.9-proof@L3498-L3511 | conditional versions
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1975,9 +1975,9 @@ ROUTE_FOR: -
 EDGE: prop:4.8#invariance-reduction | source/paper.txt#lem-6.10-proof@L3518-L3522 | each condition has probability independent of z, j
 EDGE: prop:4.8#E-in | source/paper.txt#lem-6.10-proof@L3522-L3526 | conditions a, b, c
 EDGE: lem:6.8 | source/paper.txt#lem-6.10-proof@L3524-L3527 | p_0 = p_0(gamma) from Lemma 6.8
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2003,9 +2003,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.6 | source/paper.txt#lem-6.10-proof@L3530-L3534 | H^in_{z,j} is determined by the field on A_{eps_j/3,eps_j}(z)
 EDGE: lem:A.1 | source/paper.txt#lem-6.10-proof@L3534-L3538 | Markov property of the field: the conditional law depends only on the boundary data
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2033,9 +2033,9 @@ EDGE: prop:4.8#E-in | source/paper.txt#lem-6.10@L3513-L3516 | the event
 EDGE: lem:6.10#abc | source/paper.txt#lem-6.10-proof@L3518-L3532 | conditions a, b, c
 EDGE: lem:6.10#markov-cond | source/paper.txt#lem-6.10-proof@L3532-L3538 | reduction of condition d to the conditional probability of Lemma 6.9
 EDGE: lem:6.9 | source/paper.txt#lem-6.10-proof@L3538-L3540 | condition d has probability >= 1 - p_0/200 after possibly increasing A (conditional version of Lemma 6.9)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2056,18 +2056,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-zj#cond7, def:E-zj#cond1, def:E-zj#cond9, def:E-zj#cond10, def:H-zj, def:h-in-out
+DEPS: def:E-zj#cond7, def:H-zj, def:h-in-out, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
-EDGE: def:E-zj#cond7 | source/paper.txt#E-out@L3541-L3545 | item a is condition 7
-EDGE: def:E-zj#cond1 | source/paper.txt#E-out@L3546-L3547 | item b is relevant to condition 1
-EDGE: def:E-zj#cond9 | source/paper.txt#E-out@L3548-L3550 | item c is part of condition 9
-EDGE: def:E-zj#cond10 | source/paper.txt#E-out@L3551-L3553 | item d is part of condition 10
-EDGE: def:H-zj | source/paper.txt#E-out@L3554-L3556 | item e: H^out_{z,j-1} and H^in_{z,j-1}
-EDGE: def:h-in-out | source/paper.txt#E-out@L3548-L3550 | frak h^in_{z,j-1} in item c
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:E-zj#cond7 | source/paper.txt#E-out@L3545-L3545 | item a is condition 7
+EDGE: def:H-zj | source/paper.txt#E-out@L3552-L3558 | items d, e: H^out_{z,j-1}, H^in_{z,j-1}
+EDGE: def:h-in-out | source/paper.txt#E-out@L3549-L3550 | frak h^in_{z,j-1} in item c
+EDGE: def:eps-j | source/paper.txt#E-out@L3547-L3554 | radii eps_{j-1}/3, eps_{j-1}/2, eps_{j-1}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2095,9 +2093,9 @@ EDGE: prop:4.8#E-out | source/paper.txt#eq-6.25@L3560-L3562 | the event
 EDGE: lem:4.4 | source/paper.txt#eq-6.25@L3560-L3562 | condition a (condition 7) is determined by the boundary trace: Lemma 4.4
 EDGE: lem:4.6 | source/paper.txt#eq-6.25@L3560-L3562 | condition e: H^out, H^in are determined by the field on the annulus
 EDGE: asm:setting | source/paper.txt#eq-6.25@L3560-L3562 | Weyl scaling and locality (Axioms II and III)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2125,9 +2123,9 @@ EDGE: lem:6.4 | source/paper.txt#lem-6.11-proof@L3577-L3580 | Lemma 6.4 with r =
 EDGE: def:E-zj#cond7 | source/paper.txt#lem-6.11-proof@L3579-L3581 | the event whose probability is bounded
 EDGE: prop:4.8#invariance-reduction | source/paper.txt#lem-6.11-proof@L3576-L3578 | P[E^out_{z,j}] does not depend on z or j
 EDGE: app:A#invariance | source/paper.txt#lem-6.11-proof@L3577-L3578 | field rescaled to h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2148,15 +2146,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.9, lem:A.1, lem:6.8
+DEPS: prop:4.8#E-out, lem:6.9, lem:A.1, lem:6.8
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.9 | source/paper.txt#lem-6.11-proof@L3585-L3589 | H^out_{z,j-1} and H^in_{z,j-1} with high probability; conditional version
 EDGE: lem:A.1 | source/paper.txt#lem-6.11-proof@L3585-L3587 | Markov property of the GFF 'applied as in the proof of Lemma 6.10'
 EDGE: lem:6.8 | source/paper.txt#lem-6.11-proof@L3583-L3585 | p_0 = p_0(gamma)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:4.8#E-out | source/paper.txt#lem-6.11-proof@L3583-L3589 | the items b, c, d, e whose probabilities are bounded
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2184,9 +2183,9 @@ EDGE: prop:4.8#E-out | source/paper.txt#lem-6.11@L3567-L3575 | the event
 EDGE: lem:6.11#cond-a | source/paper.txt#lem-6.11-proof@L3576-L3583 | condition a
 EDGE: lem:6.11#cond-bcde | source/paper.txt#lem-6.11-proof@L3583-L3589 | conditions b-e
 EDGE: prop:4.8#invariance-reduction | source/paper.txt#lem-6.11-proof@L3576-L3577 | independence of z, j
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2211,9 +2210,9 @@ DEPS: def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:eps-j | source/paper.txt#eq-6.26@L3591-L3595 | M_j and the radii eps_j, eps_{j-1}/3
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2234,16 +2233,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:6.26, prop:4.8#zeta-choice, def:E-zj#cond6, asm:setting
+DEPS: eq:6.26, prop:4.8#zeta-choice, asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.26 | source/paper.txt#E-dagger@L3612-L3626 | the annuli A^m_{z,j} and the index range
 EDGE: prop:4.8#zeta-choice | source/paper.txt#E-dagger@L3612-L3614 | zeta in (0, xi(Q - alpha))
-EDGE: def:E-zj#cond6 | source/paper.txt#E-dagger@L3612-L3626 | (6.28) is the diameter bound that yields condition 6 (after the Weyl comparison (6.36))
 EDGE: asm:setting | source/paper.txt#E-dagger@L3620-L3626 | metric of the field h - h_{abs(.-z)}(z) defined through Weyl scaling
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2269,9 +2267,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:4.8#E-dagger | source/paper.txt#eq-6.29@L3612-L3627 | the event
 EDGE: asm:setting | source/paper.txt#eq-6.29@L3627-L3627 | the metric of the lateral field is a function of the lateral field (Weyl scaling, locality)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2297,9 +2295,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.3 | source/paper.txt#eq-6.30@L3634-L3636 | moment bound (6.7) for each annulus (aspect ratio e, outer radius comparable to e^{-m} eps_{j-1})
 EDGE: eq:6.26 | source/paper.txt#eq-6.30@L3634-L3636 | (6.27): radius of the outer boundary comparable to e^{-m} eps_{j-1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2324,9 +2322,9 @@ DEPS: eq:6.30
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.30 | source/paper.txt#eq-6.31@L3645-L3651 | union bound over m in [1,M_j]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2354,9 +2352,9 @@ EDGE: prop:4.8#E-dagger | source/paper.txt#lem-6.12@L3628-L3633 | the event
 EDGE: eq:6.30 | source/paper.txt#lem-6.12-proof@L3634-L3641 | per-annulus tail bound (Lemma 6.3 + Chebyshev + (6.27))
 EDGE: eq:6.31 | source/paper.txt#lem-6.12-proof@L3641-L3656 | union bound over m
 EDGE: lem:6.8 | source/paper.txt#lem-6.12-proof@L3653-L3656 | p_0 = p_0(gamma)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2377,15 +2375,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-zj#cond1, def:E-zj#cond2, def:eps-j
+DEPS: def:eps-j, app:A#circleavg-def
 ROUTES: -
 ROUTE_FOR: -
-EDGE: def:E-zj#cond1 | source/paper.txt#E-circ@L3657-L3664 | E^circ together with items b of E^in and E^out yields condition 1 with 3A
-EDGE: def:E-zj#cond2 | source/paper.txt#E-circ@L3657-L3664 | E^circ bounds h_r - h_{eps_{j-1}/3} on [6 eps_j, eps_{j-1}/3] (condition 2 on that range)
 EDGE: def:eps-j | source/paper.txt#E-circ@L3657-L3664 | scales eps_j, eps_{j-1}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#circleavg-def | source/paper.txt#E-circ@L3657-L3661 | h_r(z) for r in [6 eps_j, eps_{j-1}/3] is the continuous version of the circle average
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2411,9 +2408,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:4.8#E-circ | source/paper.txt#eq-6.33@L3665-L3667 | the event
 EDGE: app:A#circleavg-def | source/paper.txt#eq-6.33@L3665-L3667 | continuous version of the circle-average process (so the sup over r is a countable sup)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2434,15 +2431,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: app:A#circleavg-bm, ext:ds11-circleavg, ext:standard-gaussian-tail
+DEPS: app:A#circleavg-bm, ext:ds11-circleavg, ext:standard-gaussian-tail, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: app:A#circleavg-bm | source/paper.txt#lem-6.13-proof@L3675-L3678 | standard Brownian motion in log-radius
 EDGE: ext:ds11-circleavg | source/paper.txt#lem-6.13-proof@L3675-L3677 | [DS11, Section 3.1]
 EDGE: ext:standard-gaussian-tail | source/paper.txt#lem-6.13-proof@L3678-L3680 | explicit Gaussian density estimate
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:eps-j | source/paper.txt#lem-6.13-proof@L3678-L3680 | eps_{j-1}/eps_j = j+18 (AUTO-3); the o_j(1) is as j -> infinity
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2463,14 +2461,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.13#gaussian-window, app:A#circleavg-bm
+DEPS: lem:6.13#gaussian-window, app:A#circleavg-bm, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.13#gaussian-window | source/paper.txt#lem-6.13-proof@L3680-L3682 | conditioning on the endpoint event
 EDGE: app:A#circleavg-bm | source/paper.txt#lem-6.13-proof@L3680-L3684 | Markov property / Brownian bridge decomposition
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:eps-j | source/paper.txt#lem-6.13-proof@L3681-L3684 | T_j = log(eps_{j-1}/eps_j) >= log 19: A T_j^{3/4} dominates the bridge fluctuation and the offset abs(alpha) log 3
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2498,9 +2497,9 @@ EDGE: prop:4.8#E-circ | source/paper.txt#lem-6.13@L3668-L3673 | the event
 EDGE: lem:6.13#gaussian-window | source/paper.txt#lem-6.13-proof@L3675-L3680 | probability of the window for the endpoint
 EDGE: lem:6.13#bridge | source/paper.txt#lem-6.13-proof@L3680-L3684 | conditional probability of the corridor given the window
 EDGE: app:A#circleavg-bm | source/paper.txt#lem-6.13-proof@L3675-L3677 | standard Brownian motion in log-radius
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2525,9 +2524,9 @@ DEPS: def:E-zj
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-zj | source/paper.txt#reduce-K@L3381-L3384 | K appears only in the j = 1 versions of conditions 2, 5, 6 and increases the probability
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2555,9 +2554,9 @@ EDGE: lem:6.8 | source/paper.txt#eq-6.34@L3688-L3690 | P[E^3] >= p_0
 EDGE: lem:6.10 | source/paper.txt#eq-6.34@L3688-L3690 | P[E^in] >= 1 - p_0/100
 EDGE: lem:6.11 | source/paper.txt#eq-6.34@L3688-L3690 | P[E^out] >= 1 - p_0/100
 EDGE: lem:6.12 | source/paper.txt#eq-6.34@L3688-L3690 | P[E^dagger] >= 1 - p_0/100
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2587,9 +2586,9 @@ EDGE: eq:6.23 | source/paper.txt#indep@L3696-L3697 | E^in determined by the inne
 EDGE: eq:6.25 | source/paper.txt#indep@L3696-L3697 | E^out determined by the outer field
 EDGE: eq:6.29 | source/paper.txt#indep@L3696-L3697 | E^dagger determined by the lateral part
 EDGE: eq:6.33 | source/paper.txt#indep@L3696-L3698 | E^circ determined by the middle radial increments
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2603,8 +2602,8 @@ PROOF_SOURCE: source/paper.txt#param-order@L3700-L3705
 CONTRACT_ID: S2.prop.4.8#param-order
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: alpha, gamma fixed; zeta from prop:4.8#zeta-choice
-SOURCE_QUANTIFIERS: p_0; then A (large for Lemmas 6.9, 6.10, 6.12, 6.13); then L = L(A) (Lemma 6.11)
-SOURCE_CONCLUSION: there are A, L depending only on alpha, gamma such that Lemmas 6.8-6.13 hold simultaneously
+SOURCE_QUANTIFIERS: p_0 = p_0(gamma) (Lemma 6.8); then A (large for Lemmas 6.9, 6.10, 6.12, 6.13), as printed; then A~ (condition 2) and A' = A'(A~,alpha,gamma) >= A (S2-P1 repair); then L := L(A') (Lemma 6.11 run with the family F(A'))
+SOURCE_CONCLUSION: there are A, L depending only on alpha, gamma such that Lemmas 6.8-6.13 hold simultaneously, with item a of E^out (condition 7) taken for the family F(A') and L = L(A') (printed: L = L(A) chosen after A)
 CONSTANT_SCOPE: A, L depend only on alpha, gamma
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -2619,13 +2618,13 @@ EDGE: lem:6.10 | source/paper.txt#param-order@L3700-L3703 | A large depending on
 EDGE: lem:6.11 | source/paper.txt#param-order@L3700-L3703 | A, then L = L(A)
 EDGE: lem:6.12 | source/paper.txt#param-order@L3700-L3703 | A depending on gamma, zeta
 EDGE: lem:6.13 | source/paper.txt#param-order@L3700-L3703 | A depending on alpha, gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Parameter choice (step threshold). SOURCE_GAP: S2-P1, S2-G11: the source says 'for an appropriate choice of A and L (depending only on alpha, gamma)'; the consistent order is p_0(gamma) -> A (Lemmas 6.9, 6.10, 6.12, 6.13) -> L(A) (Lemma 6.11) -> A'(A~,alpha,gamma), with condition 7 run at A' (not A) and L := L(A'). This node feeds prop:4.8#param-AKL (slice C).
+NOTE: Parameter choice (step threshold). SOURCE_GAP: S2-P1, S2-G11: the source says 'for an appropriate choice of A and L (depending only on alpha, gamma)'; the consistent order is p_0(gamma) -> A (Lemmas 6.9, 6.10, 6.12, 6.13) -> A~ -> A'(A~,alpha,gamma) -> L := L(A') (Lemma 6.11), and conditions 7 (scale j) and 8 (scale j-1) use the same A'. The printed order 'A then L(A)' makes the inclusion into E_{z,j}(A',L) false for condition 7. This node feeds prop:4.8#param-AKL (slice C).
 
 NODE: eq:6.35
 KIND: display
@@ -2642,16 +2641,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:4.8#independence, eq:6.34, lem:6.13, prop:4.8#param-order
+DEPS: prop:4.8#independence, eq:6.34, lem:6.13, prop:4.8#param-order, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:4.8#independence | source/paper.txt#eq-6.35@L3696-L3702 | multiplicativity of the probabilities
 EDGE: eq:6.34 | source/paper.txt#eq-6.35@L3700-L3702 | constant-order factor
 EDGE: lem:6.13 | source/paper.txt#eq-6.35@L3700-L3702 | P[E^circ] lower bound
 EDGE: prop:4.8#param-order | source/paper.txt#eq-6.35@L3700-L3702 | choice of A and L
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:eps-j | source/paper.txt#eq-6.35@L3703-L3705 | absorbing the constant p_0/2 into (eps_j/eps_{j-1})^{o_j(1)} uses eps_{j-1}/eps_j -> infinity
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2679,9 +2679,9 @@ EDGE: prop:4.8#E-circ | source/paper.txt#incl@L3709-L3711 | E^circ controls h_{6
 EDGE: prop:4.8#E-in | source/paper.txt#incl@L3711-L3712 | item b controls h_{eps_j} - h_{6 eps_j}
 EDGE: prop:4.8#E-out | source/paper.txt#incl@L3711-L3712 | item b controls h_{eps_{j-1}/3} - h_{eps_{j-1}}
 EDGE: def:E-zj#cond1 | source/paper.txt#incl@L3711-L3713 | the condition established
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2715,9 +2715,9 @@ EDGE: def:E-zj#cond8 | source/paper.txt#incl@L3715-L3717 | condition established
 EDGE: def:E-zj#cond9 | source/paper.txt#incl@L3719-L3721 | condition established
 EDGE: def:E-zj#cond10 | source/paper.txt#incl@L3719-L3721 | condition established
 EDGE: def:H-zj | source/paper.txt#incl@L3721-L3724 | H^out_{z,j-1}, H^in_{z,j-1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2744,9 +2744,9 @@ ROUTE_FOR: -
 EDGE: prop:4.8#E-out | source/paper.txt#incl@L3717-L3719 | item a of E^out is condition 7
 EDGE: lem:6.11 | source/paper.txt#incl@L3717-L3719 | the probability bound uses L = L(A, ...)
 EDGE: def:E-zj#cond7 | source/paper.txt#incl@L3717-L3719 | condition established
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2774,9 +2774,9 @@ EDGE: prop:4.8#E-circ | source/paper.txt#incl@L3727-L3731 | bounds h_r - h_{eps_
 EDGE: prop:4.8#E-in | source/paper.txt#incl@L3729-L3731 | item b bounds h_r - h_{6 eps_j} for r in [eps_j, 6 eps_j]
 EDGE: prop:4.8#E-out | source/paper.txt#incl@L3729-L3731 | item b bounds h_{eps_{j-1}/3} - h_{eps_{j-1}}
 EDGE: def:E-zj#cond2 | source/paper.txt#incl@L3731-L3733 | condition established
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2797,14 +2797,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, eq:6.26
+DEPS: asm:setting, eq:6.26, app:A#circleavg-def
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-6.36@L3734-L3756 | Weyl scaling (Axiom III): D_h = D_{(h - h_{abs(.-z)}(z)) + h_{abs(.-z)}(z)} <= e^{xi sup f} D_{h - ...} with f = h_{abs(.-z)}(z)
 EDGE: eq:6.26 | source/paper.txt#eq-6.36@L3734-L3745 | the annuli A^m_{z,j} and their radii a^m, b^m
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#circleavg-def | source/paper.txt#eq-6.36@L3745-L3756 | f = h_{abs(.-z)}(z) is continuous on the annulus (continuous version), and sup over r in [a^m,b^m] of e^{xi h_r(z)}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2832,9 +2833,9 @@ EDGE: eq:6.36 | source/paper.txt#eq-6.37@L3757-L3765 | the factorised bound on e
 EDGE: prop:4.8#incl-cond2 | source/paper.txt#eq-6.37@L3757-L3762 | condition 2 with A~ bounds the first factor
 EDGE: prop:4.8#E-dagger | source/paper.txt#eq-6.37@L3762-L3765 | E^dagger bounds the second factor by A e^{-(xi Q - zeta) m} eps_{j-1}^{xi Q}
 EDGE: prop:4.8#zeta-choice | source/paper.txt#eq-6.37@L3781-L3784 | zeta < xi(Q - alpha) makes the sum over m converge
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2847,9 +2848,9 @@ STATEMENT_SOURCE: source/paper.txt#incl@L3734-L3785
 PROOF_SOURCE: source/paper.txt#incl@L3734-L3785
 CONTRACT_ID: S2.prop.4.8#incl-cond6
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: E~_{z,j}(A,L) occurs; j >= 2 (j = 1: constant K = A, no T_j growth)
+SOURCE_HYPOTHESES: E~_{z,j}(A,L) occurs; j in N (j >= 2 with the AUTO-4 factor; for j = 1 the constant is K)
 SOURCE_QUANTIFIERS: on E~
-SOURCE_CONCLUSION: sup_{u,v in A_{eps_j,eps_{j-1}/3}(z)} D_h(u,v;A_{eps_j,eps_{j-1}/3}(z)) <= A' exp(xi A' (log(eps_{j-1}/eps_j))^{3/4}) eps_{j-1}^{xi Q} e^{xi h_{eps_{j-1}}(z)}
+SOURCE_CONCLUSION: sup_{u,v in A_{eps_j,eps_{j-1}/3}(z)} D_h(u,v;A_{eps_j,eps_{j-1}/3}(z)) <= A' exp(xi A' (log(eps_{j-1}/eps_j))^{3/4}) eps_{j-1}^{xi Q} e^{xi h_{eps_{j-1}}(z)} for j >= 2; for j = 1 the same sum gives the bound with the constant A'' exp(xi A~ (log(eps_0/eps_1))^{3/4}) (log(eps_0/eps_1) = log 19), to be compared with K
 CONSTANT_SCOPE: A' depends only on A~, alpha, gamma
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -2861,13 +2862,13 @@ ROUTE_FOR: -
 EDGE: eq:6.37 | source/paper.txt#incl@L3781-L3785 | summed diameter bound
 EDGE: def:E-zj#cond6 | source/paper.txt#incl@L3781-L3785 | condition established (weakened, AUTO-4)
 EDGE: def:eps-j | source/paper.txt#incl@L3781-L3785 | T_j = log(eps_{j-1}/eps_j) = log(j+18)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S2-F2 / AUTO-4: as printed the source concludes condition 6 with a j-independent constant A' (L3781-L3784), which does not follow from E~; the conclusion yields only the weakened condition 6 with the factor exp(xi A' T_j^{3/4}) (repair R-a, S2-Q3). At j = 1 the printed condition (constant K = A) is unchanged. Downstream: Lemma 4.15 and Section 5 absorb exp(xi A T_j^{3/4}) = eps_j^{o_j(1)}.
+NOTE: SOURCE_GAP: S2-F2 / AUTO-4: as printed the source concludes condition 6 with a j-independent constant A' (L3781-L3784), which does not follow from E~; the conclusion yields only the weakened condition 6 with the factor exp(xi A' T_j^{3/4}) (repair R-a, S2-Q3). SOURCE_GAP: S2-P9: condition 6 at j = 1 (constant K) is not established by the printed text or by R-a as recorded: the sum (6.37) gives a constant A'' exp(xi A~ T_1^{3/4}) there; the statement of Prop 4.8 needs it to be <= K = A (reduce-K takes K = A), so the final A' must be chosen with A' >= A'' exp(xi A~ (log 19)^{3/4}) (A'' depends only on A~, alpha, gamma, not on A'), which the audit does not spell out; record this as the j = 1 clause of the A' choice. Downstream: Lemma 4.15 and Section 5 absorb exp(xi A T_j^{3/4}) = eps_j^{o_j(1)}.
 
 NODE: prop:4.8#inclusion
 KIND: step
@@ -2892,9 +2893,9 @@ EDGE: prop:4.8#incl-cond2 | source/paper.txt#incl@L3724-L3733 | condition 2
 EDGE: prop:4.8#incl-direct | source/paper.txt#incl@L3713-L3724 | conditions 3, 4, 5, 8, 9, 10 and the H events
 EDGE: prop:4.8#incl-cond7 | source/paper.txt#incl@L3717-L3719 | condition 7
 EDGE: prop:4.8#incl-cond6 | source/paper.txt#incl@L3734-L3785 | condition 6
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2915,19 +2916,20 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-z0, app:A#circleavg-variance, lem:6.9
+DEPS: def:E-z0, app:A#circleavg-variance, lem:6.9, lem:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-z0 | source/paper.txt#E-z0@L3786-L3790 | the scale-0 event
-EDGE: app:A#circleavg-variance | source/paper.txt#E-z0@L3786-L3788 | h_{eps_0}(z), z in D, has variance bounded by a universal constant
-EDGE: lem:6.9 | source/paper.txt#E-z0@L3788-L3790 | conditions 9 and 10 (H^in_{z,0}) with high probability: 'by Lemma 6.9 we trivially obtain'
-TOPOLOGY_STATUS: PROPOSED
+EDGE: app:A#circleavg-variance | source/paper.txt#E-z0@L3786-L3788 | condition 1: h_{eps_0}(z), z in D, has variance bounded by a universal constant
+EDGE: lem:6.9 | source/paper.txt#E-z0@L3788-L3790 | condition 10 (H^in_{z,0}) with high probability: 'by Lemma 6.9 we trivially obtain'
+EDGE: lem:A.1 | source/paper.txt#E-z0@L3788-L3790 | Markov property of the normalised field for the conditional statements in conditions 7, 9, 10 (V = B_{eps_0}(z) disjoint from dD, S2-P6)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S2-P6: conditions 7, 9, 10 of E_{z,0} involve h - h_{eps_0}(z) and condition 10 conditions on h restricted to dB_{eps_0}(z) (not modulo constants); the Markov property of the normalised field (Lemma A.1) is the 'independent zero-boundary part' version only for V disjoint from the unit circle, i.e. B_{eps_0}(z) disjoint from dD, abs(z) < 2/3; the printed argument also uses a union bound (no independence between h_{eps_0}(z) and the rest). Repair: restrict the last sentence of Prop 4.8 to z in B_{1/3}(0).
+NOTE: SOURCE_GAP: S2-P6: conditions 7, 9, 10 of E_{z,0} involve h - h_{eps_0}(z) and condition 10 conditions on h restricted to dB_{eps_0}(z) (not modulo constants); the Markov property of the normalised field (Lemma A.1) is the 'independent zero-boundary part' version only for V disjoint from the unit circle, i.e. B_{eps_0}(z) disjoint from dD, abs(z) < 2/3; the printed argument also uses a union bound (no independence between h_{eps_0}(z) and the rest). Repair: restrict the last sentence of Prop 4.8 to z in B_{1/3}(0). SOURCE_GAP: the source gives no argument for conditions 7 and 9 of E_{z,0} (sup of the harmonic function frak h_{z,0} on B_{eps_0/2}(z) and of frak h^out_{z,0} on A_{eps_0/3,eps_0/2}(z), each bounded by A with probability bounded below uniformly in z); Lemma 6.9 treats only H events, and 'trivially' is all that is said; the bound is a.s.-finiteness of these random variables plus uniformity in z in B_{1/3}(0).
 
 NODE: prop:4.8#proof
 KIND: step
@@ -2953,13 +2955,40 @@ EDGE: prop:4.8#inclusion | source/paper.txt#incl@L3707-L3786 | E~ subset E(A',L)
 EDGE: prop:4.8#E-z0 | source/paper.txt#E-z0@L3786-L3790 | the scale-0 clause
 EDGE: def:E-zj | source/paper.txt#incl@L3707-L3709 | the event E_{z,j}(A',L)
 EDGE: def:H-zj | source/paper.txt#incl@L3707-L3709 | the events H^out, H^in
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Assembly node for the proof of Prop 4.8 (PROOF_SOURCE of prop:4.8 is L3379-L3790). Condition 6 is established only in the weakened form (AUTO-4 / S2-F2 R-a): the conclusion yields condition 6 with the factor exp(xi A' T_j^{3/4}) (see prop:4.8#incl-cond6 and eq:6.37); condition 7 follows the S2-P1 repair (family F(A'), L = L(A')); scales are the AUTO-3 scales eps_j = 1/(100 (j+18)!). The final constant A' (of (4.11)) is the constant A of E_{z,j}(A,K,L) in the statement; the statement's A is A'(A~,alpha,gamma). S2-P6: z in B_{1/3}(0) in the E_{z,0} clause.
+
+NODE: app:A#gff-def
+KIND: definition
+TITLE: The zero-boundary and whole-plane Gaussian free field: Hilbert space H(U), Dirichlet product (A.1), formal sum (A.2)
+STATEMENT_SOURCE: source/paper.txt#app-A-gff@L3797-L3833
+PROOF_SOURCE: -
+CONTRACT_ID: S4.app.A#gff-def
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: U subset C open with harmonically non-trivial boundary (or U = C)
+SOURCE_QUANTIFIERS: U
+SOURCE_CONCLUSION: H(U) is the Hilbert space completion of C_c^infty(U) (for U = C: of the functions in C_c^infty(C) with zero Lebesgue integral) for the Dirichlet inner product (phi,psi)_nabla = (2 pi)^{-1} int_U grad phi . grad psi (A.1); the zero-boundary GFF on U is h = sum_j X_j phi_j (A.2) with X_j i.i.d. standard Gaussians and (phi_j) an orthonormal basis of H(U), so (h,phi)_nabla is centred Gaussian with covariance (phi,psi)_nabla; the whole-plane GFF is defined modulo an additive constant and is normalised by h_1(0) = 0
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-E/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Definition node for the Appendix A objects used by lem:A.1, lem:A.2, lem:A.2#zero-boundary and lem:6.5 (the zero-boundary GFF on D, the pairing (h,F)_nabla, the Dirichlet norm). The normalised whole-plane field is also covered by asm:setting (base IsNormalizedWPGFF); the zero-boundary field is not (base: IsZeroBoundaryGFF per S4 section 8). S4-06: the circle averages of the whole-plane field are not (h, f_{z,r})_nabla as printed (see app:A#circleavg-def). The definition of the pairing (h,phi) := -2 pi (h, Delta^{-1} phi)_nabla (L3822-L3830) is part of this node.
+
 
 ## Coverage
 
@@ -2968,1089 +2997,1089 @@ KIND: heading
 SOURCE: source/paper.txt#inv-inv-heading-L3122@L3122-L3122
 DISPOSITION: EXCLUDED
 REASON: section heading (structure only)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:heading:L3127
 KIND: heading
 SOURCE: source/paper.txt#inv-inv-heading-L3127@L3127-L3127
 DISPOSITION: EXCLUDED
 REASON: section heading (structure only)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.1
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.1@L3132-L3134
 DISPOSITION: NODE lem:6.1, lem:6.1#route-paper, lem:6.1#route-bump
 REASON: statement node with both routes (AUTO-7)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3136
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3136@L3136-L3151
 DISPOSITION: NODE lem:6.1#EC-positive, lem:6.1#paper-shift, lem:6.1#paper-abscont, lem:6.1#bump-choice, lem:6.1#bump-length, lem:6.1#bump-distance, lem:6.1#bump-abscont, lem:6.1#route-paper, lem:6.1#route-bump
 REASON: proof of Lemma 6.1 split into the shared positivity step and the literal (S4-01 gap) and adopted bump routes
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.1
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.1@L3143-L3143
 DISPOSITION: NODE lem:6.1#paper-shift, lem:6.1#bump-choice
 REASON: the shift h~: literal constant (source gap) and the bump version
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:heading:L3153
 KIND: heading
 SOURCE: source/paper.txt#inv-inv-heading-L3153@L3153-L3153
 DISPOSITION: EXCLUDED
 REASON: section heading (structure only)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.2
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.2@L3164-L3164
 DISPOSITION: NODE lem:6.2
 REASON: Lemma 6.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.2
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.2@L3166-L3166
 DISPOSITION: NODE lem:6.2
 REASON: statement display of Lemma 6.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3174
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3174@L3174-L3211
 DISPOSITION: NODE eq:6.3, lem:6.2#squares, lem:6.2#chain-triangle, eq:6.4, eq:6.5, lem:6.2#chain, eq:6.6, lem:6.2#moment, lem:6.2#measurable
 REASON: proof of Lemma 6.2: application of DFG+19 Lemma 3.20, chaining combinatorics, tail to moment
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.3
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.3@L3179-L3179
 DISPOSITION: NODE eq:6.3
 REASON: display (6.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.4
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.4@L3190-L3190
 DISPOSITION: NODE eq:6.4
 REASON: display (6.4)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.5
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.5@L3203-L3203
 DISPOSITION: NODE eq:6.5
 REASON: display (6.5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.6
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.6@L3209-L3209
 DISPOSITION: NODE eq:6.6
 REASON: display (6.6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.3
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.3@L3215-L3215
 DISPOSITION: NODE lem:6.3
 REASON: Lemma 6.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.7
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.7@L3218-L3218
 DISPOSITION: NODE lem:6.3
 REASON: statement display of Lemma 6.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3226
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3226@L3226-L3243
 DISPOSITION: NODE lem:6.3#invariance, eq:6.9, lem:6.3#bm-moment, lem:6.3#holder
 REASON: proof of Lemma 6.3: reduction, Weyl split, Brownian moment, Holder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.8
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.8@L3230-L3230
 DISPOSITION: NODE lem:6.3#invariance
 REASON: display (6.8): reduced quantity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.9
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.9@L3235-L3235
 DISPOSITION: NODE eq:6.9
 REASON: display (6.9)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:heading:L3244
 KIND: heading
 SOURCE: source/paper.txt#inv-inv-heading-L3244@L3244-L3244
 DISPOSITION: EXCLUDED
 REASON: section heading (structure only)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.4
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.4@L3249-L3249
 DISPOSITION: NODE lem:6.4
 REASON: Lemma 6.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.10
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.10@L3255-L3255
 DISPOSITION: NODE lem:6.4
 REASON: statement display of Lemma 6.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.5
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.5@L3260-L3260
 DISPOSITION: NODE lem:6.5
 REASON: Lemma 6.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.11
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.11@L3265-L3265
 DISPOSITION: NODE lem:6.5
 REASON: statement display of Lemma 6.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.6
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.6@L3277-L3277
 DISPOSITION: NODE lem:6.6
 REASON: Lemma 6.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.12
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.12@L3280-L3280
 DISPOSITION: NODE lem:6.6
 REASON: statement display of Lemma 6.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3283
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3283@L3283-L3293
 DISPOSITION: NODE lem:6.6#cauchy-estimate, lem:6.6#induction, ext:standard-harmonic-gradient
 REASON: proof of Lemma 6.6 (the m = 1 case cites the standard gradient estimate)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.13
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.13@L3290-L3290
 DISPOSITION: NODE lem:6.6#induction
 REASON: display (6.13): induction step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3295
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3295@L3295-L3371
 DISPOSITION: NODE eq:6.14, lem:A.2#zero-boundary, eq:6.15, eq:6.16, eq:6.19, eq:6.20, lem:6.5#borell-tis, eq:6.21, lem:6.5#prob-from-as
 REASON: proof of Lemma 6.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.14
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.14@L3303-L3303
 DISPOSITION: NODE eq:6.14
 REASON: display (6.14)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.15
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.15@L3313-L3313
 DISPOSITION: NODE eq:6.15
 REASON: display (6.15)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.16
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.16@L3319-L3319
 DISPOSITION: NODE eq:6.16
 REASON: display (6.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.17
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.17@L3323-L3323
 DISPOSITION: NODE eq:6.16
 REASON: display (6.17) grouped with (6.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.18
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.18@L3326-L3326
 DISPOSITION: NODE eq:6.16
 REASON: display (6.18) grouped with (6.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.19
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.19@L3332-L3332
 DISPOSITION: NODE eq:6.19
 REASON: display (6.19)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.20
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.20@L3349-L3349
 DISPOSITION: NODE eq:6.20
 REASON: display (6.20)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3355:Bor75
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3355-Bor75@L3355-L3355
 DISPOSITION: NODE ext:at07-borell-tis
 REASON: Borell-TIS inequality cited with [AT07]; one external node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3356:AT07
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3356-AT07@L3356-L3356
 DISPOSITION: NODE ext:at07-borell-tis
 REASON: [AT07, Theorem 2.1.1]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.21
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.21@L3367-L3367
 DISPOSITION: NODE eq:6.21
 REASON: display (6.21)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3372
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3372@L3372-L3378
 DISPOSITION: NODE lem:6.4#plane-ac, lem:6.4#rn-product, lem:6.4#transfer, lem:6.4
 REASON: proof of Lemma 6.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:heading:L3379
 KIND: heading
 SOURCE: source/paper.txt#inv-inv-heading-L3379@L3379-L3379
 DISPOSITION: EXCLUDED
 REASON: section heading (structure only)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.7
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.7@L3387-L3387
 DISPOSITION: NODE lem:6.7
 REASON: Lemma 6.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3391
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3391@L3391-L3399
 DISPOSITION: NODE lem:6.7#orthogonal-independence, lem:6.7#bm-increments, lem:6.7#determination
 REASON: proof of Lemma 6.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3393:DMS14
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3393-DMS14@L3393-L3393
 DISPOSITION: NODE ext:dms14-lem4.9
 REASON: [DMS14, Lemma 4.9]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.22
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.22@L3426-L3426
 DISPOSITION: NODE eq:6.22
 REASON: display (6.22)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.8
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.8@L3431-L3431
 DISPOSITION: NODE lem:6.8
 REASON: Lemma 6.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3436
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3436@L3436-L3439
 DISPOSITION: NODE lem:6.8, prop:4.8#invariance-reduction
 REASON: proof of Lemma 6.8: invariance reduction and Lemma 6.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.23
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.23@L3462-L3462
 DISPOSITION: NODE eq:6.23
 REASON: display (6.23)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.9
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.9@L3467-L3467
 DISPOSITION: NODE lem:6.9
 REASON: Lemma 6.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.24
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.24@L3476-L3476
 DISPOSITION: NODE lem:6.9
 REASON: statement display of Lemma 6.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3482
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3482@L3482-L3511
 DISPOSITION: NODE lem:6.9#choose-A, lem:6.9#markov-conditional
 REASON: proof of Lemma 6.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.10
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.10@L3513-L3513
 DISPOSITION: NODE lem:6.10
 REASON: Lemma 6.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3518
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3518@L3518-L3540
 DISPOSITION: NODE lem:6.10#abc, lem:6.10#markov-cond
 REASON: proof of Lemma 6.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.25
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.25@L3564-L3564
 DISPOSITION: NODE eq:6.25
 REASON: display (6.25)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.11
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.11@L3571-L3571
 DISPOSITION: NODE lem:6.11
 REASON: Lemma 6.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3576
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3576@L3576-L3589
 DISPOSITION: NODE lem:6.11#cond-a, lem:6.11#cond-bcde
 REASON: proof of Lemma 6.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.26
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.26@L3599-L3599
 DISPOSITION: NODE eq:6.26
 REASON: display (6.26)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.27
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.27@L3609-L3609
 DISPOSITION: NODE eq:6.26
 REASON: display (6.27) grouped with (6.26) (annuli and radii)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.28
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.28@L3620-L3620
 DISPOSITION: NODE prop:4.8#E-dagger
 REASON: display (6.28): definition of E^dagger
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.29
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.29@L3627-L3627
 DISPOSITION: NODE eq:6.29
 REASON: display (6.29)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.12
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.12@L3628-L3629
 DISPOSITION: NODE lem:6.12
 REASON: Lemma 6.12 (label split over L3628-L3629)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3634
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3634@L3634-L3656
 DISPOSITION: NODE eq:6.30, eq:6.31, lem:6.12
 REASON: proof of Lemma 6.12
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.30
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.30@L3640-L3640
 DISPOSITION: NODE eq:6.30
 REASON: display (6.30)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.31
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.31@L3651-L3651
 DISPOSITION: NODE eq:6.31
 REASON: display (6.31)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.32
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.32@L3661-L3661
 DISPOSITION: NODE prop:4.8#E-circ
 REASON: display (6.32): definition of E^circ
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.33
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.33@L3665-L3665
 DISPOSITION: NODE eq:6.33
 REASON: display (6.33)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:6.13
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-6.13@L3668-L3668
 DISPOSITION: NODE lem:6.13
 REASON: Lemma 6.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L3675
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-proof-L3675@L3675-L3684
 DISPOSITION: NODE lem:6.13#gaussian-window, lem:6.13#bridge
 REASON: proof of Lemma 6.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.34
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.34@L3694-L3694
 DISPOSITION: NODE eq:6.34
 REASON: display (6.34)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.36
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.36@L3748-L3748
 DISPOSITION: NODE eq:6.36
 REASON: display (6.36)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:6.37
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-6.37@L3778-L3778
 DISPOSITION: NODE eq:6.37
 REASON: display (6.37)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3793:She07
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3793-She07@L3793-L3793
 DISPOSITION: EXCLUDED
 REASON: attribution only ('more detail can be found in [She07, SS13, DS11, ...]'); no statement used
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:A.1
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-A.1@L3802-L3802
-DISPOSITION: NODE asm:setting
-REASON: Dirichlet inner product (A.1): definition of the GFF covered by the standing setting (base IsWholePlaneGFF)
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE app:A#gff-def
+REASON: Dirichlet inner product (A.1), part of the definition of H(U) and of the GFF
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:A.2
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-A.2@L3816-L3816
-DISPOSITION: NODE asm:setting
-REASON: GFF as formal sum (A.2): definition covered by the standing setting (base IsWholePlaneGFF)
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE app:A#gff-def
+REASON: formal sum (A.2) defining the zero-boundary GFF
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3834:MS17
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3834-MS17@L3834-L3834
-DISPOSITION: NODE asm:setting
-REASON: [MS17, Section 2.2] definition of the whole-plane GFF modulo constants: covered by the standing setting
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE app:A#gff-def, asm:setting
+REASON: [MS17, Section 2.2] definition of the whole-plane GFF modulo constants: part of the GFF definition node; the normalised field is the field of asm:setting
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3838:DS11
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3838-DS11@L3838-L3838
 DISPOSITION: NODE app:A#circleavg-def, ext:ds11-circleavg
 REASON: [DS11, Section 3.1] circle averages
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3842:DS11
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3842-DS11@L3842-L3842
 DISPOSITION: NODE app:A#circleavg-def, ext:ds11-circleavg
 REASON: [DS11, Section 3.1] continuous modification
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3844:DS11
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3844-DS11@L3844-L3844
 DISPOSITION: NODE app:A#circleavg-def, ext:ds11-circleavg
 REASON: [DS11, Section 3.1] covariance of the circle-average process
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3869:She07
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3869-She07@L3869-L3869
 DISPOSITION: EXCLUDED
 REASON: [She07, Section 2.6] zero-boundary Markov property; background only. The proofs cite the whole-plane version Lemma A.1 (ext:gms19-lem2.2); the zero-boundary GFF Markov property is built into that statement (feeds no root separately)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3875:GMS19
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3875-GMS19@L3875-L3875
 DISPOSITION: NODE ext:gms19-lem2.2
 REASON: [GMS19, Lemma 2.2]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:A.1
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-A.1@L3876-L3876
 DISPOSITION: NODE lem:A.1
 REASON: Lemma A.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3886:MS17
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3886-MS17@L3886-L3886
 DISPOSITION: NODE ext:ms17-prop2.9
 REASON: [MS17, Proposition 2.9]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:A.2
 KIND: lemma
 SOURCE: source/paper.txt#inv-inv-lemma-A.2@L3887-L3887
 DISPOSITION: NODE lem:A.2, lem:A.2#normalised
 REASON: Lemma A.2 with the normalisation step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:A.3
 KIND: display
 SOURCE: source/paper.txt#inv-inv-eq-A.3@L3894-L3894
 DISPOSITION: NODE lem:A.2
 REASON: display (A.3): the two RN densities in the conclusion of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3170:eta-remark
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3170-eta-remark@L3170-L3172
 DISPOSITION: EXCLUDED
 REASON: remark: expectation that Lemma 6.2 holds for eta < 4 d_gamma/gamma^2 (exposition; not used)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3123:section-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3123-section-intro@L3123-L3125
 DISPOSITION: EXCLUDED
 REASON: section introduction (outline of Sections 6.1-6.4; exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3128:sec6.1-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3128-sec6.1-intro@L3128-L3131
 DISPOSITION: EXCLUDED
 REASON: remark that condition 3 is the only condition with uniformly positive probability (exposition; the use is in Lemma 6.8)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3183:maximal-squares
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3183-maximal-squares@L3183-L3198
 DISPOSITION: NODE lem:6.2#squares
 REASON: maximal squares and counting claims in the proof of Lemma 6.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3270:lemma-6.5-idea
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3270-lemma-6.5-idea@L3270-L3276
 DISPOSITION: EXCLUDED
 REASON: proof idea paragraph of Lemma 6.5 (exposition; the proof is at L3295 ff.)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3341:inf-positive
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3341-inf-positive@L3339-L3350
 DISPOSITION: NODE eq:6.20
 REASON: a.s. positivity of inf_f M~_f from (6.18), (6.19)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3354:borell-tis-use
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3354-borell-tis-use@L3354-L3358
 DISPOSITION: NODE lem:6.5#borell-tis
 REASON: application of Borell-TIS to the Gaussian process (h ring, psi f)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3381:reduce-K
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3381-reduce-K@L3381-L3384
 DISPOSITION: NODE prop:4.8#reduce-K
 REASON: it suffices to prove Prop 4.8 with K = A
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3400:apply-6.7
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3400-apply-6.7@L3400-L3419
 DISPOSITION: NODE prop:4.8#apply-6.7
 REASON: application of Lemma 6.7 to the rescaled field and the plan of the four sub-events
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3421:E3-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3421-E3-def@L3421-L3425
 DISPOSITION: NODE prop:4.8#E-3, eq:6.22
 REASON: definition of E^3_{z,j} and its measurability
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3441:E-in-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3441-E-in-def@L3441-L3455
 DISPOSITION: NODE prop:4.8#E-in
 REASON: definition of E^in_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3456:E-in-msrble
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3456-E-in-msrble@L3456-L3463
 DISPOSITION: NODE eq:6.23
 REASON: measurability of E^in_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3541:E-out-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3541-E-out-def@L3541-L3559
 DISPOSITION: NODE prop:4.8#E-out
 REASON: definition of E^out_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3560:E-out-msrble
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3560-E-out-msrble@L3560-L3565
 DISPOSITION: NODE eq:6.25
 REASON: measurability of E^out_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3591:annuli-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3591-annuli-def@L3591-L3611
 DISPOSITION: NODE eq:6.26
 REASON: definition of M_j and the annuli A^m_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3612:E-dagger-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3612-E-dagger-def@L3612-L3626
 DISPOSITION: NODE prop:4.8#E-dagger, prop:4.8#zeta-choice
 REASON: choice of zeta and definition of E^dagger_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3657:E-circ-def
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3657-E-circ-def@L3657-L3664
 DISPOSITION: NODE prop:4.8#E-circ
 REASON: definition of E^circ_{z,j}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3686:reduce-K-2
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3686-reduce-K-2@L3686-L3688
 DISPOSITION: NODE prop:4.8#reduce-K
 REASON: restatement of the reduction to K = A at the start of 6.4.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3696:independence
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3696-independence@L3696-L3699
 DISPOSITION: NODE prop:4.8#independence
 REASON: independence of E^circ from the other four sub-events (6.23), (6.25), (6.29), (6.33), Lemma 6.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3700:eq-6.35
 KIND: display
 SOURCE: source/paper.txt#inv-inv-L3700-eq-6.35@L3700-L3706
 DISPOSITION: NODE eq:6.35, prop:4.8#param-order
 REASON: the (unnumbered in the inventory) display (6.35) and the choice of A, L
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3707:inclusion
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3707-inclusion@L3707-L3723
 DISPOSITION: NODE prop:4.8#inclusion, prop:4.8#incl-cond1, prop:4.8#incl-direct, prop:4.8#incl-cond7
 REASON: inclusion E~_{z,j}(A,L) in E_{z,j}(A',L) intersect H^out intersect H^in: conditions 1, 3, 4, 5, 7, 8, 9, 10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3724:cond2
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3724-cond2@L3724-L3733
 DISPOSITION: NODE prop:4.8#incl-cond2
 REASON: condition 2 on E~ with larger A~
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3734:cond6
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3734-cond6@L3734-L3785
 DISPOSITION: NODE prop:4.8#incl-cond6, eq:6.36, eq:6.37
 REASON: condition 6 on E~ via the annuli; AUTO-4 weakened (S2-F2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3786:E-z0
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3786-E-z0@L3786-L3790
 DISPOSITION: NODE prop:4.8#E-z0
 REASON: the scale-0 event E_{z,0}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3379:prop-4.8-proof
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3379-prop-4.8-proof@L3379-L3790
 DISPOSITION: NODE prop:4.8#proof
 REASON: the proof of Proposition 4.8 as a whole: assembly node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3791:appendix-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3791-appendix-intro@L3791-L3796
 DISPOSITION: EXCLUDED
 REASON: appendix introduction (exposition and references)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3797:gff-definition
 KIND: definition
 SOURCE: source/paper.txt#inv-inv-L3797-gff-definition@L3797-L3833
-DISPOSITION: NODE asm:setting
-REASON: definition of the zero-boundary and whole-plane GFF, Hilbert spaces H(U), H(C) (covered by the standing setting; base IsWholePlaneGFF, IsNormalizedWPGFF)
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE app:A#gff-def, asm:setting
+REASON: definition of the zero-boundary and whole-plane GFF, Hilbert spaces H(U), H(C): app:A#gff-def carries the definition; asm:setting covers only the normalised whole-plane field (base IsNormalizedWPGFF)
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3836:circleavg-def
 KIND: definition
 SOURCE: source/paper.txt#inv-inv-L3836-circleavg-def@L3836-L3846
 DISPOSITION: NODE app:A#circleavg-def
 REASON: definition of circle averages and their continuous modification (S4-06)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3848:app-invariance
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3848-app-invariance@L3848-L3850
 DISPOSITION: NODE app:A#invariance
 REASON: scale and translation invariance modulo constants
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3853:app-bm
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3853-app-bm@L3853-L3855
 DISPOSITION: NODE app:A#circleavg-bm
 REASON: two-sided Brownian motion in log radius
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3856:app-variance
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3856-app-variance@L3856-L3858
 DISPOSITION: NODE app:A#circleavg-variance
 REASON: variance log r^{-1} + O(1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3859:restrictions
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3859-restrictions@L3859-L3864
-DISPOSITION: EXCLUDED
-REASON: definition of the restriction h|_V and the closed-set sigma-algebra convention sigma(h|_K) = intersection over eps of sigma(h|_{B_eps(K)}); a convention, recorded in the NOTEs of lem:A.1, eq:6.23 and lem:6.7#determination (S4-09)
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE lem:A.1, lem:6.7#determination
+REASON: definition of the restriction h|_V and the closed-set sigma-algebra convention sigma(h|_K) = intersection over eps of sigma(h|_{B_eps(K)}); used by the statements of Lemma A.1 ('determined by h|_{C minus V}') and Lemma 6.7 and in (6.22)-(6.25); the closed-set form is the content of S4-09 (recorded in the nodes' NOTEs)
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3865:markov-zero-boundary
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3865-markov-zero-boundary@L3865-L3873
 DISPOSITION: EXCLUDED
 REASON: zero-boundary Markov property [She07, Section 2.6]: background statement; the proofs cite Lemma A.1 for the whole-plane field
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3883:abs-cont-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3883-abs-cont-intro@L3883-L3886
 DISPOSITION: EXCLUDED
 REASON: introductory sentences of the Absolute continuity paragraph (exposition; the statement is Lemma A.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3153:sec6.2-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3153-sec6.2-intro@L3153-L3163
 DISPOSITION: EXCLUDED
 REASON: introduction of Section 6.2 (exposition; what is needed from [DFG+19])
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3244:sec6.3-intro
 KIND: proof-region
 SOURCE: source/paper.txt#inv-inv-L3244-sec6.3-intro@L3245-L3248
 DISPOSITION: EXCLUDED
 REASON: introduction of Section 6.3 (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L3176:DFG19
 KIND: citation
 SOURCE: source/paper.txt#inv-inv-cite-L3176-DFG19@L3176-L3178
 DISPOSITION: NODE ext:dfg19-lem3.20, eq:6.3
 REASON: [DFG+19, Lemma 3.20] (not in the mechanical inventory): the polynomially-high-probability bound used for (6.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L3297:zero-boundary-A2
 KIND: claim
 SOURCE: source/paper.txt#inv-inv-L3297-zero-boundary-A2@L3297-L3302
 DISPOSITION: NODE lem:A.2#zero-boundary, eq:6.14
 REASON: 'zero-boundary GFF analog of Lemma A.2' invoked in the proofs of Lemmas 6.4, 6.5 (S4-G11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ## Report
 
