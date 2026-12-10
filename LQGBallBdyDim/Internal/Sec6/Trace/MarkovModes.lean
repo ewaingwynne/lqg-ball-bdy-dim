@@ -88,10 +88,26 @@ theorem ae_tendsto_restrictTo_trTest (hh : IsWholePlaneGFF h P) (hρ : 0 < ρ) (
   filter_upwards [ae_tendsto_circlePairN_trW hh i (trR_pos hρ m)] with ω hω
   exact hω.congr' ((eventually_restrictTo_trTest hρ (h ω) i m).mono fun n hn => hn.symm)
 
+/-- the second-moment facts about the circle modes (centre `0`) which the identification of the Markov
+harmonic part uses: the modes are square integrable and centred, and `Var((ρ/r)^k mode_k(r) - mode_k(ρ))`
+tends to `0` as `r ↑ ρ` along `trR ρ m`.  Satisfied by every normalized whole-plane GFF
+(`IsNormalizedWPGFF.modeMoments`) and by its translates (`CentreMarkov.lean`). -/
+structure ModeMoments (h : Ω → DistC) (P : Measure Ω) : Prop where
+  memLp : ∀ (i : ℕ × Bool) {r : ℝ}, 0 < r →
+    MemLp (fun ω => circlePair (h ω) 0 r (trW i)) 2 P ∧ ∫ ω, circlePair (h ω) 0 r (trW i) ∂P = 0
+  var : ∀ (i : ℕ × Bool) {ρ : ℝ}, 0 < ρ →
+    Tendsto (fun m => Var[fun ω => (ρ / trR ρ m) ^ i.1 * circlePair (h ω) 0 (trR ρ m) (trW i) -
+      circlePair (h ω) 0 ρ (trW i); P]) atTop (𝓝 0)
+
+/-- satisfiability of `ModeMoments` -/
+theorem modeMoments_of_normalized [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF h P) :
+    ModeMoments h P :=
+  ⟨fun i _ hr => memLp_mode hh i hr, fun i _ hρ => tendsto_variance_mode hh i hρ⟩
+
 /-- **Identification of the harmonic part**: its limiting Fourier coefficients are the modes of the
-field on the circle. -/
-theorem ae_traceIn_harm_eq_bdy [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF h P) (hρ : 0 < ρ)
-    (H : IsMarkovDecomp P h (ballO 0 ρ) hhar hz) :
+field on the circle (for fields with `ModeMoments`). -/
+theorem ae_traceIn_harm_eq_bdy_of_moments [IsProbabilityMeasure P] (hh : IsWholePlaneGFF h P)
+    (hM : ModeMoments h P) (hρ : 0 < ρ) (H : IsMarkovDecomp P h (ballO 0 ρ) hhar hz) :
     ∀ᵐ ω ∂P, traceIn ρ (restrictTo (ballO 0 ρ) (hhar ω)) = bdyTrace ρ (h ω) := by
   obtain ⟨Gv, hGv, hGae⟩ := H.determined
   suffices hs : ∀ i : ℕ × Bool, (fun ω => traceIn ρ (restrictTo (ballO 0 ρ) (Gv ω)) i) =ᵐ[P]
@@ -107,7 +123,7 @@ theorem ae_traceIn_harm_eq_bdy [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF 
       Tendsto (fun n => restrictTo (ballO 0 ρ) (hz ω) (trTest ρ i m n)) atTop
         (𝓝 (circlePair (h ω) 0 (trR ρ m) (trW i) -
           (trR ρ m / ρ) ^ i.1 * traceIn ρ (restrictTo (ballO 0 ρ) (Gv ω)) i)) := by
-    filter_upwards [ae_harm_data hρ H, ae_tendsto_restrictTo_trTest hh.1 hρ i, hGae] with ω hd hf hG m
+    filter_upwards [ae_harm_data hρ H, ae_tendsto_restrictTo_trTest hh hρ i, hGae] with ω hd hf hG m
     obtain ⟨g, y, hg, hfun, hy, -⟩ := hd
     have htr := (traceConv_of_harmonic hρ hfun hg hy).traceIn_eq
     have h1 := tendsto_apply_cutTest_circW hfun hg (trR_pos hρ m) (trR_lt hρ m) i
@@ -147,10 +163,10 @@ theorem ae_traceIn_harm_eq_bdy [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF 
     exact ⟨V, hV⟩
   refine ae_eq_of_indep_decomp (𝒢 := fieldSigmaClosed h ((ballO 0 ρ : Opens ℂ) : Set ℂ)ᶜ)
     (M := fun m ω => circlePair (h ω) 0 (trR ρ m) (trW i)) (B := B)
-    (c := fun m => (ρ / trR ρ m) ^ i.1) ?_ (measurable_mode_outside h ρ i) (memLp_mode hh i hρ).1
-    (memLp_mode hh i hρ).2 (fun m => (memLp_mode hh i (trR_pos hρ m)).1)
-    (fun m => (memLp_mode hh i (trR_pos hρ m)).2) (fun m => ?_) (fun m => ?_) (fun m => ?_)
-    (fun m => ?_) (tendsto_variance_mode hh i hρ)
+    (c := fun m => (ρ / trR ρ m) ^ i.1) ?_ (measurable_mode_outside h ρ i) (hM.memLp i hρ).1
+    (hM.memLp i hρ).2 (fun m => (hM.memLp i (trR_pos hρ m)).1)
+    (fun m => (hM.memLp i (trR_pos hρ m)).2) (fun m => ?_) (fun m => ?_) (fun m => ?_)
+    (fun m => ?_) (hM.var i hρ)
   · exact (measurable_pi_apply i).comp ((measurable_traceIn ρ).comp
       ((measurable_restrictTo _).comp hGv))
   · obtain ⟨V, hV⟩ := hBg m
@@ -173,6 +189,13 @@ theorem ae_traceIn_harm_eq_bdy [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF 
     have : (ρ / trR ρ m) ^ i.1 * ((trR ρ m / ρ) ^ i.1 * traceIn ρ (restrictTo (ballO 0 ρ) (Gv ω)) i) =
         traceIn ρ (restrictTo (ballO 0 ρ) (Gv ω)) i := by rw [← mul_assoc, hprod, one_mul]
     linarith
+
+/-- **Identification of the harmonic part**: its limiting Fourier coefficients are the modes of the
+field on the circle. -/
+theorem ae_traceIn_harm_eq_bdy [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF h P) (hρ : 0 < ρ)
+    (H : IsMarkovDecomp P h (ballO 0 ρ) hhar hz) :
+    ∀ᵐ ω ∂P, traceIn ρ (restrictTo (ballO 0 ρ) (hhar ω)) = bdyTrace ρ (h ω) :=
+  ae_traceIn_harm_eq_bdy_of_moments hh.1 (modeMoments_of_normalized hh) hρ H
 
 /-- the trace of the harmonic part exists and is the trace of the field on the circle -/
 theorem ae_traceConv_harm [IsProbabilityMeasure P] (hh : IsNormalizedWPGFF h P) (hρ : 0 < ρ)
