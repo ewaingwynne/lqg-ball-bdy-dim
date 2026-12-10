@@ -23,3 +23,8 @@ Records that no fresh agent has reviewed in their final form. Slice reviews are 
   Repaired by hand: `euclid-markov` DEPS = euclid-count, cover-Z, eq:2.23#prob-one, subsequence (EDGE to euclid-count
   restored from the extraction); `quantum-markov` received the second block (cover-Z added).
 - Removed `inv:L541:lem2.3-usage`, superseded by F23's `inv:L614:lem2.3-usage`.
+
+## After the slice-C review
+
+- Removed the 11 extractor-invented proof-region items `inv:L1441:proof-4.3` … `inv:L2116:proof-4.15`, superseded by
+  F16–F26 (the inventory IDs `inv:proof:L1447` … `inv:proof:L2116`).
