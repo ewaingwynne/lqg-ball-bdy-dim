@@ -98,9 +98,20 @@ def Ezj16 (z : ℂ) (j : ℕ) : Set DistC :=
 def Ezj (μ : Measure DistC) (c7 : Set (DistOn (ballO 0 (1 / 3)))) (z : ℂ) (j : ℕ) : Set DistC :=
   Ezj16 p z j ∩ cond7Ev c7 z j ∩ cond8 p z j ∩ cond9 p z j ∩ cond10 p μ z j
 
-/-- the scale-0 event `E_{z,0}`: conditions 7 (as (4.7)), 9, 10. -/
+/-- Condition 1 of `E_{z,0}`: `|f_{ε_0}(z)| ≤ A` (paper.txt L1594). -/
+def cond1Zero (z : ℂ) : Set DistC :=
+  {f | |circleAvg f (epsJ 0) z| ≤ p.A}
+
+theorem measurableSet_cond1Zero (z : ℂ) : MeasurableSet (cond1Zero p z) :=
+  measurableSet_le (continuous_abs.measurable.comp (measurable_circleAvg_left (epsJ 0) z)) measurable_const
+
+/-- the scale-0 event `E_{z,0}`: conditions 1, 7 (as (4.7)), 9, 10. -/
 def Ez0 (μ : Measure DistC) (z : ℂ) : Set DistC :=
-  cond8 p z 0 ∩ cond9Out p z 0 ∩ cond10Zero p μ z
+  cond1Zero p z ∩ cond8 p z 0 ∩ cond9Out p z 0 ∩ cond10Zero p μ z
+
+theorem Ez0_circleAvg_le {μ : Measure DistC} {z : ℂ} {f : DistC} (h : f ∈ Ez0 p μ z) :
+    |circleAvg f (epsJ 0) z| ≤ p.A :=
+  h.1.1.1
 
 /-- `E^n_m(z) = ⋂_{j=m}^n E_{z,j} ∩ H^{out}_{z,j-1} ∩ H^{in}_{z,j-1}` (4.9); the whole space if `m > n`. -/
 def Enm (μ : Measure DistC) (c7 : Set (DistOn (ballO 0 (1 / 3)))) (n m : ℕ) (z : ℂ) : Set DistC :=
@@ -137,6 +148,7 @@ theorem borelOnLen_Ezj (hD : Measurable p.D) (μ : Measure DistC) {c7 : Set (Dis
     (GM.borelOnLen_of_measurableSet _ (measurableSet_cond10 p μ z j))
 
 theorem measurableSet_Ez0 (μ : Measure DistC) (z : ℂ) : MeasurableSet (Ez0 p μ z) :=
-  ((measurableSet_cond8 p z 0).inter (measurableSet_cond9Out p z 0)).inter (measurableSet_cond10Zero p μ z)
+  (((measurableSet_cond1Zero p z).inter (measurableSet_cond8 p z 0)).inter
+    (measurableSet_cond9Out p z 0)).inter (measurableSet_cond10Zero p μ z)
 
 end LQGBallBdyDim

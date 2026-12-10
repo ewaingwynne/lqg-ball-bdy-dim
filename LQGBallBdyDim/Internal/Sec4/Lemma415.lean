@@ -46,7 +46,7 @@ theorem lemma_4_15_upper_aux {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK 
     {δ : ℝ} (hδ : 0 < δ) :
     ∃ M : ℕ, ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → p.K = K → ∀ (μ : Measure DistC)
       (c7 : Set (DistOn (ballO 0 (1 / 3)))) (m n : ℕ) (z : ℂ) (f : DistC), M ≤ m → m < n →
-      f ∈ En p μ c7 n z → |circleAvg f (epsJ 0) z| ≤ A → WeylScalingAt p f →
+      f ∈ En p μ c7 n z → WeylScalingAt p f →
       (∀ i, m ≤ i → i < n →
         (∃ g, Tendsto (partOut f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) ∧
         ∃ g, Tendsto (partIn f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) →
@@ -54,10 +54,10 @@ theorem lemma_4_15_upper_aux {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK 
   have hξ : 0 < xiGamma γ := DG.xiGamma_pos hγ0
   have hθ : 0 < xiGamma γ * (Q γ - α) := mul_pos hξ (by linarith)
   obtain ⟨M, hM⟩ := sum_exp_tail_le' (isLittleL_W415par (γ := γ) (α := α) (A := A) (K := K) hA hξ) hθ hδ
-  refine ⟨M, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf h0 hW hconv => ?_⟩
+  refine ⟨M, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf hW hconv => ?_⟩
   subst hγ; subst hα'; subst hA'; subst hK'
   have h1 := (annSup_le_bandDiam (p.D f) z n m).trans
-    (bandDiam_le_exp hf hA hK hξ h0 hW hmn hconv)
+    (bandDiam_le_exp hf hA hK hξ hW hmn hconv)
   refine h1.trans ?_
   rw [← ENNReal.ofReal_sum_of_nonneg (fun i _ => (Real.exp_pos _).le)]
   refine ENNReal.ofReal_le_ofReal ?_
@@ -121,18 +121,18 @@ theorem lemma_4_15_lower_aux {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK 
     {δ : ℝ} (hδ : 0 < δ) :
     ∃ M : ℕ, ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → p.K = K → ∀ (μ : Measure DistC)
       (c7 : Set (DistOn (ballO 0 (1 / 3)))) (m n : ℕ) (z : ℂ) (f : DistC), M ≤ m → m < n →
-      f ∈ En p μ c7 n z → |circleAvg f (epsJ 0) z| ≤ A → (p.D f).IsLength →
+      f ∈ En p μ c7 n z → (p.D f).IsLength →
       ENNReal.ofReal (epsJ m ^ (xiGamma γ * (Q γ - α) + δ)) ≤ annSup (p.D f) z n m := by
   have hξ : 0 < xiGamma γ := DG.xiGamma_pos hγ0
   obtain ⟨M, hM⟩ := isLittleL_lowerY (γ := γ) (α := α) (A := A) δ hδ
-  refine ⟨M, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf h0 hlen => ?_⟩
+  refine ⟨M, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf hlen => ?_⟩
   subst hγ; subst hα'; subst hA'; subst hK'
   have h4 : f ∈ cond4 p z (m + 1) := Ezj_cond4 (mem_Ezj_of_En hf (by omega) (by omega))
   have h4' : ENNReal.ofReal (p.A⁻¹ * epsJ (m + 1) ^ (xiGamma p.γ * Q p.γ) *
       Real.exp (xiGamma p.γ * circleAvg f (epsJ (m + 1)) z)) ≤
       Blueprint.setDist (p.D f) (Metric.sphere z (2 * epsJ (m + 1))) (Metric.sphere z (3 * epsJ (m + 1))) := h4
   have hb : |circleAvg f (epsJ (m + 1)) z - p.α * Lscale (m + 1)| ≤ G415par p.A p.α (m + 1) :=
-    circleAvg_scale_bound hf h0 (m + 1) (by omega)
+    circleAvg_scale_bound hf (m + 1) (by omega)
   have hlow := lower_real (γ := p.γ) (α := p.α) (A := p.A) (m := m) hA hξ
     (a := circleAvg f (epsJ (m + 1)) z) (by linarith [(abs_le.1 hb).1])
   have hY := (le_abs_self _).trans (hM m hm)
@@ -154,7 +154,7 @@ theorem lemma_4_15 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 ≤ K)
     {δ : ℝ} (hδ : 0 < δ) :
     ∃ M : ℕ, ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → p.K = K → ∀ (μ : Measure DistC)
       (c7 : Set (DistOn (ballO 0 (1 / 3)))) (m n : ℕ) (z : ℂ) (f : DistC), M ≤ m → m < n →
-      f ∈ En p μ c7 n z → |circleAvg f (epsJ 0) z| ≤ A → WeylScalingAt p f → (p.D f).IsLength →
+      f ∈ En p μ c7 n z → WeylScalingAt p f → (p.D f).IsLength →
       (∀ i, m ≤ i → i < n →
         (∃ g, Tendsto (partOut f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) ∧
         ∃ g, Tendsto (partIn f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) →
@@ -162,9 +162,9 @@ theorem lemma_4_15 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 ≤ K)
       annSup (p.D f) z n m ≤ ENNReal.ofReal (epsJ m ^ (xiGamma γ * (Q γ - α) - δ)) := by
   obtain ⟨M₁, h₁⟩ := lemma_4_15_lower_aux (K := K) hγ0 hA hK hα hδ
   obtain ⟨M₂, h₂⟩ := lemma_4_15_upper_aux (K := K) hγ0 hA hK hα hδ
-  refine ⟨max M₁ M₂, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf h0 hW hlen hconv => ⟨?_, ?_⟩⟩
-  · exact h₁ p hγ hα' hA' hK' μ c7 m n z f (le_trans (le_max_left _ _) hm) hmn hf h0 hlen
-  · exact h₂ p hγ hα' hA' hK' μ c7 m n z f (le_trans (le_max_right _ _) hm) hmn hf h0 hW hconv
+  refine ⟨max M₁ M₂, fun p hγ hα' hA' hK' μ c7 m n z f hm hmn hf hW hlen hconv => ⟨?_, ?_⟩⟩
+  · exact h₁ p hγ hα' hA' hK' μ c7 m n z f (le_trans (le_max_left _ _) hm) hmn hf hlen
+  · exact h₂ p hγ hα' hA' hK' μ c7 m n z f (le_trans (le_max_right _ _) hm) hmn hf hW hconv
 
 theorem setDist_comm_pair (D : ContMetric) (A B : Set ℂ) :
     Blueprint.setDist D A B = Blueprint.setDist D B A := by
@@ -183,7 +183,7 @@ theorem lemma_4_15_dist0 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 
     ∃ S : ℝ, 1 < S ∧ ∀ p : EvPar, p.γ = γ → p.α = α → p.A = A → p.K = K → ∀ (μ : Measure DistC)
       (c7 : Set (DistOn (ballO 0 (1 / 3)))) (n : ℕ) (z : ℂ) (f : DistC), 1 ≤ n →
       z ∈ (Blueprint.annulus 0 (1 / 4) (1 / 3) : Set ℂ) →
-      f ∈ En p μ c7 n z → |circleAvg f (epsJ 0) z| ≤ A → WeylScalingAt p f → (p.D f).IsLength →
+      f ∈ En p μ c7 n z → WeylScalingAt p f → (p.D f).IsLength →
       (∀ i, 0 ≤ i → i < n →
         (∃ g, Tendsto (partOut f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) ∧
         ∃ g, Tendsto (partIn f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) →
@@ -199,7 +199,7 @@ theorem lemma_4_15_dist0 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 
     have := epsJ_pos 1
     positivity
   refine ⟨max 2 (max B c₁⁻¹), lt_of_lt_of_le one_lt_two (le_max_left _ _), ?_⟩
-  intro p hγ hα' hA' hK' μ c7 n z f hn hz hf h0 hW hlen hconv
+  intro p hγ hα' hA' hK' μ c7 n z f hn hz hf hW hlen hconv
   subst hγ; subst hα'; subst hA'; subst hK'
   have hzn : 1 / 4 < ‖z‖ ∧ ‖z‖ < 1 / 3 := by
     have := hz
@@ -227,7 +227,7 @@ theorem lemma_4_15_dist0 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 
         Real.exp (xiGamma p.γ * circleAvg f (epsJ 1) z)) ≤
         Blueprint.setDist (p.D f) (Metric.sphere z (2 * epsJ 1)) (Metric.sphere z (3 * epsJ 1)) := h4
     have hb : |circleAvg f (epsJ 1) z - p.α * Lscale 1| ≤ G415par p.A p.α 1 :=
-      circleAvg_scale_bound hf h0 1 hn
+      circleAvg_scale_bound hf 1 hn
     have hc : c₁ ≤ p.A⁻¹ * epsJ 1 ^ (xiGamma p.γ * Q p.γ) * Real.exp (xiGamma p.γ * circleAvg f (epsJ 1) z) := by
       rw [hc₁]
       gcongr
@@ -256,7 +256,7 @@ theorem lemma_4_15_dist0 {γ α A K : ℝ} (hγ0 : 0 < γ) (hA : 0 < A) (hK : 0 
     have h0_mem : (0 : ℂ) ∈ cband z (epsJ n) (epsJ 0) :=
       ⟨by rw [zero_sub, norm_neg]; linarith, by rw [zero_sub, norm_neg, epsJ_zero]; linarith⟩
     have hbd := ofReal_le_bandDiam (p.D f) hy_mem h0_mem
-    have hsum := bandDiam_le_exp hf hA hK hξ h0 hW (m := 0) (by omega) hconv
+    have hsum := bandDiam_le_exp hf hA hK hξ hW (m := 0) (by omega) hconv
     refine hbd.trans (hsum.trans ?_)
     rw [← ENNReal.ofReal_sum_of_nonneg (fun i _ => (Real.exp_pos _).le)]
     refine ENNReal.ofReal_le_ofReal ?_

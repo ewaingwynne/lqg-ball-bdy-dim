@@ -267,10 +267,10 @@ theorem isLittleL_W415par {γ α A K : ℝ} (hA : 0 < A) (hξ : 0 < xiGamma γ) 
   rw [e]
   exact h
 
-/-- **(4.49)–(4.52)** in exponential form: for `m < n` and `f ∈ E^n(z)` (with `|h_{ε_0}(z)| ≤ A`),
+/-- **(4.49)–(4.52)** in exponential form: for `m < n` and `f ∈ E^n(z)` ,
 `sup_{u,v ∈ cl A_{ε_n,ε_m}(z)} D_h(u,v) ≤ Σ_{m ≤ i < n} exp (W_i - ξ(Q-α) L_i)`. -/
 theorem bandDiam_le_exp (hf : f ∈ En p μ c7 n z) (hA : 0 < p.A) (hK : 0 ≤ p.K) (hξ : 0 < xiGamma p.γ)
-    (h0 : |circleAvg f (epsJ 0) z| ≤ p.A) (hW : WeylScalingAt p f) {m : ℕ} (hmn : m < n)
+    (hW : WeylScalingAt p f) {m : ℕ} (hmn : m < n)
     (hconv : ∀ i, m ≤ i → i < n →
       (∃ g, Tendsto (partOut f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) ∧
       ∃ g, Tendsto (partIn f z (epsJ i / 3) (epsJ i) (epsJ i / 2)) atTop (𝓝 g)) :
@@ -281,6 +281,6 @@ theorem bandDiam_le_exp (hf : f ∈ En p μ c7 n z) (hA : 0 < p.A) (hK : 0 ≤ p
   have hi' := Finset.mem_Ico.1 hi
   refine ENNReal.ofReal_le_ofReal ?_
   exact term_le_exp (γ := p.γ) (α := p.α) (A := p.A) (K := p.K) hA hK hξ
-    (circleAvg_scale_bound hf h0 i hi'.2.le)
+    (circleAvg_scale_bound hf i hi'.2.le)
 
 end LQGBallBdyDim

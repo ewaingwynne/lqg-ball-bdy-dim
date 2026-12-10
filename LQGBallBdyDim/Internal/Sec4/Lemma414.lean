@@ -14,8 +14,8 @@ about a field `f : DistC` in the event `En p μ c7 n z` (no probability).
   `lemma_4_14_radii` : (4.39), for `r ∈ [ε_n, ε_0]`.
 
 Regularity conventions (audit design note `review/plans/S1-events-design.md`, §2):
-* The event `Ez0` of S1 does not contain the printed condition 1 of `E_{z,0}` (`|h_{ε_0}(z)| ≤ A`, paper.txt
-  L1594).  It is therefore an explicit hypothesis `h0` of both statements (it is `Ez0`'s missing conjunct).
+* `Ez0` contains the printed condition 1 of `E_{z,0}` (`|h_{ε_0}(z)| ≤ A`, paper.txt L1594), so no extra
+  hypothesis on `|h_{ε_0}(z)|` is needed (`Ez0_circleAvg_le`).
 * The suprema over radii in the events are over rational radii (`ratRadii`).  (4.39) asserts a bound for all
   real radii in `[ε_n, ε_0]`, which therefore needs the radial continuity of `r ↦ f_r(z)` there
   (hypothesis `hcont`, true almost surely: continuous circle averages version, `DFGPS.IsCircleAvgVersion`).
@@ -96,9 +96,9 @@ theorem tendsto_chi414 (A α : ℝ) : Tendsto (chi414 A α) atTop (𝓝 0) :=
   (isLittleL_chi_num A α).tendsto_div
 
 /-- the three conditions at the scale endpoints give `|h_{ε_j}(z) - α L_j| ≤ A + |α| log 3 + A S_j` -/
-theorem circleAvg_scale_bound {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 n z)
-    (h0 : |circleAvg f (epsJ 0) z| ≤ p.A) :
+theorem circleAvg_scale_bound {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 n z) :
     ∀ j ≤ n, |circleAvg f (epsJ j) z - p.α * Lscale j| ≤ p.A + |p.α| * Real.log 3 + p.A * Ssum j := by
+  have h0 : |circleAvg f (epsJ 0) z| ≤ p.A := Ez0_circleAvg_le p hf.1
   intro j
   induction j with
   | zero =>
@@ -123,14 +123,13 @@ theorem circleAvg_scale_bound {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p �
           |circleAvg f (epsJ (j + 1)) z - circleAvg f (epsJ j) z - p.α * logGap (j + 1)| := abs_add_le _ _
       _ ≤ _ := by linarith
 
-/-- **Lemma 4.14, (4.38)**: on `E^n(z)` (with `|h_{ε_0}(z)| ≤ A`, the condition 1 of `E_{z,0}`),
+/-- **Lemma 4.14, (4.38)**: on `E^n(z)` (the condition 1 of `E_{z,0}` gives `|h_{ε_0}(z)| ≤ A`),
 `(α - χ(j)) log ε_j⁻¹ ≤ h_{ε_j}(z) ≤ (α + χ(j)) log ε_j⁻¹` for all `j ∈ [0, n]`. -/
-theorem lemma_4_14_scales {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 n z)
-    (h0 : |circleAvg f (epsJ 0) z| ≤ p.A) :
+theorem lemma_4_14_scales {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 n z) :
     ∀ j ≤ n, (p.α - chi414 p.A p.α j) * Real.log (epsJ j)⁻¹ ≤ circleAvg f (epsJ j) z ∧
       circleAvg f (epsJ j) z ≤ (p.α + chi414 p.A p.α j) * Real.log (epsJ j)⁻¹ := by
   intro j hj
-  have h := circleAvg_scale_bound hf h0 j hj
+  have h := circleAvg_scale_bound hf j hj
   have hL : Real.log (epsJ j)⁻¹ = Lscale j := by rw [Lscale, one_div]
   rw [hL]
   have hLp := Lscale_pos j
@@ -361,7 +360,7 @@ theorem tendsto_chiTilde (A α K : ℝ) : Tendsto (chiTilde A α K) (𝓝[>] (0 
 `(α - χ̃_K(r)) log r⁻¹ ≤ h_r(z) ≤ (α + χ̃_K(r)) log r⁻¹` (needs radial continuity of the circle average,
 see the module docstring). -/
 theorem lemma_4_14_radii {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 n z)
-    (hA : 0 < p.A) (hK : 0 ≤ p.K) (h0 : |circleAvg f (epsJ 0) z| ≤ p.A)
+    (hA : 0 < p.A) (hK : 0 ≤ p.K)
     (hcont : ContinuousOn (fun r => circleAvg f r z) (Icc (epsJ n) (epsJ 0))) :
     ∀ r ∈ Icc (epsJ n) (epsJ 0),
       (p.α - chiTilde p.A p.α p.K r) * Real.log r⁻¹ ≤ circleAvg f r z ∧
@@ -386,7 +385,7 @@ theorem lemma_4_14_radii {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 
         have hi0 : i = 0 := by
           have := jIdx_le_of_epsJ_le (r := r) (m := 0) (by rw [hr']; exact (epsJ_succ_lt 0).le)
           omega
-        have := circleAvg_scale_bound hf h0 i (by omega)
+        have := circleAvg_scale_bound hf i (by omega)
         unfold chi414
         rw [div_mul_cancel₀ _ hLi.ne']
         exact this
@@ -394,7 +393,7 @@ theorem lemma_4_14_radii {n : ℕ} {z : ℂ} {f : DistC} (hf : f ∈ En p μ c7 
           have := jIdx_le_of_epsJ_le (r := r) (m := n - 1) (by
             rw [Nat.sub_add_cancel hn]; exact hr.1)
           omega
-        have := circleAvg_scale_bound hf h0 i (by omega)
+        have := circleAvg_scale_bound hf i (by omega)
         unfold chi414
         rw [div_mul_cancel₀ _ hLi.ne']
         exact this
@@ -445,23 +444,22 @@ and `χ̃_K : (0,∞) → (0,∞)` (depending on `K, A, α`) with `χ(j) → 0`,
 theorem lemma_4_14 (A α : ℝ) (hA : 0 < A) :
     ∃ χ : ℕ → ℝ, (∀ j, 0 < χ j) ∧ Tendsto χ atTop (𝓝 0) ∧
       (∀ (p : EvPar), p.A = A → p.α = α → ∀ (μ : Measure DistC) (c7 : Set (DistOn (ballO 0 (1 / 3))))
-        (n : ℕ) (z : ℂ) (f : DistC), f ∈ En p μ c7 n z → |circleAvg f (epsJ 0) z| ≤ A →
+        (n : ℕ) (z : ℂ) (f : DistC), f ∈ En p μ c7 n z →
         ∀ j ≤ n, (α - χ j) * Real.log (epsJ j)⁻¹ ≤ circleAvg f (epsJ j) z ∧
           circleAvg f (epsJ j) z ≤ (α + χ j) * Real.log (epsJ j)⁻¹) ∧
       ∀ K : ℝ, 0 ≤ K → ∃ χt : ℝ → ℝ, (∀ r, 0 < χt r) ∧ Tendsto χt (𝓝[>] (0 : ℝ)) (𝓝 0) ∧
         ∀ (p : EvPar), p.A = A → p.α = α → p.K = K → ∀ (μ : Measure DistC)
           (c7 : Set (DistOn (ballO 0 (1 / 3)))) (n : ℕ) (z : ℂ) (f : DistC), f ∈ En p μ c7 n z →
-          |circleAvg f (epsJ 0) z| ≤ A →
           ContinuousOn (fun r => circleAvg f r z) (Icc (epsJ n) (epsJ 0)) →
           ∀ r ∈ Icc (epsJ n) (epsJ 0), (α - χt r) * Real.log r⁻¹ ≤ circleAvg f r z ∧
             circleAvg f r z ≤ (α + χt r) * Real.log r⁻¹ := by
   refine ⟨chi414 A α, chi414_pos hA α, tendsto_chi414 A α, ?_, fun K hK => ?_⟩
-  · intro p hA' hα' μ c7 n z f hf h0 j hj
+  · intro p hA' hα' μ c7 n z f hf j hj
     subst hA'; subst hα'
-    exact lemma_4_14_scales hf h0 j hj
+    exact lemma_4_14_scales hf j hj
   · refine ⟨chiTilde A α K, chiTilde_pos hA hK α, tendsto_chiTilde A α K, ?_⟩
-    intro p hA' hα' hK' μ c7 n z f hf h0 hcont
+    intro p hA' hα' hK' μ c7 n z f hf hcont
     subst hA'; subst hα'; subst hK'
-    exact lemma_4_14_radii hf hA hK h0 hcont
+    exact lemma_4_14_radii hf hA hK hcont
 
 end LQGBallBdyDim

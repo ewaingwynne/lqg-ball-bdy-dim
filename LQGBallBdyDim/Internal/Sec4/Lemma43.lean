@@ -70,7 +70,11 @@ theorem measurableSet_Ez0_traceSigma (μ : Measure DistC) (z : ℂ) :
   have h10 : MeasurableSet[traceSigma z (epsJ 0)] (cond10Zero p μ z) :=
     measurableSet_le measurable_const (stronglyMeasurable_condExp (m := traceSigma z (epsJ 0))).measurable
   unfold Ez0
-  refine (@MeasurableSet.inter _ (traceSigma z (epsJ 0)) _ _ ?_ ?_).inter h10
+  have hA : Measurable[traceSigma z (epsJ 0)] fun f : DistC => circleAvg f (epsJ 0) z :=
+    (measurable_fst.comp measurable_fst).comp hT
+  have h1 : MeasurableSet[traceSigma z (epsJ 0)] (cond1Zero p z) :=
+    measurableSet_le (continuous_abs.measurable.comp hA) measurable_const
+  refine (@MeasurableSet.inter _ (traceSigma z (epsJ 0)) _ _ (@MeasurableSet.inter _ (traceSigma z (epsJ 0)) _ _ h1 ?_) ?_).inter h10
   · rw [e8]
     exact @MeasurableSet.biInter _ _ (traceSigma z (epsJ 0)) _ _ (countable_ratPts.mono inter_subset_left)
       fun u _ => measurableSet_le (continuous_abs.measurable.comp (hb u)) measurable_const
