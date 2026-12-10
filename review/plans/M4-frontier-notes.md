@@ -10,3 +10,8 @@
 - **Lemma 2.4** (`Internal/Sec2/Lemma24.lean`) is stated with `O = B_ρ(0)` and `φ = 1` on `closedBall 0 ρ` (S1-19).
 - **Lemma A.2** (`Infrastructure/GFF/CameronMartin*.lean`) for `φ : TestC` with zero circle average on ∂𝔻.
 - Probabilistic Lemma 2.5/2.4 take `IsGFFPlusCont`; convert with `GM.isGFFPlusCont_of_isWholePlaneGFF`.
+
+## AUTO-11 (Lemma 6.1 / condition 3)
+Condition 3 of `E_{z,j}` in Lean: `Blueprint.internalDiam (D (h ω)) (sphere z (11*ε_j/2)) (annulus z (5*ε_j) (6*ε_j))
+≤ (1/100) * D_h(∂B_{4ε_j}(z), ∂B_{5ε_j}(z))`. Lemma 6.1 in Lean: `0<a<b<r<c`, `δ>0` ⇒ positive probability of
+`internalDiam (D_h) (sphere 0 r) (annulus 0 b c) ≤ δ D_h(∂B_a, ∂B_b)`. No disconnecting paths anywhere.

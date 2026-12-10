@@ -56,6 +56,18 @@ Statement packet `review/approvals/M1-M2.md` (commit e71f637), answered 2026-12-
 - AUTO-10 (2026-12-09, M3): after the slice-A review the combined assemblies `thm:1.1#proof-upper`, `thm:1.2#proof-upper`,
   `thm:1.1#proof-lower`, `thm:1.2#proof-lower` (pure conjunctions) were removed; the roots consume the Euclidean /
   quantum sub-assemblies (departure from the assembly list of `graph/EXTRACTION_SPEC.md` §9; checked by the global review).
+- AUTO-11 (2026-12-09, M4): condition 3 of `E_{z,j}` (paper.txt:L1299) is re-routed from "a path in `A_{5ε_j,6ε_j}(z)`
+  disconnecting its boundaries with `D_h`-length ≤ (1/100) `D_h(∂B_{4ε_j}(z), ∂B_{5ε_j}(z))`" to the internal-diameter form
+  `Blueprint.internalDiam (D_h) (∂B_{11ε_j/2}(z)) (A_{5ε_j,6ε_j}(z)) ≤ (1/100) D_h(∂B_{4ε_j}(z), ∂B_{5ε_j}(z))`.
+  Reason: the printed form needs planar winding/separation topology absent from Mathlib (M2 report) and has a measurability
+  gap (S2-G1c). Every use survives: Lemma 5.15 (∗) — `P` crosses `∂B_{11ε_m/2}(z)` before `τ` and after `σ` (IVT on `|P−z|`),
+  and the two crossing points are joined inside `A_{5ε_m,6ε_m}(z)` by a path of `D_{h+g}`-length ≤ `e^{4ξ}/100 ·
+  D_{h+g}(∂B_{4ε_m},∂B_{5ε_m}) + o(1)` (Weyl scaling of internal metrics); Lemma 6.1 becomes: for `0<a<b<r<c`, `δ>0`, with
+  positive probability `internalDiam (D_h) (∂B_r(0)) (A_{b,c}(0)) ≤ δ D_h(∂B_a(0),∂B_b(0))` (proof as printed with
+  `b<r_1<r<r_2<c`, the bump `≡1` on `A_{r_1,r_2}`, a.s. finiteness from continuity of the internal metric on the compact circle);
+  Lemma 6.8 (scale/translation invariance) and the locality (6.22) are unchanged; (6.35) is by definition. `E_{z,j}` is an
+  internal definition: no frozen statement changes. The source graph nodes `def:E-zj`, `lem:5.15#circle-path`, `lem:6.1*`,
+  `lem:6.8` keep their source text; the Lean proof follows AUTO-11.
 
 ## Source errata
 
