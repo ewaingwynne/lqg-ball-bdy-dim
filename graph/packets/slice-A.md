@@ -189,7 +189,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs ξ, γ in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(γ) = d_γ − 1 (S1-10b); both are expected inside slice D's assembly thm:1.1#proof-lower (reported cross-slice expectation). Source proves 'ess sup ≥', here a measurable event is required (R2).
+NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs xi in the open interval of Thm 1.2 (aux:xi-mem-interval) and the value arithmetic; both are inside slice D's step thm:1.1#proof-lower-euclid (the combined assembly thm:1.1#proof-lower was removed by the orchestrator). Source proves 'ess sup >=', here a measurable event is required (R2).
 
 NODE: thm:1.1.euclid
 KIND: theorem
@@ -279,7 +279,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs ξ, γ in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(γ) = d_γ − 1 (S1-10b); both are expected inside slice D's assembly thm:1.1#proof-lower (reported cross-slice expectation). Source proves 'ess sup ≥', here a measurable event is required (R2).
+NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs gamma in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(gamma) = d_gamma - 1 (S1-10b); both are inside slice D's step thm:1.1#proof-lower-quantum (the combined assembly thm:1.1#proof-lower was removed by the orchestrator). Source proves 'ess sup >=', here a measurable event is required (R2).
 
 NODE: thm:1.1.quantum
 KIND: theorem
@@ -940,7 +940,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (not a source result): the source asserts only that the Thm 1.2 formula is maximised at α = ξ (Euclidean) and α = γ (quantum) and that these maxima are the Thm 1.1 values (L347-L354), implicitly using ξ, γ ∈ I (S1-10, S1-10b). No asm:setting (γ-only). d_γ > 1 is available in the base only conditionally (S1-41); the project external ext:dg-dgamma-gt-two is the intended input. Consumed inside slice D's assembly thm:1.1#proof-lower (not listed as DEPS of the Thm 1.1 roots to avoid a transitive shortcut).
+NOTE: Frozen anchor (not a source result): the source asserts only that the Thm 1.2 formula is maximised at α = ξ (Euclidean) and α = γ (quantum) and that these maxima are the Thm 1.1 values (L347-L354), implicitly using ξ, γ ∈ I (S1-10, S1-10b). No asm:setting (γ-only). d_γ > 1 is available in the base only conditionally (S1-41); the project external ext:dg-dgamma-gt-two is the intended input. Consumed by slice D's steps thm:1.1#proof-lower-euclid and thm:1.1#proof-lower-quantum (not listed as DEPS of the Thm 1.1 roots to avoid a transitive shortcut).
 
 NODE: ext:kpz-thm1.3
 KIND: external
@@ -1485,9 +1485,9 @@ KIND: proof-region
 SOURCE: source/paper.txt#thick-heuristic@L321-L324
 DISPOSITION: EXCLUDED
 REASON: heuristic comparison of T^α and T̂^α (heavy tail, sets differ, similar properties expected); exposition feeding no root (spec section 7 lists L321-L324)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 
 ## Report

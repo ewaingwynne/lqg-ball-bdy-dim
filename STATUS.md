@@ -1,6 +1,7 @@
 # STATUS
 
-Phase: M3 (dependency graph), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`.
+Phase: M4 (proofs), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`. Dependency graph
+`DEPGRAPH.md` (428 nodes, 498 coverage items, all REVIEWED; all linter gates pass): tag `depgraph-v1`.
 
 DRAFT_ANCHORS: 26 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
 UNREGISTERED_SORRIES: 0

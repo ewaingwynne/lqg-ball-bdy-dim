@@ -2343,7 +2343,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#dim-conclusion
+DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#dim-conclusion, thm:1.2#proof-lower-alpha-range
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#prop-5.19@L2926-L2934 | h, D, B_s of the standing setting
@@ -2362,6 +2362,7 @@ EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3064-L3070 | Prok
 EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3066-L3071 | Portmanteau: I_Delta(nu) <= liminf < infinity
 EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3074 | supp nu subset P
 EDGE: prop:5.19#dim-conclusion | source/paper.txt#proof-prop-5.19@L3072-L3075 | closing sentence: with positive probability dim_H P >= Delta and F_C occurs
+EDGE: thm:1.2#proof-lower-alpha-range | source/paper.txt#prop-5.19@L2926-L2934 | hypothesis alpha in I implies alpha in (-2,2) and alpha < Q, i.e. xi(Q-alpha) > 0, which Prop 5.1 and Lemma 5.18 require
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -2737,13 +2738,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:5.19, lem:5.18, def:F-C, asm:setting
+DEPS: prop:5.19, lem:5.18, def:F-C, asm:setting, thm:1.2#proof-lower-alpha-range
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.19 | source/paper.txt#proof-prop-5.20@L3080-L3084 | Prop 5.19 with C = s
 EDGE: lem:5.18 | source/paper.txt#proof-prop-5.20@L3080-L3084 | P subset partial B_s cap T^alpha cap T-hat^alpha, so dim^0_H of the latter is at least dim_H P
 EDGE: def:F-C | source/paper.txt#proof-prop-5.20@L3084-L3086 | F_s: D_h(partial B_{5/6}, partial B_{7/8}) >= s
 EDGE: asm:setting | source/paper.txt#proof-prop-5.20@L3084-L3086 | D_h length metric: a path from 0 to partial B_{7/8}(0) crosses the annulus A_{5/6,7/8}(0)
+EDGE: thm:1.2#proof-lower-alpha-range | source/paper.txt#proof-prop-5.20@L3080-L3084 | alpha in I implies alpha < 2 < Q, i.e. xi(Q-alpha) > 0, the premise of Lemma 5.18 and Prop 5.19 (taken tacitly in the source)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -2906,7 +2908,7 @@ CONTRACT_ID: D.thm.1.2.proof-lower-quantum
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: s > 0; alpha in I; [GP19b, Prop 2.5]: a.s. for every Borel X subset C simultaneously dim^gamma_H(X cap T^alpha_h) >= dim^0_H(X cap T^alpha_h)/(xi(Q-alpha)), for alpha in [-2,2]
 SOURCE_QUANTIFIERS: s, alpha, Delta; omega (X depends on omega)
-SOURCE_CONCLUSION: ess sup dim^gamma_H(partial B_s cap T-hat^alpha) >= (2 - alpha^2/2)/(xi(Q-alpha)) - 1: apply the proposition with X = partial B_s cap T-hat^alpha; X cap T^alpha = partial B_s cap T^alpha cap T-hat^alpha, so dim^gamma_H(partial B_s cap T-hat^alpha) >= dim^gamma_H(partial B_s cap T^alpha cap T-hat^alpha) >= Delta/(xi(Q-alpha)) on the event of the Euclidean lower bound, for each Delta < 2 - xi(Q-alpha) - alpha^2/2; in the R2 form: a measurable event of positive probability on which dim^gamma_H >= Delta'
+SOURCE_CONCLUSION: on the measurable event E of positive probability of thm:1.2#proof-lower-event, apply [GP19b, Prop 2.5] pathwise with X = partial B_s cap T-hat^alpha (X cap T^alpha = partial B_s cap T^alpha cap T-hat^alpha): (i) dim^gamma_H(partial B_s cap T^alpha cap T-hat^alpha) >= dim^0_H(partial B_s cap T^alpha cap T-hat^alpha)/(xi(Q-alpha)) >= Delta/(xi(Q-alpha)) for each Delta < 2 - xi(Q-alpha) - alpha^2/2, the both-set bound; (ii) dim^gamma_H(partial B_s cap T-hat^alpha) >= the same quantity by inclusion (the metric-set bound, aux:thick-mono). Value: ess sup dim^gamma_H >= (2 - alpha^2/2)/(xi(Q-alpha)) - 1; in the R2 form, a measurable event of positive probability on which dim^gamma_H >= Delta'
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -3219,9 +3221,9 @@ EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3072-L3075 | I
 EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3075 | nu is supported on P
 EDGE: prop:5.19#limsup-event | source/paper.txt#proof-prop-5.19@L3072-L3075 | Gamma has positive probability and F_C occurs on it
 EDGE: def:perfect-pts | source/paper.txt#proof-prop-5.19@L3072-L3075 | the set P whose dimension is bounded
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3247,9 +3249,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-bar-nm | source/paper.txt#eq-5.41@L2810-L2817 | definition of Ebar^{n,m} by a shift f
 EDGE: def:E-n | source/paper.txt#eq-5.41@L2810-L2817 | E^n(z) is contained in E^{m'}(z) for m' <= n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -

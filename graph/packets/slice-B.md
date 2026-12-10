@@ -862,7 +862,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Uses Lemma 2.3 at shifted parameters alpha +- zeta/xi. SOURCE_GAP: the printed 'Lemma 2.3 (applied with alpha +- zeta/xi in place of alpha)' needs the upper tail at alpha+zeta/xi, which is outside Lemma 2.3's range [0,2] when alpha > 2-zeta/xi, while the lower tail (alpha - zeta/xi < 0) is available only for alpha < zeta/xi. For alpha in (2-zeta/xi, 2] neither tail of Lemma 2.3 is available as stated (the lemma is not stated for alpha>2). The source and S1 do not address this (S1-38 treats a different case). The shift (alpha +- zeta/xi)^2 - alpha^2 is O(zeta) uniformly in alpha in [-2,2] (S1-34). Event G is in sigma(h) (measurable via rational points).
+NOTE: Uses Lemma 2.3 at shifted parameters alpha -+ zeta/xi, by cases on the sign of alpha. If alpha >= zeta/xi, G is contained in the upper-tail event {S_eps >= e^{-xi} eps^{xi(Q-alpha')}} with alpha' = alpha - zeta/xi in [0,2] ((2.3); e^{-xi} is absorbed in o_eps(1)). If alpha <= -zeta/xi, G is contained in the lower-tail event of (2.4) with alpha'' = alpha + zeta/xi < 0. If abs(alpha) < zeta/xi, the trivial bound P <= 1 is used and alpha^2/2 < zeta^2/(2 xi^2) is absorbed into o_zeta(1) (which may be negative). In every case the exponent is at least alpha^2/2 - 2 zeta/xi - zeta^2/(2 xi^2), so one rate r_zeta(zeta) = -(2 zeta/xi + zeta^2/(2 xi^2)) serves all alpha in [-2,2]. SOURCE_GAP: S1-31/S1-38 (the case split is not written in the source). The earlier remark that Lemma 2.3 is needed above alpha = 2 was mistaken: only the upper tail at alpha - zeta/xi <= 2 is used. Event G is in sigma(h) (measurable via rational points).
 
 NODE: lem:2.6#conditional-density
 KIND: step
@@ -1336,11 +1336,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.7, thm:1.1#proof-upper-cover-Z
+DEPS: prop:2.7#bound-2.24, thm:1.1#proof-upper-cover-Z
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:2.7 | source/paper.txt#proof-thm-1.1-upper@L862-L867 | (2.24) summed over the O(eps^{-2}) points of Z^eps
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-1.1-upper@L861-L867 | the covering set and its cardinality
+EDGE: prop:2.7#bound-2.24 | source/paper.txt#proof-thm-1.1-upper@L862-L867 | (2.24) summed over the O(eps^{-2}) points of Z^eps (only the hitting-probability half of Prop 2.7; the moment bound (2.25) is quantum-only)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2339,7 +2339,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-34 (Q): the source's hypothesis lets the rate of o_zeta(1) depend on alpha, but the grid points alpha_j(zeta) move with zeta, so r_{alpha_j(zeta)}(zeta) need not tend to 0. R7: (2.44) is anchored with the o_zeta rate uniform in alpha (stronger hypothesis). The source writes no argument for (2.44) beyond 'follow exactly the same argument as in Section 2.2' (Prop 2.7 grid).
+NOTE: SOURCE_GAP: S1-34 (Q): the source's hypothesis lets the rate of o_zeta(1) depend on alpha, but the grid points alpha_j(zeta) move with zeta, so r_{alpha_j(zeta)}(zeta) need not tend to 0. R7: (2.44) is anchored with the o_zeta rate uniform in alpha (stronger hypothesis). The same uniformity is needed for (2.45) at the grid points: Prop 2.10 is re-run with the uniform hypothesis (1), all other o_zeta(1) in Lemmas 2.4/2.6 depending only on gamma (not recorded in prop:2.10, whose node states the alpha-dependent rate of (2.45)); the same holds in thm:2.9#quantum-moment-F. The source writes no argument for (2.44) beyond 'follow exactly the same argument as in Section 2.2' (Prop 2.7 grid).
 
 NODE: thm:2.9#sup-grid-quantum
 KIND: step
@@ -2382,7 +2382,7 @@ CONTRACT_ID: B.thm.2.9.proof
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none
 SOURCE_QUANTIFIERS: s>0, F, q as in Thm 2.9
-SOURCE_CONCLUSION: common part of (2.43) and (2.44): Prop 2.10, reductions, Step-2 containment, and Lemma 2.8
+SOURCE_CONCLUSION: common part of (2.43) and (2.44): the one-point bound (2.45) of Prop 2.10, the reductions to Y_s^{(k)} and V, and the cover points Z^eps in V intersect Q^2; the T-hat^alpha-specific containment (thm:2.9#step2-rational), Lemma 2.8 and the grid steps enter through thm:2.9#fixed-alpha-euclid/-quantum (2.43) and thm:2.9#sup-grid-euclid/-quantum (2.44)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -2497,7 +2497,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-38 (P): not a source statement; Thm 2.9's package must be non-vacuous (CLAUDE.md rule 3). Argument per the audit: apply Lemma 2.3 at alpha -+ zeta/xi; (alpha +- zeta/xi)^2-alpha^2 is O(zeta) uniformly in alpha, hence an alpha-uniform r_zeta. Gap inherited from lem:2.6#G-bound (see its NOTE): Lemma 2.3 is stated for alpha in [0,2] (upper tail) and alpha<0 (lower tail), so for alpha in (2-zeta/xi, 2] neither tail applies as stated; the audit's 'trivial bound' case is a different one. For eps beyond the small range the rate r_eps is free (it only has to tend to 0 at 0). Prop 2.2 itself is not the right input (it carries the long-range factor); the short-range estimate (2.16) of Lemma 2.6 is.
+NOTE: SOURCE_GAP: S1-38 (P): not a source statement; Thm 2.9's package must be non-vacuous (CLAUDE.md rule 3). Argument per the audit: apply Lemma 2.3 at alpha -+ zeta/xi by the three cases of lem:2.6#G-bound (upper tail at alpha - zeta/xi in [0,2] if alpha >= zeta/xi, lower tail at alpha + zeta/xi < 0 if alpha <= -zeta/xi, trivial bound if abs(alpha) < zeta/xi); the exponent shift is O(zeta) uniformly in alpha, giving one alpha-uniform r_zeta (negative values allowed). There is no range problem near alpha = 2 (only the upper tail at alpha - zeta/xi <= 2 is used). For eps beyond the small range the rate r_eps is free (it only has to tend to 0 at 0). Prop 2.2 itself is not the right input (it carries the long-range factor); the short-range estimate (2.16) of Lemma 2.6 is.
 
 NODE: aux:thm2.9-nonvacuity#h2-trivial
 KIND: step
@@ -2704,9 +2704,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.8#X-alpha-delta | source/paper.txt#proof-lem-2.8@L933-L937 | the set whose cover is re-centred
 EDGE: ext:standard-hausdorff-covering | source/paper.txt#proof-lem-2.8@L933-L937 | Euclidean Hausdorff dimension via covers by balls of small radius
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2734,9 +2734,9 @@ EDGE: prop:2.2#rn-density | source/paper.txt#proof-prop-2.10@L1089-L1092 | the d
 EDGE: prop:2.10#long-range | source/paper.txt#proof-prop-2.10@L1089-L1092 | the bound for the h+X phi version of E intersect F replaces Lemma 2.6
 EDGE: prop:2.10#F-invariance | source/paper.txt#proof-prop-2.10@L1092-L1095 | F^eps(z) occurs for h iff for h+X phi, so the indicator is the same under both fields
 EDGE: asm:setting | source/paper.txt#proof-prop-2.10@L1089-L1092 | (h,phi)_nabla is centred Gaussian with variance (phi,phi)_nabla
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2764,9 +2764,9 @@ EDGE: prop:2.7#discretize | source/paper.txt#proof-thm-2.9@L1096-L1099 | grid of
 EDGE: thm:2.9#reductions | source/paper.txt#proof-thm-2.9@L1096-L1099 | the sets Y_s^(k) and rational scales
 EDGE: def:genBdySet | source/paper.txt#proof-thm-2.9@L1096-L1099 | F^r(w) holds for rational r<1/k and rational w in B_r(y)
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-2.9@L1096-L1099 | centres z in Z^eps subset V intersect Q^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2795,9 +2795,9 @@ EDGE: thm:2.9#grid-containment | source/paper.txt#proof-thm-2.9@L1096-L1099 | co
 EDGE: prop:2.7#discretize | source/paper.txt#proof-thm-2.9@L1096-L1099 | the grid and the bound of S_eps(z) on E_{alpha_j}^eps(z)
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-2.9@L1096-L1099 | #Z^eps <= O(eps^-2)
 EDGE: asm:setting | source/paper.txt#proof-thm-2.9@L1096-L1099 | xi, Q, d_gamma of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3540,9 +3540,9 @@ KIND: proof-region
 SOURCE: source/paper.txt#lem-2.3-use@L614-L616
 DISPOSITION: NODE lem:2.3, aux:thm2.9-nonvacuity#h1-from-lem2.3, lem:2.6#G-bound
 REASON: consequence of Lemma 2.3 for the short-range event, used for non-vacuity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 
 ## Report

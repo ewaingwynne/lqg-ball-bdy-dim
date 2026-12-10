@@ -3158,99 +3158,99 @@ KIND: proof-region
 SOURCE: source/paper.txt#proof-4.3@L1447-L1456
 DISPOSITION: NODE lem:4.3#inspection, lem:4.3#cond7, lem:4.3#circle-in-annulus
 REASON: proof paragraph of Lemma 4.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1462
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.4@L1462-L1470
 DISPOSITION: NODE lem:4.4#markov-strip, lem:4.4#rn-strip, lem:4.4#limit-eps
 REASON: proof paragraph of Lemma 4.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1514
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.5@L1514-L1520
 DISPOSITION: NODE lem:4.5#decomp
 REASON: proof paragraph of Lemma 4.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1557
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.6@L1557-L1572
 DISPOSITION: NODE lem:4.6#diam-locality
 REASON: proof paragraph of Lemma 4.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1722
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.11@L1722-L1816
 DISPOSITION: NODE lem:4.11#sigma-eq, lem:4.11#markov-harmonic, lem:4.11#rn-bound, lem:4.11#cond-comparison, lem:4.11#upper, lem:4.11#H-cond, lem:4.11#H-union, lem:4.11#lower
 REASON: proof of Lemma 4.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1830
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.12@L1830-L1846
 DISPOSITION: NODE lem:4.12#inclusions, lem:4.12#ratio
 REASON: proof of Lemma 4.12
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1847
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.9@L1847-L1877
 DISPOSITION: NODE lem:4.9#cond1-prob, lem:4.9#cond1-indep, lem:4.9#upper, lem:4.9#iterate-split, lem:4.9#zeta-bound, lem:4.9#lower-zeta, lem:4.9#zeta-limit
 REASON: proof of Lemma 4.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1890
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.13@L1890-L1996
 DISPOSITION: NODE lem:4.13#geometry, lem:4.13#msrble, lem:4.13#cond-indep, lem:4.13#apply-4.11, lem:4.13#combine
 REASON: proof of Lemma 4.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1997
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.10@L1997-L2034
 DISPOSITION: NODE lem:4.10#small-n, lem:4.10#chain, lem:4.10#ratios, lem:4.10#exponent
 REASON: proof of Lemma 4.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L2053
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.14@L2053-L2100
 DISPOSITION: NODE lem:4.14#chi-sum, lem:4.14#cond2-range, lem:4.14#intermediate-annuli, lem:4.14#combine-sup
 REASON: proof of Lemma 4.14
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L2116
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.15@L2116-L2192
 DISPOSITION: NODE lem:4.15#lower, lem:4.15#decomp, lem:4.15#sum-main, lem:4.15#sum-in, lem:4.15#sum-out, lem:4.15#S_K
 REASON: proof of Lemma 4.15
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 
 ## Report

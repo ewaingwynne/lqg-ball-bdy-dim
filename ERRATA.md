@@ -45,6 +45,18 @@ Statement packet `review/approvals/M1-M2.md` (commit e71f637), answered 2026-12-
 - AUTO-8 (2026-12-09): Prop 5.20's reduction to large s uses h + ξ⁻¹ log(2S/s) (S3: sign error); the
   two-point estimates are stated for m ≥ 5 with 𝒵_n ⊂ B_{ε_6}(z₀) (S3, Lemma 5.13 disjointness).
 
+- AUTO-9 (2026-12-09, M3 global graph review, `graph/reviews/global.review.md` §5): the four questions the global
+  reviewer left open are settled by existing rulings or dependency results. (1) d_γ > 2 (`ext:dg-dgamma-gt-two`) stays a
+  dependency input: it is proved unconditionally in the KPZ dependency (`LQGMetricKPZ.Internal.Cor.two_lt_dGamma`,
+  `Internal/Cor/Params.lean:31`), so no surface hypothesis is needed. (2) The measurable positive-probability event of the
+  `_lower` companions is the approved surface (R2, R5); supplying it is a proof obligation (`thm:1.2#proof-lower-event`).
+  (3) R7's α-uniform rate is a hypothesis of `thm_2_9_full`; using it at the grid points in the re-run of Prop 2.10 is a
+  proof step under that hypothesis, not a new assumption. (4) The literal geodesic route `lem:2.5#route-paper` stays as a
+  `KIND: route` alternative beside the adopted AUTO-5 route (one route suffices; the Lean proof follows AUTO-5).
+- AUTO-10 (2026-12-09, M3): after the slice-A review the combined assemblies `thm:1.1#proof-upper`, `thm:1.2#proof-upper`,
+  `thm:1.1#proof-lower`, `thm:1.2#proof-lower` (pure conjunctions) were removed; the roots consume the Euclidean /
+  quantum sub-assemblies (departure from the assembly list of `graph/EXTRACTION_SPEC.md` §9; checked by the global review).
+
 ## Source errata
 
 Full lists with locators: `review/source-audit/S1.md`–`S4.md` (S1: 42 findings, S2: 39, S3: 26, S4: 32).

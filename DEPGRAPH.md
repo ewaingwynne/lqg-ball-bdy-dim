@@ -204,7 +204,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs ξ, γ in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(γ) = d_γ − 1 (S1-10b); both are expected inside slice D's assembly thm:1.1#proof-lower (reported cross-slice expectation). Source proves 'ess sup ≥', here a measurable event is required (R2).
+NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs xi in the open interval of Thm 1.2 (aux:xi-mem-interval) and the value arithmetic; both are inside slice D's step thm:1.1#proof-lower-euclid (the combined assembly thm:1.1#proof-lower was removed by the orchestrator). Source proves 'ess sup >=', here a measurable event is required (R2).
 
 NODE: thm:1.1.euclid
 KIND: theorem
@@ -294,7 +294,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs ξ, γ in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(γ) = d_γ − 1 (S1-10b); both are expected inside slice D's assembly thm:1.1#proof-lower (reported cross-slice expectation). Source proves 'ess sup ≥', here a measurable event is required (R2).
+NOTE: Frozen anchor, R2 companion: lower half of the ess sup equality, with a measurable event of positive probability. The deduction from Thm 1.2 needs gamma in the open interval of Thm 1.2 (aux:xi-mem-interval) and, for the quantum value, the identity q(gamma) = d_gamma - 1 (S1-10b); both are inside slice D's step thm:1.1#proof-lower-quantum (the combined assembly thm:1.1#proof-lower was removed by the orchestrator). Source proves 'ess sup >=', here a measurable event is required (R2).
 
 NODE: thm:1.1.quantum
 KIND: theorem
@@ -955,7 +955,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (not a source result): the source asserts only that the Thm 1.2 formula is maximised at α = ξ (Euclidean) and α = γ (quantum) and that these maxima are the Thm 1.1 values (L347-L354), implicitly using ξ, γ ∈ I (S1-10, S1-10b). No asm:setting (γ-only). d_γ > 1 is available in the base only conditionally (S1-41); the project external ext:dg-dgamma-gt-two is the intended input. Consumed inside slice D's assembly thm:1.1#proof-lower (not listed as DEPS of the Thm 1.1 roots to avoid a transitive shortcut).
+NOTE: Frozen anchor (not a source result): the source asserts only that the Thm 1.2 formula is maximised at α = ξ (Euclidean) and α = γ (quantum) and that these maxima are the Thm 1.1 values (L347-L354), implicitly using ξ, γ ∈ I (S1-10, S1-10b). No asm:setting (γ-only). d_γ > 1 is available in the base only conditionally (S1-41); the project external ext:dg-dgamma-gt-two is the intended input. Consumed by slice D's steps thm:1.1#proof-lower-euclid and thm:1.1#proof-lower-quantum (not listed as DEPS of the Thm 1.1 roots to avoid a transitive shortcut).
 
 NODE: ext:kpz-thm1.3
 KIND: external
@@ -1919,7 +1919,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Uses Lemma 2.3 at shifted parameters alpha +- zeta/xi. SOURCE_GAP: the printed 'Lemma 2.3 (applied with alpha +- zeta/xi in place of alpha)' needs the upper tail at alpha+zeta/xi, which is outside Lemma 2.3's range [0,2] when alpha > 2-zeta/xi, while the lower tail (alpha - zeta/xi < 0) is available only for alpha < zeta/xi. For alpha in (2-zeta/xi, 2] neither tail of Lemma 2.3 is available as stated (the lemma is not stated for alpha>2). The source and S1 do not address this (S1-38 treats a different case). The shift (alpha +- zeta/xi)^2 - alpha^2 is O(zeta) uniformly in alpha in [-2,2] (S1-34). Event G is in sigma(h) (measurable via rational points).
+NOTE: Uses Lemma 2.3 at shifted parameters alpha -+ zeta/xi, by cases on the sign of alpha. If alpha >= zeta/xi, G is contained in the upper-tail event {S_eps >= e^{-xi} eps^{xi(Q-alpha')}} with alpha' = alpha - zeta/xi in [0,2] ((2.3); e^{-xi} is absorbed in o_eps(1)). If alpha <= -zeta/xi, G is contained in the lower-tail event of (2.4) with alpha'' = alpha + zeta/xi < 0. If abs(alpha) < zeta/xi, the trivial bound P <= 1 is used and alpha^2/2 < zeta^2/(2 xi^2) is absorbed into o_zeta(1) (which may be negative). In every case the exponent is at least alpha^2/2 - 2 zeta/xi - zeta^2/(2 xi^2), so one rate r_zeta(zeta) = -(2 zeta/xi + zeta^2/(2 xi^2)) serves all alpha in [-2,2]. SOURCE_GAP: S1-31/S1-38 (the case split is not written in the source). The earlier remark that Lemma 2.3 is needed above alpha = 2 was mistaken: only the upper tail at alpha - zeta/xi <= 2 is used. Event G is in sigma(h) (measurable via rational points).
 
 NODE: lem:2.6#conditional-density
 KIND: step
@@ -2393,11 +2393,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.7, thm:1.1#proof-upper-cover-Z
+DEPS: prop:2.7#bound-2.24, thm:1.1#proof-upper-cover-Z
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:2.7 | source/paper.txt#proof-thm-1.1-upper@L862-L867 | (2.24) summed over the O(eps^{-2}) points of Z^eps
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-1.1-upper@L861-L867 | the covering set and its cardinality
+EDGE: prop:2.7#bound-2.24 | source/paper.txt#proof-thm-1.1-upper@L862-L867 | (2.24) summed over the O(eps^{-2}) points of Z^eps (only the hitting-probability half of Prop 2.7; the moment bound (2.25) is quantum-only)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -3396,7 +3396,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-34 (Q): the source's hypothesis lets the rate of o_zeta(1) depend on alpha, but the grid points alpha_j(zeta) move with zeta, so r_{alpha_j(zeta)}(zeta) need not tend to 0. R7: (2.44) is anchored with the o_zeta rate uniform in alpha (stronger hypothesis). The source writes no argument for (2.44) beyond 'follow exactly the same argument as in Section 2.2' (Prop 2.7 grid).
+NOTE: SOURCE_GAP: S1-34 (Q): the source's hypothesis lets the rate of o_zeta(1) depend on alpha, but the grid points alpha_j(zeta) move with zeta, so r_{alpha_j(zeta)}(zeta) need not tend to 0. R7: (2.44) is anchored with the o_zeta rate uniform in alpha (stronger hypothesis). The same uniformity is needed for (2.45) at the grid points: Prop 2.10 is re-run with the uniform hypothesis (1), all other o_zeta(1) in Lemmas 2.4/2.6 depending only on gamma (not recorded in prop:2.10, whose node states the alpha-dependent rate of (2.45)); the same holds in thm:2.9#quantum-moment-F. The source writes no argument for (2.44) beyond 'follow exactly the same argument as in Section 2.2' (Prop 2.7 grid).
 
 NODE: thm:2.9#sup-grid-quantum
 KIND: step
@@ -3439,7 +3439,7 @@ CONTRACT_ID: B.thm.2.9.proof
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none
 SOURCE_QUANTIFIERS: s>0, F, q as in Thm 2.9
-SOURCE_CONCLUSION: common part of (2.43) and (2.44): Prop 2.10, reductions, Step-2 containment, and Lemma 2.8
+SOURCE_CONCLUSION: common part of (2.43) and (2.44): the one-point bound (2.45) of Prop 2.10, the reductions to Y_s^{(k)} and V, and the cover points Z^eps in V intersect Q^2; the T-hat^alpha-specific containment (thm:2.9#step2-rational), Lemma 2.8 and the grid steps enter through thm:2.9#fixed-alpha-euclid/-quantum (2.43) and thm:2.9#sup-grid-euclid/-quantum (2.44)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -3554,7 +3554,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-38 (P): not a source statement; Thm 2.9's package must be non-vacuous (CLAUDE.md rule 3). Argument per the audit: apply Lemma 2.3 at alpha -+ zeta/xi; (alpha +- zeta/xi)^2-alpha^2 is O(zeta) uniformly in alpha, hence an alpha-uniform r_zeta. Gap inherited from lem:2.6#G-bound (see its NOTE): Lemma 2.3 is stated for alpha in [0,2] (upper tail) and alpha<0 (lower tail), so for alpha in (2-zeta/xi, 2] neither tail applies as stated; the audit's 'trivial bound' case is a different one. For eps beyond the small range the rate r_eps is free (it only has to tend to 0 at 0). Prop 2.2 itself is not the right input (it carries the long-range factor); the short-range estimate (2.16) of Lemma 2.6 is.
+NOTE: SOURCE_GAP: S1-38 (P): not a source statement; Thm 2.9's package must be non-vacuous (CLAUDE.md rule 3). Argument per the audit: apply Lemma 2.3 at alpha -+ zeta/xi by the three cases of lem:2.6#G-bound (upper tail at alpha - zeta/xi in [0,2] if alpha >= zeta/xi, lower tail at alpha + zeta/xi < 0 if alpha <= -zeta/xi, trivial bound if abs(alpha) < zeta/xi); the exponent shift is O(zeta) uniformly in alpha, giving one alpha-uniform r_zeta (negative values allowed). There is no range problem near alpha = 2 (only the upper tail at alpha - zeta/xi <= 2 is used). For eps beyond the small range the rate r_eps is free (it only has to tend to 0 at 0). Prop 2.2 itself is not the right input (it carries the long-range factor); the short-range estimate (2.16) of Lemma 2.6 is.
 
 NODE: aux:thm2.9-nonvacuity#h2-trivial
 KIND: step
@@ -3761,9 +3761,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.8#X-alpha-delta | source/paper.txt#proof-lem-2.8@L933-L937 | the set whose cover is re-centred
 EDGE: ext:standard-hausdorff-covering | source/paper.txt#proof-lem-2.8@L933-L937 | Euclidean Hausdorff dimension via covers by balls of small radius
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3791,9 +3791,9 @@ EDGE: prop:2.2#rn-density | source/paper.txt#proof-prop-2.10@L1089-L1092 | the d
 EDGE: prop:2.10#long-range | source/paper.txt#proof-prop-2.10@L1089-L1092 | the bound for the h+X phi version of E intersect F replaces Lemma 2.6
 EDGE: prop:2.10#F-invariance | source/paper.txt#proof-prop-2.10@L1092-L1095 | F^eps(z) occurs for h iff for h+X phi, so the indicator is the same under both fields
 EDGE: asm:setting | source/paper.txt#proof-prop-2.10@L1089-L1092 | (h,phi)_nabla is centred Gaussian with variance (phi,phi)_nabla
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3821,9 +3821,9 @@ EDGE: prop:2.7#discretize | source/paper.txt#proof-thm-2.9@L1096-L1099 | grid of
 EDGE: thm:2.9#reductions | source/paper.txt#proof-thm-2.9@L1096-L1099 | the sets Y_s^(k) and rational scales
 EDGE: def:genBdySet | source/paper.txt#proof-thm-2.9@L1096-L1099 | F^r(w) holds for rational r<1/k and rational w in B_r(y)
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-2.9@L1096-L1099 | centres z in Z^eps subset V intersect Q^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3852,9 +3852,9 @@ EDGE: thm:2.9#grid-containment | source/paper.txt#proof-thm-2.9@L1096-L1099 | co
 EDGE: prop:2.7#discretize | source/paper.txt#proof-thm-2.9@L1096-L1099 | the grid and the bound of S_eps(z) on E_{alpha_j}^eps(z)
 EDGE: thm:1.1#proof-upper-cover-Z | source/paper.txt#proof-thm-2.9@L1096-L1099 | #Z^eps <= O(eps^-2)
 EDGE: asm:setting | source/paper.txt#proof-thm-2.9@L1096-L1099 | xi, Q, d_gamma of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -8484,7 +8484,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#dim-conclusion
+DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#dim-conclusion, thm:1.2#proof-lower-alpha-range
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#prop-5.19@L2926-L2934 | h, D, B_s of the standing setting
@@ -8503,6 +8503,7 @@ EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3064-L3070 | Prok
 EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3066-L3071 | Portmanteau: I_Delta(nu) <= liminf < infinity
 EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3074 | supp nu subset P
 EDGE: prop:5.19#dim-conclusion | source/paper.txt#proof-prop-5.19@L3072-L3075 | closing sentence: with positive probability dim_H P >= Delta and F_C occurs
+EDGE: thm:1.2#proof-lower-alpha-range | source/paper.txt#prop-5.19@L2926-L2934 | hypothesis alpha in I implies alpha in (-2,2) and alpha < Q, i.e. xi(Q-alpha) > 0, which Prop 5.1 and Lemma 5.18 require
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -8878,13 +8879,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:5.19, lem:5.18, def:F-C, asm:setting
+DEPS: prop:5.19, lem:5.18, def:F-C, asm:setting, thm:1.2#proof-lower-alpha-range
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.19 | source/paper.txt#proof-prop-5.20@L3080-L3084 | Prop 5.19 with C = s
 EDGE: lem:5.18 | source/paper.txt#proof-prop-5.20@L3080-L3084 | P subset partial B_s cap T^alpha cap T-hat^alpha, so dim^0_H of the latter is at least dim_H P
 EDGE: def:F-C | source/paper.txt#proof-prop-5.20@L3084-L3086 | F_s: D_h(partial B_{5/6}, partial B_{7/8}) >= s
 EDGE: asm:setting | source/paper.txt#proof-prop-5.20@L3084-L3086 | D_h length metric: a path from 0 to partial B_{7/8}(0) crosses the annulus A_{5/6,7/8}(0)
+EDGE: thm:1.2#proof-lower-alpha-range | source/paper.txt#proof-prop-5.20@L3080-L3084 | alpha in I implies alpha < 2 < Q, i.e. xi(Q-alpha) > 0, the premise of Lemma 5.18 and Prop 5.19 (taken tacitly in the source)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -9047,7 +9049,7 @@ CONTRACT_ID: D.thm.1.2.proof-lower-quantum
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: s > 0; alpha in I; [GP19b, Prop 2.5]: a.s. for every Borel X subset C simultaneously dim^gamma_H(X cap T^alpha_h) >= dim^0_H(X cap T^alpha_h)/(xi(Q-alpha)), for alpha in [-2,2]
 SOURCE_QUANTIFIERS: s, alpha, Delta; omega (X depends on omega)
-SOURCE_CONCLUSION: ess sup dim^gamma_H(partial B_s cap T-hat^alpha) >= (2 - alpha^2/2)/(xi(Q-alpha)) - 1: apply the proposition with X = partial B_s cap T-hat^alpha; X cap T^alpha = partial B_s cap T^alpha cap T-hat^alpha, so dim^gamma_H(partial B_s cap T-hat^alpha) >= dim^gamma_H(partial B_s cap T^alpha cap T-hat^alpha) >= Delta/(xi(Q-alpha)) on the event of the Euclidean lower bound, for each Delta < 2 - xi(Q-alpha) - alpha^2/2; in the R2 form: a measurable event of positive probability on which dim^gamma_H >= Delta'
+SOURCE_CONCLUSION: on the measurable event E of positive probability of thm:1.2#proof-lower-event, apply [GP19b, Prop 2.5] pathwise with X = partial B_s cap T-hat^alpha (X cap T^alpha = partial B_s cap T^alpha cap T-hat^alpha): (i) dim^gamma_H(partial B_s cap T^alpha cap T-hat^alpha) >= dim^0_H(partial B_s cap T^alpha cap T-hat^alpha)/(xi(Q-alpha)) >= Delta/(xi(Q-alpha)) for each Delta < 2 - xi(Q-alpha) - alpha^2/2, the both-set bound; (ii) dim^gamma_H(partial B_s cap T-hat^alpha) >= the same quantity by inclusion (the metric-set bound, aux:thick-mono). Value: ess sup dim^gamma_H >= (2 - alpha^2/2)/(xi(Q-alpha)) - 1; in the R2 form, a measurable event of positive probability on which dim^gamma_H >= Delta'
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -9360,9 +9362,9 @@ EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3072-L3075 | I
 EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3075 | nu is supported on P
 EDGE: prop:5.19#limsup-event | source/paper.txt#proof-prop-5.19@L3072-L3075 | Gamma has positive probability and F_C occurs on it
 EDGE: def:perfect-pts | source/paper.txt#proof-prop-5.19@L3072-L3075 | the set P whose dimension is bounded
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -9388,9 +9390,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-bar-nm | source/paper.txt#eq-5.41@L2810-L2817 | definition of Ebar^{n,m} by a shift f
 EDGE: def:E-n | source/paper.txt#eq-5.41@L2810-L2817 | E^n(z) is contained in E^{m'}(z) for m' <= n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12376,9 +12378,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12394,13 +12396,13 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * Total nodes: **428**
 * Frozen anchors: **31**
 * Versioned statement contracts: **428**
-* Total edges: **1239**
+* Total edges: **1241**
 * Root-closure nodes: **428**
 * Dependency leaves in root closure: **43**
 * Assumption boundary leaves: **1**
 * External boundary leaves: **24**
 * Alternative routes: **4**
-* Topology review queue: **7**
+* Topology review queue: **0**
 * Explicit source gaps: **98**
 * Coverage items: **498**; excluded: **81**
 
@@ -12435,17 +12437,11 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Topology review queue
 
-* `app:A#gff-def` [PROPOSED] — The zero-boundary and whole-plane Gaussian free field: Hilbert space H(U), Dirichlet product (A.1), formal sum (A.2)
-* `lem:2.8#recentre` [PROPOSED] — Re-centring of Euclidean covers on X^alpha(delta) with radii at most delta
-* `lem:5.14#hyp-monotone` [PROPOSED] — Index monotonicity of the hypothesis event of Lemma 5.14 and 5.15
-* `prop:2.10#rn-transfer` [PROPOSED] — Radon-Nikodym transfer from h+X phi to h for the event E intersect F
-* `prop:5.19#dim-conclusion` [PROPOSED] — Frostman closure: on Gamma, nu is a nontrivial finite measure on P of finite Delta-energy, so dim_H P >= Delta and F_C holds
-* `thm:2.9#grid-containment` [PROPOSED] — Grid containment for Y_s^(k): on H^eps a ball meeting Y_s^(k) gives E_{alpha_j}^eps(z) intersect F^eps(z)
-* `thm:2.9#quantum-moment-F` [PROPOSED] — Moment sum over the grid with F and q (analogue of (2.27) and (2.30)) and the choice of p
+* _(none)_
 
 ### Dependency leaves in root closure
 
-* `app:A#gff-def` [PROPOSED] — The zero-boundary and whole-plane Gaussian free field: Hilbert space H(U), Dirichlet product (A.1), formal sum (A.2)
+* `app:A#gff-def` [REVIEWED] — The zero-boundary and whole-plane Gaussian free field: Hilbert space H(U), Dirichlet product (A.1), formal sum (A.2)
 * `asm:setting` [REVIEWED] — Standing setting of the paper: gamma-LQG metric D_h, normalized whole-plane GFF h
 * `aux:thick-mono` [REVIEWED] — Monotonicity of dimension: T^alpha ∩ T-hat^alpha is inside T-hat^alpha
 * `aux:thm2.9-nonvacuity#h2-trivial` [REVIEWED] — Hypothesis (2) for F=univ is trivial
@@ -12553,7 +12549,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `lem:2.5#paper-geodesic` [REVIEWED] — Existence of a D_{h+y phi}-geodesic from K1 to K2
 * `lem:2.5#paper-length-comparison` [REVIEWED] — Weyl length identities for the pieces of P_y
 * `lem:2.6#G-bound` [REVIEWED] — Event G_alpha^eps(z), inclusion by Weyl scaling, and (2.16)
-* `lem:2.8#recentre` [PROPOSED] — Re-centring of Euclidean covers on X^alpha(delta) with radii at most delta
+* `lem:2.8#recentre` [REVIEWED] — Re-centring of Euclidean covers on X^alpha(delta) with radii at most delta
 * `lem:4.10#small-n` [REVIEWED] — Degenerate case n < m+5: follows from the one-point estimate
 * `lem:4.11#H-cond` [REVIEWED] — (4.18)-(4.20): conditional probability of H^out_{z,m} and H^in_{z,m} given the field outside A_{ε_m/3,ε_m}(z)
 * `lem:4.11#cond-comparison` [REVIEWED] — (4.17): P[𝓔_{m+2}^n ∩ E_{z,m+1} | outside] 1_{E_{z,m}} ≍ P[𝓔_{m+2}^n ∩ E_{z,m+1}] 1_{E_{z,m}}
@@ -12622,8 +12618,8 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `thm:1.2#proof-lower-event` [REVIEWED] — Measurable event of positive probability for the lower bound (R2) on which dim^0_H(partial B_s cap T^alpha cap T-hat^alpha) >= Delta
 * `thm:1.2.empty#large-alpha` [REVIEWED] — T-hat^alpha is empty a.s. for abs(alpha)>2
 * `thm:2.9#alpha-large` [REVIEWED] — alpha outside [-2,2]: T-hat^alpha empty so the bounds hold trivially
-* `thm:2.9#grid-containment` [PROPOSED] — Grid containment for Y_s^(k): on H^eps a ball meeting Y_s^(k) gives E_{alpha_j}^eps(z) intersect F^eps(z)
-* `thm:2.9#quantum-moment-F` [PROPOSED] — Moment sum over the grid with F and q (analogue of (2.27) and (2.30)) and the choice of p
+* `thm:2.9#grid-containment` [REVIEWED] — Grid containment for Y_s^(k): on H^eps a ball meeting Y_s^(k) gives E_{alpha_j}^eps(z) intersect F^eps(z)
+* `thm:2.9#quantum-moment-F` [REVIEWED] — Moment sum over the grid with F and q (analogue of (2.27) and (2.30)) and the choice of p
 * `thm:2.9#reductions` [REVIEWED] — Reductions for Theorem 2.9: V exhaustion, rational construction of Y_s, thickness discretisation
 * `thm:2.9#step2-rational` [REVIEWED] — Step 2 analogue: ball meets Y_s^{(k)} and T-hat^alpha(delta) implies E_alpha^{2 eps}(z) intersect F^{2 eps}(z)
 * `thm:2.9#sup-grid-euclid` [REVIEWED] — Sup over alpha, Euclidean: dim^0_H(Y_s) <= max{0, sup_alpha (2-xi(Q-alpha)-alpha^2/2-q_alpha)} (grid argument)

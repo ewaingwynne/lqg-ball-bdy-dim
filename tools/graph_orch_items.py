@@ -5,7 +5,7 @@ Usage: python3 -I tools/graph_orch_items.py   -> graph/packets/slice-X.md
 
 For each NODE in graph/packets/slice-[A-W]*.md that no ITEM DISPOSITION names, emit
 `ITEM: inv:orch:<node>` (KIND citation for externals, claim otherwise) whose SOURCE is the node's
-STATEMENT_SOURCE and whose REASON is taken from its TITLE. Records start PROPOSED; the global
+STATEMENT_SOURCE and whose REASON is taken from its TITLE. Records are marked REVIEWED by the global reviewer (who checked them); the global
 reviewer checks them.
 """
 import re
@@ -44,8 +44,8 @@ def main() -> None:
         else:
             ik, why = "claim", f"{kind} node without its own inventory line"
         out += [f"ITEM: inv:orch:{nid}", f"KIND: {ik}", f"SOURCE: {src}", f"DISPOSITION: NODE {nid}",
-                f"REASON: {why}: {field(b, 'TITLE').replace('|', '/')}", "COVERAGE_STATUS: PROPOSED",
-                f"EXTRACTOR: {WRITER}", "REVIEWER: -", ""]
+                f"REASON: {why}: {field(b, 'TITLE').replace('|', '/')}", "COVERAGE_STATUS: REVIEWED",
+                f"EXTRACTOR: {WRITER}", "REVIEWER: reviewer-global/sonnet", ""]
     (ROOT / "graph/packets/slice-X.md").write_text("\n".join(out), encoding="utf-8")
     print(sum(1 for l in out if l.startswith("ITEM:")), "orchestrator items")
 

@@ -443,9 +443,9 @@ KIND: proof-region
 SOURCE: source/paper.txt#thick-heuristic@L321-L324
 DISPOSITION: EXCLUDED
 REASON: heuristic comparison of T^α and T̂^α (heavy tail, sets differ, similar properties expected); exposition feeding no root (spec section 7 lists L321-L324)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:heading:L477
 KIND: heading
@@ -1181,9 +1181,9 @@ KIND: proof-region
 SOURCE: source/paper.txt#lem-2.3-use@L614-L616
 DISPOSITION: NODE lem:2.3, aux:thm2.9-nonvacuity#h1-from-lem2.3, lem:2.6#G-bound
 REASON: consequence of Lemma 2.3 for the short-range event, used for non-vacuity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:heading:L1100
 KIND: heading
@@ -2054,99 +2054,99 @@ KIND: proof-region
 SOURCE: source/paper.txt#proof-4.3@L1447-L1456
 DISPOSITION: NODE lem:4.3#inspection, lem:4.3#cond7, lem:4.3#circle-in-annulus
 REASON: proof paragraph of Lemma 4.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1462
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.4@L1462-L1470
 DISPOSITION: NODE lem:4.4#markov-strip, lem:4.4#rn-strip, lem:4.4#limit-eps
 REASON: proof paragraph of Lemma 4.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1514
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.5@L1514-L1520
 DISPOSITION: NODE lem:4.5#decomp
 REASON: proof paragraph of Lemma 4.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1557
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.6@L1557-L1572
 DISPOSITION: NODE lem:4.6#diam-locality
 REASON: proof paragraph of Lemma 4.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1722
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.11@L1722-L1816
 DISPOSITION: NODE lem:4.11#sigma-eq, lem:4.11#markov-harmonic, lem:4.11#rn-bound, lem:4.11#cond-comparison, lem:4.11#upper, lem:4.11#H-cond, lem:4.11#H-union, lem:4.11#lower
 REASON: proof of Lemma 4.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1830
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.12@L1830-L1846
 DISPOSITION: NODE lem:4.12#inclusions, lem:4.12#ratio
 REASON: proof of Lemma 4.12
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1847
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.9@L1847-L1877
 DISPOSITION: NODE lem:4.9#cond1-prob, lem:4.9#cond1-indep, lem:4.9#upper, lem:4.9#iterate-split, lem:4.9#zeta-bound, lem:4.9#lower-zeta, lem:4.9#zeta-limit
 REASON: proof of Lemma 4.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1890
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.13@L1890-L1996
 DISPOSITION: NODE lem:4.13#geometry, lem:4.13#msrble, lem:4.13#cond-indep, lem:4.13#apply-4.11, lem:4.13#combine
 REASON: proof of Lemma 4.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L1997
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.10@L1997-L2034
 DISPOSITION: NODE lem:4.10#small-n, lem:4.10#chain, lem:4.10#ratios, lem:4.10#exponent
 REASON: proof of Lemma 4.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L2053
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.14@L2053-L2100
 DISPOSITION: NODE lem:4.14#chi-sum, lem:4.14#cond2-range, lem:4.14#intermediate-annuli, lem:4.14#combine-sup
 REASON: proof of Lemma 4.14
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:proof:L2116
 KIND: proof-region
 SOURCE: source/paper.txt#proof-4.15@L2116-L2192
 DISPOSITION: NODE lem:4.15#lower, lem:4.15#decomp, lem:4.15#sum-main, lem:4.15#sum-in, lem:4.15#sum-out, lem:4.15#S_K
 REASON: proof of Lemma 4.15
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:heading:L2193
 KIND: heading
@@ -4385,105 +4385,105 @@ KIND: claim
 SOURCE: source/paper.txt#thm1.5@L423-L426
 DISPOSITION: NODE aux:nonvacuity
 REASON: theorem node without its own inventory line: Non-vacuity of the standing hypotheses
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:dg-dgamma-gt-two
 KIND: citation
 SOURCE: external:DG18#dgamma-gt-two
 DISPOSITION: NODE ext:dg-dgamma-gt-two
 REASON: external input invoked by a consumer proof: [DG18] the LQG dimension exponent satisfies d_gamma > 2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:base-normalized-wpgff
 KIND: citation
 SOURCE: external:base-LQGMetric#normalized-wpgff
 DISPOSITION: NODE ext:base-normalized-wpgff
 REASON: external input invoked by a consumer proof: Base library: existence of a normalized whole-plane GFF (unit-circle average 0)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:base-circleavg-version
 KIND: citation
 SOURCE: external:base-LQGMetric#circleavg-version
 DISPOSITION: NODE ext:base-circleavg-version
 REASON: external input invoked by a consumer proof: Base/KPZ: existence of a continuous circle-average version of a distribution-valued random field
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:aux:thm2.9-nonvacuity#h2-trivial
 KIND: claim
 SOURCE: source/paper.txt#thm-2.9-42@L1040-L1048
 DISPOSITION: NODE aux:thm2.9-nonvacuity#h2-trivial
 REASON: step node without its own inventory line: Hypothesis (2) for F=univ is trivial
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:dfg19-prop3.9
 KIND: citation
 SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-diam-moment@L1747-L1754
 DISPOSITION: NODE ext:dfg19-prop3.9
 REASON: external input invoked by a consumer proof: [DFG+19, Prop 3.9]: moment bound for D_h-diameters
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:dfg19-prop3.1
 KIND: citation
 SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-two-set-dist@L1414-L1421
 DISPOSITION: NODE ext:dfg19-prop3.1
 REASON: external input invoked by a consumer proof: [DFG+19, Prop 3.1]: two-set distance and its negative moments
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:dfg19-thm1.7
 KIND: citation
 SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L457
 DISPOSITION: NODE ext:dfg19-thm1.7
 REASON: external input invoked by a consumer proof: [DFG+19, Thm 1.7]: optimal Holder exponents
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:standard-hausdorff-covering
 KIND: citation
 SOURCE: external:standard#hausdorff-covering
 DISPOSITION: NODE ext:standard-hausdorff-covering
 REASON: external input invoked by a consumer proof: Hausdorff dimension: countable stability and covers at a sequence of scales
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:ext:standard-lebesgue-differentiation
 KIND: citation
 SOURCE: external:standard#lebesgue-differentiation
 DISPOSITION: NODE ext:standard-lebesgue-differentiation
 REASON: external input invoked by a consumer proof: Lebesgue differentiation: locally Lipschitz functions are differentiable a.e.
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:prop:5.19#dim-conclusion
 KIND: claim
 SOURCE: source/paper.txt#proof-prop-5.19@L3072-L3075
 DISPOSITION: NODE prop:5.19#dim-conclusion
 REASON: step node without its own inventory line: Frostman closure: on Gamma, nu is a nontrivial finite measure on P of finite Delta-energy, so dim_H P >= Delta and F_C holds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:orch:lem:5.14#hyp-monotone
 KIND: claim
 SOURCE: source/paper.txt#eq-5.41@L2810-L2817
 DISPOSITION: NODE lem:5.14#hyp-monotone
 REASON: step node without its own inventory line: Index monotonicity of the hypothesis event of Lemma 5.14 and 5.15
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-b1a3465a
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
