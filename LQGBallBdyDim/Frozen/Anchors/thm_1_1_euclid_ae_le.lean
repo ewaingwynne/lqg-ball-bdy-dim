@@ -29,7 +29,7 @@ theorem thm_1_1_euclid_ae_le {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : Dis
     [IsProbabilityMeasure P] {h : Ω → DistC} (hh : IsNormalizedWPGFF h P) {s : ℝ} (hs : 0 < s) :
     ∀ᵐ ω ∂P, dimH (ballBdy (D (h ω)) s) ≤ ENNReal.ofReal (2 - xiGamma γ * Q γ + xiGamma γ ^ 2 / 2) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_1_1_euclid_ae_le hγ0 hγ2 hD P hh hs
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

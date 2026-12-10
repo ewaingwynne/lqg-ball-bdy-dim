@@ -281,7 +281,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_euclid_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_1_euclid_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "60a950f956ac9e2a2f007862b4b758176361e44bef47272b353c11b2a4260e9f",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -414,7 +414,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_1_quantum_ae_le",
         "export": "LQGBallBdyDim.Internal.thm_1_1_quantum_ae_le"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "e291c0bc8991e02e4a1aa62e0663f2b31495c3d85448b11a320490f90f1ad640",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {

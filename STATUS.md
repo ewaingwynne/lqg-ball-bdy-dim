@@ -3,7 +3,7 @@
 Phase: M4 (proofs), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`. Dependency graph
 `DEPGRAPH.md` (428 nodes, 498 coverage items, all REVIEWED; all linter gates pass): tag `depgraph-v1`.
 
-DRAFT_ANCHORS: 23 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
+DRAFT_ANCHORS: 21 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
 SEALED_THIS_TURN: 3
@@ -17,10 +17,10 @@ SEALED_THIS_TURN: 3
 | `metricThickPts` | definition | SEALED | paper.txt:L314-L318 | – |
 | `hypotheses_satisfiable` | theorem | PROVED | paper.txt:L423-L426 | AU-1 ACCEPT |
 | `thm_1_1_euclid` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
-| `thm_1_1_euclid_ae_le` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
+| `thm_1_1_euclid_ae_le` | theorem | SEALED | paper.txt:L203-L207 | AU-2 pending |
 | `thm_1_1_euclid_lower` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
 | `thm_1_1_quantum` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
-| `thm_1_1_quantum_ae_le` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
+| `thm_1_1_quantum_ae_le` | theorem | SEALED | paper.txt:L203-L207 | AU-2 pending |
 | `thm_1_1_quantum_lower` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
 | `thm_1_1_sqrt83_of_dGamma` | theorem | DRAFT_SORRY | paper.txt:L282-L283 | – |
 | `thm_1_2_empty` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
