@@ -191,7 +191,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.hypotheses_satisfiable",
         "export": "LQGBallBdyDim.Internal.hypotheses_satisfiable"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "26ecaac51d2435fd8389003aaae002fef392d09e0bf635aa368d2732aaa86214",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1221,7 +1221,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.thm_1_5",
         "export": "LQGBallBdyDim.Internal.thm_1_5"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "9102643bad22020b33e3368708208e64fbec2459dce99b0d7ab06749db50f726",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {
@@ -1408,7 +1408,7 @@
         "module": "LQGBallBdyDim.Internal.Anchors.xi_gamma_mem_interval",
         "export": "LQGBallBdyDim.Internal.xi_gamma_mem_interval"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "8599d42086c29b723c89da5791c81aa49418f4625b46bcfd10b9a1a55614197c",
       "suffix_sha256": "1a4f107c3a0ce94d083cf9fa54e8446077a466147091c2f2916a891a6ef88e7c",
       "draft_allowlist": {

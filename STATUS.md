@@ -3,10 +3,10 @@
 Phase: M4 (proofs), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`. Dependency graph
 `DEPGRAPH.md` (428 nodes, 498 coverage items, all REVIEWED; all linter gates pass): tag `depgraph-v1`.
 
-DRAFT_ANCHORS: 26 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
+DRAFT_ANCHORS: 23 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
-SEALED_THIS_TURN: 0
+SEALED_THIS_TURN: 3
 
 | Anchor | Kind | State | Source | Audit |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ SEALED_THIS_TURN: 0
 | `genBdySet` | definition | SEALED | paper.txt:L1050-L1060 | – |
 | `supDistBall` | definition | SEALED | paper.txt:L314-L318 | – |
 | `metricThickPts` | definition | SEALED | paper.txt:L314-L318 | – |
-| `hypotheses_satisfiable` | theorem | DRAFT_SORRY | paper.txt:L423-L426 | – |
+| `hypotheses_satisfiable` | theorem | SEALED | paper.txt:L423-L426 | audit pending |
 | `thm_1_1_euclid` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
 | `thm_1_1_euclid_ae_le` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
 | `thm_1_1_euclid_lower` | theorem | DRAFT_SORRY | paper.txt:L203-L207 | – |
@@ -36,8 +36,8 @@ SEALED_THIS_TURN: 0
 | `thm_1_2_quantum_metric` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_2_quantum_metric_ae_le` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_2_quantum_metric_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
-| `thm_1_5` | theorem | DRAFT_SORRY | paper.txt:L423-L426 | – |
+| `thm_1_5` | theorem | SEALED | paper.txt:L423-L426 | audit pending |
 | `thm_2_9_alpha` | theorem | DRAFT_SORRY | paper.txt:L1027-L1070 | – |
 | `thm_2_9_full` | theorem | DRAFT_SORRY | paper.txt:L1027-L1070 | – |
 | `thm_2_9_hyp_satisfiable` | theorem | DRAFT_SORRY | paper.txt:L1027-L1050 | – |
-| `xi_gamma_mem_interval` | theorem | DRAFT_SORRY | paper.txt:L346-L352 | – |
+| `xi_gamma_mem_interval` | theorem | SEALED | paper.txt:L346-L352 | audit pending |

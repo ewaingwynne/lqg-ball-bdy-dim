@@ -30,7 +30,7 @@ theorem xi_gamma_mem_interval (γ : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) :
     γ ∈ Ioo (xiGamma γ - Real.sqrt (4 - 2 * xiGamma γ * Q γ + xiGamma γ ^ 2))
       (xiGamma γ + Real.sqrt (4 - 2 * xiGamma γ * Q γ + xiGamma γ ^ 2)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.xi_gamma_mem_interval γ hγ0 hγ2
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
