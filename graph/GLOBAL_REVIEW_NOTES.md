@@ -28,3 +28,8 @@ Records that no fresh agent has reviewed in their final form. Slice reviews are 
 
 - Removed the 11 extractor-invented proof-region items `inv:L1441:proof-4.3` … `inv:L2116:proof-4.15`, superseded by
   F16–F26 (the inventory IDs `inv:proof:L1447` … `inv:proof:L2116`).
+
+## After the slice-D review
+
+- F1's replacement DEPS for `prop:5.19` added `prop:5.19#exponent-ineq` without an EDGE, contrary to its prose ("the other
+  DEPS ... are unchanged"); removed it (`exponent-ineq` stays reachable through the consumers the review lists).

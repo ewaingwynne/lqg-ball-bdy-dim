@@ -24,9 +24,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.1@L2196-L2198 | D_h, h and s (the radius of B_s) are those of the standing setting
 EDGE: def:eps-j | source/paper.txt#eq-5.1@L2196-L2198 | the scale eps_n of the ball B_{eps_n}(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -52,9 +52,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.1 | source/paper.txt#eq-5.2@L2199-L2200 | the long-range factor G_{z,n}
 EDGE: def:E-n | source/paper.txt#eq-5.2@L2199-L2200 | the short-range factor E^n(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -80,9 +80,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:4.8 | source/paper.txt#S-threshold@L2203-L2206 | A and L are fixed depending only on alpha, gamma
 EDGE: lem:4.15 | source/paper.txt#S-threshold@L2206-L2210 | the constant S_K of (4.47) at K = A
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -107,9 +107,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.6@L2308-L2311 | D_h and h of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -136,9 +136,9 @@ ROUTE_FOR: -
 EDGE: def:E-zj | source/paper.txt#eq-5.8@L2320-L2327 | E_{z,1} with K = A (K enters only conditions 2, 5, 6 at j = 1)
 EDGE: def:H-zj | source/paper.txt#eq-5.8@L2320-L2327 | E_low^1(z) contains H^out_{z,0}, H^in_{z,0}
 EDGE: def:E-n | source/paper.txt#eq-5.8@L2320-L2327 | E^n(z) = E_{z,0} intersect E_1^n(z), split as E_1 intersect E_2^n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -163,9 +163,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#notn-5.4@L2253-L2257 | h and the events E are those of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -191,9 +191,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-n | source/paper.txt#eq-5.24@L2531-L2537 | E^n(z) evaluated at h + f
 EDGE: asm:setting | source/paper.txt#eq-5.24@L2531-L2537 | h of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -208,20 +208,23 @@ CONTRACT_ID: D.def.E-bar-nm.measurable-superset
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: z, m, n; E_{z,m}, E_3^{m-1}(z), E_{m+3}^n(z) as in Section 4
 SOURCE_QUANTIFIERS: z, m, n
-SOURCE_CONCLUSION: a measurable event Hbar^{n,m}(z) := E_3^{m-1}(z) intersect E_{m+3}^n(z) intersect {conditions 3, 4 of E_{z,m} with constants e^{-2xi}A^{-1}, ..., and abs(h_{eps_m}(z) - alpha log eps_m^{-1}) <= (chi(m)+1) log eps_m^{-1}} such that E^n(z; h~) implies Hbar^{n,m}(z) whenever h~ - h is the shift of Lemma 5.11, and Hbar^{n,m}(z) is contained in E_3^{m-1}(z) intersect E_{m+3}^n(z) and carries every consequence of Ebar^{n,m}(z) used in Lemmas 5.12-5.15
+SOURCE_CONCLUSION: a measurable event Hbar^{n,m}(z) := E_3^{m-1}(z) intersect E_{m+3}^n(z) intersect C4 intersect CIRC, where C4 is condition 4 of E_{z,m} with constant e^{-2 xi} A^{-1} in place of A^{-1} (S3-08(a)) and CIRC is the bound abs(h_{eps_m}(z) - alpha log eps_m^{-1}) <= (chi(m)+1) log eps_m^{-1} (chi from Lemma 4.14), together with the path of condition 3 of E_{z,m} in the constant form used by Lemma 5.15 (S3-09, S3-14(c)); such that (i) E^n(z; h~) implies Hbar^{n,m}(z) whenever h~ - h is the shift of Lemma 5.11, (ii) Hbar^{n,m}(z) is contained in E_3^{m-1}(z) intersect E_{m+3}^n(z), (iii) Hbar carries every consequence of Ebar^{n,m}(z) used in Lemmas 5.12-5.15
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-bar-nm, lem:4.3
+DEPS: def:E-bar-nm, lem:4.3, def:E-zj, def:E-n, lem:4.14
 ROUTES: -
 ROUTE_FOR: -
-EDGE: def:E-bar-nm | source/paper.txt#eq-5.24@L2531-L2537 | the event whose measurability is to be exposed
-EDGE: lem:4.3 | source/paper.txt#eq-5.24@L2531-L2537 | measurability of E_{z,j} and E_j^n(z) as functionals of the restricted field
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:E-bar-nm | source/paper.txt#eq-5.24@L2531-L2537 | Hbar replaces Ebar
+EDGE: lem:4.3 | source/paper.txt#eq-5.24@L2531-L2537 | measurability of E_j^n(z) and of conditions of E_{z,m}
+EDGE: def:E-zj | source/paper.txt#eq-5.24@L2531-L2537 | conditions 3 and 4 of E_{z,m} enter the definition of Hbar
+EDGE: def:E-n | source/paper.txt#eq-5.24@L2531-L2537 | E_3^{m-1}(z) and E_{m+3}^n(z) are partial multiscale events
+EDGE: lem:4.14 | source/paper.txt#eq-5.24@L2531-L2537 | the circle-average bound with chi(m)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -248,9 +251,9 @@ ROUTE_FOR: -
 EDGE: lem:5.7 | source/paper.txt#K-choice@L2430-L2431 | R = R(s,alpha,gamma) independent of K
 EDGE: lem:5.6 | source/paper.txt#K-choice@L2431-L2433 | K sufficiently large depending on R, alpha, gamma
 EDGE: def:S-threshold | source/paper.txt#K-choice@L2430-L2431 | s > S is the hypothesis for Lemma 5.7
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -265,7 +268,7 @@ CONTRACT_ID: D.def.Z-n
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: z_0 in A_{1/4,1/3}(0) at Euclidean distance >= 1/100 from the boundary of the annulus; n >= 3
 SOURCE_QUANTIFIERS: z_0 fixed; n
-SOURCE_CONCLUSION: Z_n := (eps_{n-3} Z^2) intersect B_{eps_4}(z_0) [printed]; Z'_n := { z in Z_n : G^n(z) occurs }
+SOURCE_CONCLUSION: Z_n := (eps_{n-3} Z^2) intersect B_{eps_6}(z_0) [AUTO-8, S3-13; printed B_{eps_4}(z_0)]; Z'_n := { z in Z_n : G^n(z) occurs }; consequently every pair of distinct points of Z_n has |z-w| <= 2 eps_6 < eps_5 and |z-w| >= eps_{n-3}
 CONSTANT_SCOPE: z_0 fixed depending on nothing random
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -276,9 +279,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:G-n | source/paper.txt#eq-5.43@L2833-L2836 | Z'_n is the set of z in Z_n at which G^n(z) occurs
 EDGE: def:eps-j | source/paper.txt#eq-5.43@L2827-L2833 | scale eps_{n-3} and eps_4
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -303,9 +306,9 @@ DEPS: def:Z-n
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Z-n | source/paper.txt#eq-5.44@L2833-L2841 | Z'_n is built from Z_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -329,9 +332,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -358,9 +361,9 @@ ROUTE_FOR: -
 EDGE: def:Z-n | source/paper.txt#eq-5.55@L2946-L2952 | sum over the lattice points of Z_n
 EDGE: def:G-n | source/paper.txt#eq-5.55@L2946-L2952 | indicator 1_{G^n(z)} and the normalization P[G^n(z)] > 0 (positivity from Prop 5.1)
 EDGE: asm:setting | source/paper.txt#eq-5.55@L2946-L2952 | h random
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -387,9 +390,9 @@ ROUTE_FOR: -
 EDGE: def:nu-n | source/paper.txt#eq-5.59@L3058-L3062 | the measures nu_n
 EDGE: eq:5.54 | source/paper.txt#eq-5.59@L3058-L3062 | the energy I_Delta(nu_n)
 EDGE: def:F-C | source/paper.txt#eq-5.59@L3058-L3062 | the indicator 1_{F_C}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -419,9 +422,9 @@ EDGE: def:K-choice | source/paper.txt#prop-5.1@L2214-L2216 | K chosen depending 
 EDGE: def:G-n | source/paper.txt#prop-5.1@L2217-L2218 | the event whose probability is bounded
 EDGE: lem:5.5 | source/paper.txt#proof-prop-5.1@L2515-L2517 | P[G^n(z) intersect F_C] >= c eps_n^beta P[E^n(z)] gives P[G^n(z)] >= c eps_n^beta P[E^n(z)]
 EDGE: lem:4.9 | source/paper.txt#proof-prop-5.1@L2515-L2517 | P[E^n(z)] = eps_n^{alpha^2/2+o_n(1)} (lower bound)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -450,9 +453,9 @@ EDGE: def:S-threshold | source/paper.txt#prop-5.2@L2222-L2224 | S and s > S
 EDGE: def:K-choice | source/paper.txt#prop-5.2@L2223-L2224 | K as chosen in Prop 5.1
 EDGE: lem:5.11 | source/paper.txt#proof-prop-5.2@L2797-L2799 | upper bound for P[G^n(z) intersect G^n(w)] by eps_m^{-alpha^2/2-xi(Q-alpha)-o_m(1)} eps_n^{2 beta} P[E^n(z)] P[E^n(w)]
 EDGE: lem:5.5 | source/paper.txt#proof-prop-5.2@L2797-L2799 | eps_n^{2 beta} P[E^n(z)] P[E^n(w)] <= c P[G^n(z)] P[G^n(w)] (lower bound for each factor)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -482,9 +485,9 @@ EDGE: def:F-C | source/paper.txt#prop-5.3@L2238-L2242 | the event F_C of (5.6)
 EDGE: lem:5.5 | source/paper.txt#proof-prop-5.3@L2825-L2826 | lower bound P[G^n(z) intersect F_C] >= c eps_n^beta P[E^n(z)]
 EDGE: lem:5.16 | source/paper.txt#proof-prop-5.3@L2825-L2826 | upper bound P[G^n(z)] <= c eps_n^beta P[E^n(z)]; the ratio gives (5.5)
 EDGE: prop:5.3#C-monotone | source/paper.txt#proof-prop-5.3@L2825-L2826 | Lemma 5.5 is for C > 1 but Prop 5.3 is for every C > 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -509,9 +512,9 @@ DEPS: def:F-C
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:F-C | source/paper.txt#proof-prop-5.3@L2825-L2826 | monotonicity in C of the event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -541,9 +544,9 @@ EDGE: def:F-C | source/paper.txt#lem-5.5@L2314-L2319 | the event F_C
 EDGE: def:K-choice | source/paper.txt#lem-5.5@L2314-L2316 | K = K(s,alpha,gamma)
 EDGE: lem:5.5#shifted-lower | source/paper.txt#proof-lem-5.5@L2472-L2487 | conditional bound (5.20) averaged over h gives (5.21)
 EDGE: lem:5.5#transfer | source/paper.txt#proof-lem-5.5@L2485-L2514 | absolute continuity of law(h~) and law(h) transfers (5.21) to P[G^n(z) intersect F_C]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -570,9 +573,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#proof-lem-5.5@L2478-L2480 | Weyl scaling Axiom III and the internal-metric form: minimal crossings stay in the closed annulus where phi_{z,1} = 0
 EDGE: def:F-C | source/paper.txt#proof-lem-5.5@L2478-L2480 | the event F_C
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.5@L2478-L2480 | phi_{z,1} supported in A_{eps_1,4eps_1}(z) (condition 5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -593,7 +596,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.7, lem:5.6, lem:5.9, lem:5.5#FC-invariance, notn:5.4, asm:setting
+DEPS: lem:5.7, lem:5.6, lem:5.9, lem:5.5#FC-invariance, notn:5.4, asm:setting, def:K-choice, def:E-lower, def:G-n
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.7 | source/paper.txt#proof-lem-5.5@L2473-L2476 | conditional bound (5.20): P[G_{z,n}(h~) given h] >= c eps_n^beta on E_low^n(z)
@@ -602,9 +605,12 @@ EDGE: lem:5.9 | source/paper.txt#proof-lem-5.5@L2481-L2484 | P[E_low^n(z) inters
 EDGE: lem:5.5#FC-invariance | source/paper.txt#proof-lem-5.5@L2478-L2480 | F_C(h~) = F_C so the intersection with F_C survives the shift
 EDGE: notn:5.4 | source/paper.txt#proof-lem-5.5@L2472-L2484 | events with h~ in place of h
 EDGE: asm:setting | source/paper.txt#proof-lem-5.5@L2472-L2484 | X independent of h; Fubini on Omega x [0,R]
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:K-choice | source/paper.txt#proof-lem-5.5@L2473-L2476 | K = K(R, alpha, gamma) with R from Lemma 5.7 discharges the premise of Lemma 5.6 (K large depending on R)
+EDGE: def:E-lower | source/paper.txt#proof-lem-5.5@L2472-L2484 | the truncation event E_low^n(z) on which Lemmas 5.6 and 5.7 apply
+EDGE: def:G-n | source/paper.txt#proof-lem-5.5@L2481-L2484 | G^n(z; h~) contains G_{z,n}(h~) intersect E_low^n(z)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -631,9 +637,9 @@ ROUTE_FOR: -
 EDGE: lem:A.2 | source/paper.txt#proof-lem-5.5@L2485-L2491 | Cameron-Martin change of measure for the shift X phi_{z,1} (phi vanishes on the unit circle so the normalization is preserved)
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.5@L2493-L2497 | condition 5 of E_{z,1}(h~): abs((h~, phi_{z,1})_grad) <= K
 EDGE: notn:5.4 | source/paper.txt#proof-lem-5.5@L2485-L2499 | E^n(z; h~)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -659,9 +665,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.5#rn-density | source/paper.txt#proof-lem-5.5@L2500-L2514 | lower bound on M_X on the event G^n(z;h~) which is inside E^n(z;h~)
 EDGE: lem:5.5#shifted-lower | source/paper.txt#proof-lem-5.5@L2512-L2514 | (5.21) lower-bounds the right side
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -693,9 +699,9 @@ EDGE: lem:5.6#weyl-comparison | source/paper.txt#proof-lem-5.6@L2347-L2350 | D_h
 EDGE: lem:5.6#cond4 | source/paper.txt#proof-lem-5.6@L2351-L2353 | condition 4 persists
 EDGE: lem:5.6#cond6 | source/paper.txt#proof-lem-5.6@L2353-L2356 | condition 6 persists provided K >= A e^{xi R}
 EDGE: lem:5.6#cond2-5 | source/paper.txt#proof-lem-5.6@L2355-L2358 | conditions 2 and 5 persist provided K >= A + R(1 or (phi,phi)_grad)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -710,13 +716,13 @@ CONTRACT_ID: D.lem.5.6.unaffected
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: phi_{z,1} supported on A_{eps_1,4eps_1}(z), vanishing on the circles partial B_{eps_1}(z), partial B_{eps_0/3}(z), partial B_{eps_0}(z); x in R
 SOURCE_QUANTIFIERS: z; x in [0,R] simultaneously
-SOURCE_CONCLUSION: each of conditions 1, 3, 7, 8, 9, 10 of E_{z,1}, and the events E_{z,0}, H^out_{z,0}, H^in_{z,0}, occurs for h iff it occurs for h + x phi_{z,1}, for every x in R
+SOURCE_CONCLUSION: each of conditions 1, 3, 7, 8, 9, 10 of E_{z,1}, the events E_{z,0}, H^out_{z,0}, H^in_{z,0}, and the factor E_2^n(z) of E_low^n(z) = E_low^1(z) intersect E_2^n(z), occurs for h iff it occurs for h + x phi_{z,1}, for every x in R
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:E-zj, def:H-zj, lem:4.4, lem:4.5, lem:4.6
+DEPS: def:E-zj, def:H-zj, def:E-n, lem:4.4, lem:4.5, lem:4.6, eq:4.10
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.6@L2337-L2342 | conditions 1-10 of E_{z,1}: which depend on h only through circles or regions where phi_{z,1} = 0
@@ -724,13 +730,15 @@ EDGE: def:H-zj | source/paper.txt#proof-lem-5.6@L2342-L2346 | H^out_{z,0}, H^in_
 EDGE: lem:4.4 | source/paper.txt#proof-lem-5.6@L2341-L2342 | for condition 7, the RN derivative is a.s. determined by the boundary trace (Lemma 4.4)
 EDGE: lem:4.5 | source/paper.txt#proof-lem-5.6@L2337-L2346 | fields h^out, h^in and the conditional probability of condition 10 depend only on traces unchanged by phi_{z,1}
 EDGE: lem:4.6 | source/paper.txt#proof-lem-5.6@L2337-L2346 | events H_{z,j} determined modulo constants by the annulus field
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:E-n | source/paper.txt#proof-lem-5.6@L2337-L2346 | E_low^n(z) = E_low^1(z) intersect E_2^n(z): Lemma 5.6 concludes for the whole E^n(z; h + x phi)
+EDGE: eq:4.10 | source/paper.txt#proof-lem-5.6@L2337-L2346 | E_2^n(z) is determined by h on A_{eps_n,eps_1}(z), where phi_{z,1} vanishes and h_{eps_1}(z) is unchanged
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3-04 (G). The paper treats condition 7 by 'use Lemma 4.4' and never mentions condition 10 (P[H^out_{z,0} intersect H^in_{z,1} given (h - h_{eps_0}(z)) restricted to A_{eps_1,eps_0/3}(z)] >= 3/4); by the Markov property it depends on the field only through traces on partial B_{eps_1}(z), partial B_{eps_0/3}(z), unchanged by x phi_{z,1}. Gap to supply (about 150-250 lines on top of S2): (i) fix everywhere-defined measurable versions of conditions 7 and 10 as functionals of the traces, (ii) show invariance for all x simultaneously, (iii) Weyl scaling simultaneous in x (Axiom III). Not supplied here.
+NOTE: SOURCE_GAP: S3-04 (G) for conditions 7 and 10, as before (the paper uses Lemma 4.4 for condition 7 and never mentions condition 10; fix everywhere-defined measurable versions, show invariance for all x simultaneously, Weyl scaling simultaneous in x; about 150-250 lines on top of S2). Additionally the source proof never states that E_2^n(z) is unaffected (the lemma concludes E^n(z; h + x phi) but the proof treats only E_{z,1}, E_{z,0}, H^out, H^in); this is supplied only by (4.10) and recorded here as part of the same gap.
 
 NODE: lem:5.6#weyl-comparison
 KIND: step
@@ -751,9 +759,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.9@L2347-L2350 | Axiom III (Weyl scaling), used simultaneously in the shift function (S1-13.4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -779,9 +787,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.6#weyl-comparison | source/paper.txt#proof-lem-5.6@L2351-L2353 | D_{h+x phi} >= D_h
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.6@L2351-L2353 | condition 4 only involves a lower bound for D_h(partial B_{2eps_j}, partial B_{3eps_j}) in terms of eps_j^{xi Q} e^{xi h_{eps_j}(z)}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -807,9 +815,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.6#weyl-comparison | source/paper.txt#proof-lem-5.6@L2353-L2356 | internal metric scales by at most e^{xi R} (internal-metric form of Weyl scaling)
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.6@L2353-L2356 | condition 6 of E_{z,1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -835,9 +843,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.6@L2355-L2358 | conditions 2 and 5 of E_{z,1} with constant K
 EDGE: lem:5.6#weyl-comparison | source/paper.txt#proof-lem-5.6@L2355-L2358 | phi_{z,1} takes values in [0,1] and conformal invariance (phi_{z,1}, phi_{z,1})_grad = (phi,phi)_grad
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -868,9 +876,9 @@ EDGE: lem:5.7#theta0-bound | source/paper.txt#proof-lem-5.7@L2391-L2397 | theta(
 EDGE: lem:5.7#theta-upper | source/paper.txt#proof-lem-5.7@L2397-L2405 | upper bound theta' <= xi S e^{xi x}
 EDGE: lem:5.7#measure-lower | source/paper.txt#proof-lem-5.7@L2405-L2415 | conditional probability >= eps_n^beta/(xi S R e^{xi R}) for s in [theta(0), theta(R) - eps_n^beta]
 EDGE: lem:5.7#R-choice | source/paper.txt#proof-lem-5.7@L2415-L2429 | choice of R with theta(R) >= s+1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -897,9 +905,9 @@ ROUTE_FOR: -
 EDGE: lem:4.15 | source/paper.txt#eq-5.14@L2392-L2397 | (4.47) with K = A
 EDGE: def:S-threshold | source/paper.txt#eq-5.14@L2392-L2397 | the constant S
 EDGE: def:E-lower | source/paper.txt#eq-5.14@L2391-L2397 | the event E_low^n(z) is the K = A event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -926,9 +934,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.15@L2397-L2405 | Weyl scaling Axiom III: D_{h+y phi} <= e^{xi(y-x)} D_{h+x phi} since phi <= 1
 EDGE: lem:5.7#theta0-bound | source/paper.txt#eq-5.15@L2397-L2405 | theta(0) <= S
 EDGE: lem:5.8 | source/paper.txt#eq-5.15@L2397-L2405 | theta is locally Lipschitz, so differentiable a.e.
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -954,9 +962,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.7#theta-upper | source/paper.txt#eq-5.16@L2405-L2411 | FTC with theta' <= xi S e^{xi R} on [0,R]
 EDGE: lem:5.8 | source/paper.txt#eq-5.16@L2405-L2411 | theta continuous strictly increasing, so the level sets of the window are intervals
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -984,9 +992,9 @@ EDGE: lem:5.8 | source/paper.txt#eq-5.17@L2415-L2422 | (5.12) integrated from 0 
 EDGE: lem:4.14 | source/paper.txt#eq-5.17@L2423-L2425 | eps_1^{xi Q} e^{xi h_{eps_1}(z)} >= c0(alpha,gamma) (a deterministic constant; eps_1 is a universal constant)
 EDGE: lem:5.7#theta0-bound | source/paper.txt#eq-5.17@L2423-L2427 | theta(0) >= S^{-1}
 EDGE: def:S-threshold | source/paper.txt#eq-5.17@L2425-L2429 | s > S ensures s >= theta(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1013,9 +1021,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-5.8@L2370-L2379 | h, D of the standing setting
 EDGE: lem:5.8#apply-2.5 | source/paper.txt#proof-lem-5.8@L2380-L2383 | strict monotonicity, Lipschitz, and theta' >= xi e^{xi x} D_h(partial B_{2eps_m}, partial B_{3eps_m})
 EDGE: lem:5.8#cond4 | source/paper.txt#proof-lem-5.8@L2383-L2389 | condition 4 bounds the right side from below
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1041,9 +1049,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.5 | source/paper.txt#proof-lem-5.8@L2380-L2383 | theta' >= xi e^{xi x} D_h(inner, outer boundary of A) (2.10)
 EDGE: asm:setting | source/paper.txt#proof-lem-5.8@L2380-L2383 | D_h of the standing setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1070,9 +1078,9 @@ ROUTE_FOR: -
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.8@L2383-L2389 | condition 4 of E_{z,m}: D_h(partial B_{2eps_j}, partial B_{3eps_j}) >= A^{-1} eps_j^{xi Q} e^{xi h_{eps_j}(z)}
 EDGE: def:E-n | source/paper.txt#proof-lem-5.8@L2383-L2389 | E^m(z) subset E_{z,m}
 EDGE: lem:5.8#apply-2.5 | source/paper.txt#proof-lem-5.8@L2383-L2389 | (5.13) lower bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1102,9 +1110,9 @@ EDGE: def:F-C | source/paper.txt#lem-5.9@L2435-L2441 | F_C of (5.6)
 EDGE: lem:5.10 | source/paper.txt#proof-lem-5.9@L2468-L2471 | P[E_low^1(z) intersect F_C] >= c bounded below
 EDGE: lem:5.9#determined | source/paper.txt#proof-lem-5.9@L2463-L2464 | E_low^1(z) intersect F_C is determined by h restricted to C minus B_{eps_1}(z)
 EDGE: lem:5.9#conditional | source/paper.txt#proof-lem-5.9@L2464-L2468 | Lemma 4.11 with m = 1 gives the conditional probability bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1131,9 +1139,9 @@ ROUTE_FOR: -
 EDGE: lem:4.3 | source/paper.txt#proof-lem-5.9@L2463-L2464 | E_{z,j} is determined by (h - h_{eps_{j-1}}(z)) on A_{eps_j,eps_{j-1}/3}(z)
 EDGE: def:F-C | source/paper.txt#proof-lem-5.9@L2463-L2464 | F_C is determined by h on A_{5/6,7/8}(0), which is disjoint from B_{eps_1}(z)
 EDGE: def:E-lower | source/paper.txt#proof-lem-5.9@L2463-L2464 | E_low^1(z) subset E_{z,1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1160,9 +1168,9 @@ ROUTE_FOR: -
 EDGE: lem:4.11 | source/paper.txt#proof-lem-5.9@L2464-L2467 | (4.14) with m = 1: multiscale conditional lower bound
 EDGE: lem:5.9#determined | source/paper.txt#proof-lem-5.9@L2463-L2468 | the conditioning sigma-algebra contains the event
 EDGE: lem:5.10 | source/paper.txt#proof-lem-5.9@L2468-L2471 | P[E_low^1(z) cap F_C] >= c
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1192,9 +1200,9 @@ EDGE: def:F-C | source/paper.txt#lem-5.10@L2442-L2447 | F_C
 EDGE: lem:5.10#one-point | source/paper.txt#proof-lem-5.10@L2453-L2455 | P[E_low^1(z)] >= c0(alpha,gamma) and E_low^1(z) determined by h on B_{1/3}(z)
 EDGE: lem:5.10#FC-positive | source/paper.txt#proof-lem-5.10@L2455-L2458 | F_C locally determined and P[F_C] > 0
 EDGE: lem:5.10#markov-ac | source/paper.txt#proof-lem-5.10@L2459-L2462 | conditional law of h on B_{2/3}(0) given h on A_{5/6,7/8}(0) is mutually absolutely continuous with the marginal
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1221,9 +1229,9 @@ ROUTE_FOR: -
 EDGE: eq:4.10 | source/paper.txt#proof-lem-5.10@L2453-L2454 | E^n(z) in sigma(h restricted to A_{eps_n,eps_0}(z)), in particular determined on B_{1/3}(z)
 EDGE: lem:4.9 | source/paper.txt#proof-lem-5.10@L2454-L2455 | one-point lower bound with n = 1, K = A
 EDGE: def:E-lower | source/paper.txt#proof-lem-5.10@L2453-L2455 | E_low^1(z) is the K = A event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1250,9 +1258,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#proof-lem-5.10@L2455-L2458 | Axiom II (locality) and Axiom III (Weyl scaling) of the metric
 EDGE: lem:A.2 | source/paper.txt#proof-lem-5.10@L2456-L2458 | adding a smooth bump is an absolutely continuous change of the law of h
 EDGE: def:F-C | source/paper.txt#proof-lem-5.10@L2455-L2458 | the event F_C
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1278,9 +1286,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.1 | source/paper.txt#proof-lem-5.10@L2459-L2461 | Markov property of the GFF (restatement of [GMS19, Lemma 2.2])
 EDGE: lem:A.2 | source/paper.txt#proof-lem-5.10@L2459-L2461 | Cameron-Martin: the conditional mean is a.s. a harmonic function of finite Dirichlet energy on B_{2/3}(0) (the gap A_{2/3,5/6} separates)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1311,9 +1319,9 @@ EDGE: lem:5.11#product-bound | source/paper.txt#proof-lem-5.11@L2721-L2741 | (5.
 EDGE: lem:5.11#support-inclusion | source/paper.txt#proof-lem-5.11@L2742-L2761 | (5.38): E^n(z;h~) cap E^n(w;h~) implies Ebar^{n,m}(z) cap Ebar^{n,m}(w)
 EDGE: lem:5.11#rn-two | source/paper.txt#proof-lem-5.11@L2762-L2784 | RN derivative (5.39) bounded above and below
 EDGE: lem:5.11#transfer | source/paper.txt#proof-lem-5.11@L2785-L2796 | integrate over (X_z, X_w) to pass from h~ to h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1341,9 +1349,9 @@ EDGE: lem:5.12 | source/paper.txt#proof-lem-5.11@L2721-L2727 | (5.35)
 EDGE: lem:5.13 | source/paper.txt#proof-lem-5.11@L2728-L2736 | (5.36)
 EDGE: def:E-bar-nm#measurable-superset | source/paper.txt#proof-lem-5.11@L2721-L2741 | the product of conditional and marginal probabilities needs Ebar^{n,m} measurable (S3-09)
 EDGE: notn:5.4 | source/paper.txt#proof-lem-5.11@L2719-L2741 | h~
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1370,9 +1378,9 @@ ROUTE_FOR: -
 EDGE: def:E-bar-nm | source/paper.txt#proof-lem-5.11@L2751-L2761 | definition of Ebar^{n,m}: f continuous with values in [-1,1] supported on (5.24)
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.11@L2742-L2750 | supports of phi_{z,1} (A_{eps_1,4eps_1}(z)) and phi_{w,m+2} (A_{eps_{m+2},4eps_{m+2}}(w))
 EDGE: lem:5.11#product-bound | source/paper.txt#proof-lem-5.11@L2759-L2761 | the bound (5.37) transferred to G^n(z;h~) cap G^n(w;h~)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1399,9 +1407,9 @@ ROUTE_FOR: -
 EDGE: lem:A.2 | source/paper.txt#proof-lem-5.11@L2762-L2770 | Cameron-Martin for the shift X_z phi_{z,1} + X_w phi_{w,m+2} (both bumps vanish on the unit circle)
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.11@L2771-L2784 | condition 5 for E_{z,1}(h~) and E_{w,m+2}(h~): abs((h~, phi)_grad) <= K (including A <= K for w)
 EDGE: notn:5.4 | source/paper.txt#proof-lem-5.11@L2762-L2784 | E^n(z;h~) cap E^n(w;h~)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1427,9 +1435,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.11#rn-two | source/paper.txt#proof-lem-5.11@L2785-L2790 | upper bound on M on E^n(z;h~) cap E^n(w;h~)
 EDGE: lem:5.11#support-inclusion | source/paper.txt#proof-lem-5.11@L2790-L2796 | bound (5.38) for the h~ two-point probability
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1457,9 +1465,9 @@ EDGE: asm:setting | source/paper.txt#lem-5.12@L2539-L2546 | h of the standing se
 EDGE: def:E-bar-nm | source/paper.txt#lem-5.12@L2539-L2546 | the events Ebar^{n,m}
 EDGE: lem:5.12#inclusion | source/paper.txt#proof-lem-5.12@L2547-L2554 | Ebar^{n,m}(z) subset E_3^{m-1}(z) cap E_{m+3}^n(z)
 EDGE: lem:4.10 | source/paper.txt#proof-lem-5.12@L2555-L2556 | second inequality of Lemma 4.10 bounds the two-point probability of E_3^{m-1} cap E_{m+3}^n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1486,9 +1494,9 @@ ROUTE_FOR: -
 EDGE: eq:4.10 | source/paper.txt#proof-lem-5.12@L2547-L2549 | E_{n1}^{n2}(z) in sigma((h - h_{eps_{n1-1}}(z)) on A_{eps_{n2},eps_{n1-1}}(z)): depends only on the field in that annulus
 EDGE: def:E-bar-nm | source/paper.txt#proof-lem-5.12@L2549-L2554 | f vanishes on B_{eps_{m+2}}(z) and on A_{eps_{m-1},eps_2}(z)
 EDGE: def:E-bar-nm#measurable-superset | source/paper.txt#proof-lem-5.12@L2547-L2554 | the inclusion is exactly what the measurable replacement Hbar encodes (S3-09)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1509,7 +1517,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, def:E-bar-nm, lem:5.13#geometry, lem:5.13#remove-Xw, lem:5.13#first-factor, lem:5.13#second-factor, lem:5.13#product
+DEPS: asm:setting, def:E-bar-nm, def:E-bar-nm#measurable-superset, lem:5.13#geometry, lem:5.13#remove-Xw, lem:5.13#first-factor, lem:5.13#second-factor, lem:5.13#product
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-5.13@L2558-L2570 | h, D of the standing setting
@@ -1519,9 +1527,10 @@ EDGE: lem:5.13#remove-Xw | source/paper.txt#proof-lem-5.13@L2686-L2695 | D_{h~}(
 EDGE: lem:5.13#first-factor | source/paper.txt#proof-lem-5.13@L2696-L2702 | (5.33)
 EDGE: lem:5.13#second-factor | source/paper.txt#proof-lem-5.13@L2703-L2709 | (5.34)
 EDGE: lem:5.13#product | source/paper.txt#proof-lem-5.13@L2710-L2715 | combine to (5.27)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:E-bar-nm#measurable-superset | source/paper.txt#lem-5.13@L2558-L2570 | the conditional probability given h on the event Ebar^{n,m}(z) intersect Ebar^{n,m}(w) needs Ebar measurable (Hbar)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1546,9 +1555,9 @@ DEPS: def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:eps-j | source/paper.txt#proof-lem-5.13@L2686-L2690 | eps_{m+1}/eps_{m+2} = m + 2 exactly
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1575,9 +1584,9 @@ ROUTE_FOR: -
 EDGE: lem:5.15 | source/paper.txt#eq-5.32@L2686-L2693 | no near-minimizing path from 0 to B_{eps_n}(z) enters B_{4 eps_{m+2}}(w), applied with m+2 and w in place of m and z
 EDGE: lem:5.13#geometry | source/paper.txt#eq-5.32@L2686-L2690 | hypothesis u, v outside B_{6 eps_{m+2}}(w)
 EDGE: asm:setting | source/paper.txt#eq-5.32@L2690-L2695 | Weyl scaling: D-lengths of curves avoiding the support of phi_{w,m+2} coincide
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1598,14 +1607,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.14, lem:5.13#remove-Xw
+DEPS: lem:5.14, lem:5.13#remove-Xw, lem:5.14#hyp-monotone
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.14 | source/paper.txt#eq-5.33@L2696-L2701 | one-variable bound with m = 1
 EDGE: lem:5.13#remove-Xw | source/paper.txt#eq-5.33@L2696-L2701 | G_{z,n}(h~) = G_{z,n}(h + X_z phi_{z,1}), independent of X_w
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:5.14#hyp-monotone | source/paper.txt#eq-5.33@L2696-L2701 | Lemma 5.14 with m = 1 needs Ebar^{1,1}(z), obtained from Ebar^{n,m}(z)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1632,13 +1642,13 @@ ROUTE_FOR: -
 EDGE: lem:5.14 | source/paper.txt#eq-5.34@L2703-L2706 | one-variable bound at (w, m+2) for the field h'
 EDGE: def:E-bar-nm | source/paper.txt#eq-5.34@L2703-L2706 | Ebar^{n,m}(w) provides the existence of f
 EDGE: def:eps-j | source/paper.txt#eq-5.34@L2707-L2709 | eps_{m+2} versus eps_m: (m+1)(m+2) = eps_m^{-o_m(1)}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Step. S3-11: the hypothesis of Lemma 5.14 here is 'E_{w,m+2}(h'+f') for some f'', not Ebar^{n,m+2}(w) for h; given Ebar^{n,m}(w) with f, take f' = f - X_z phi_{z,1} in [-2,1] so L0 = 2 is needed (S3-08(b)); the constants change by e^{O(xi)}. Checked numerically: log((m+1)(m+2))/log(1/eps_m) = 0.47, 0.25, 0.087, 0.025 at m = 3, 10, 30, 100.
+NOTE: SOURCE_GAP: S3-11 and S3-08(b). Lemma 5.14 as printed (and as lem:5.14 records it) has f with values in [-1,1]; here it is applied to h' = h + X_z phi_{z,1} with f' = f - X_z phi_{z,1} in [-2,1], so the lemma is needed in the L0 = 2 form (constants change by e^{O(xi)}), which the source does not state. The printed hypothesis Ebar^{n,m+2}(w) is also replaced by Ebar^{n,m}(w) with n >= m+2 (the events are not nested). Checked numerically: log((m+1)(m+2))/log(1/eps_m) = 0.47, 0.25, 0.087, 0.025 at m = 3, 10, 30, 100.
 
 NODE: lem:5.13#product
 KIND: step
@@ -1661,9 +1671,9 @@ ROUTE_FOR: -
 EDGE: lem:5.13#first-factor | source/paper.txt#eq-5.27@L2710-L2715 | bound for the z-factor
 EDGE: lem:5.13#second-factor | source/paper.txt#eq-5.27@L2710-L2715 | bound for the w-factor given (h, X_z)
 EDGE: lem:5.13#remove-Xw | source/paper.txt#eq-5.27@L2710-L2715 | G_{z,n}(h~) measurable with respect to (h, X_z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1684,7 +1694,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, def:E-bar-nm, lem:5.14#deriv-bound, lem:5.14#measure-upper, lem:5.14#circle-average
+DEPS: asm:setting, def:E-bar-nm, def:E-bar-nm#measurable-superset, lem:5.14#deriv-bound, lem:5.14#measure-upper, lem:5.14#circle-average
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-5.14@L2576-L2583 | h, D of the standing setting; X independent of h
@@ -1692,9 +1702,10 @@ EDGE: def:E-bar-nm | source/paper.txt#lem-5.14@L2576-L2583 | hypothesis event Eb
 EDGE: lem:5.14#deriv-bound | source/paper.txt#proof-lem-5.14@L2584-L2599 | theta'(x) >= c eps_m^{xi Q} e^{xi h_{eps_m}(z)} on the event (5.29)
 EDGE: lem:5.14#measure-upper | source/paper.txt#proof-lem-5.14@L2601-L2612 | Lebesgue-measure upper bound (5.30)
 EDGE: lem:5.14#circle-average | source/paper.txt#proof-lem-5.14@L2613-L2622 | e^{xi h_{eps_m}(z)} = eps_m^{-xi alpha + o_m(1)}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:E-bar-nm#measurable-superset | source/paper.txt#lem-5.14@L2576-L2583 | the conditional probability given h on the event Ebar^{m,m}(z) needs Ebar measurable (Hbar)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1722,9 +1733,9 @@ EDGE: lem:5.8#apply-2.5 | source/paper.txt#proof-lem-5.14@L2584-L2590 | theta' >
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.14@L2586-L2592 | condition 4 for E_{z,m}(h + f)
 EDGE: def:E-bar-nm | source/paper.txt#proof-lem-5.14@L2584-L2592 | existence of f with values in [-1,1]
 EDGE: asm:setting | source/paper.txt#proof-lem-5.14@L2586-L2592 | Weyl scaling D_{h+f} <= e^{xi} D_h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1750,9 +1761,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.14#deriv-bound | source/paper.txt#proof-lem-5.14@L2601-L2612 | derivative lower bound (5.29)
 EDGE: lem:5.8 | source/paper.txt#proof-lem-5.14@L2601-L2612 | theta strictly increasing, locally Lipschitz (inverse is Lipschitz with the constant 1/(derivative bound))
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1778,9 +1789,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.14 | source/paper.txt#proof-lem-5.14@L2613-L2618 | (4.38): h_{eps_j}(z) in (alpha +- chi(j)) log eps_j^{-1}
 EDGE: def:E-bar-nm | source/paper.txt#proof-lem-5.14@L2616-L2622 | f bounded by 1 so a bounded change of the circle average
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1809,9 +1820,9 @@ EDGE: def:E-bar-nm | source/paper.txt#lem-5.15@L2623-L2628 | hypothesis event
 EDGE: lem:5.15#circle-path | source/paper.txt#proof-lem-5.15@L2629-L2638 | condition 3 gives the short path P° in A_{5eps_m,6eps_m}(z)
 EDGE: lem:5.15#concatenation | source/paper.txt#proof-lem-5.15@L2639-L2682 | surgery with P° shortens any path entering B_{4eps_m}(z)
 EDGE: lem:5.15#delta | source/paper.txt#proof-lem-5.15@L2672-L2682 | explicit delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1839,9 +1850,9 @@ EDGE: def:E-zj | source/paper.txt#proof-lem-5.15@L2629-L2637 | condition 3 (the 
 EDGE: asm:setting | source/paper.txt#proof-lem-5.15@L2629-L2635 | Axiom III: comparison D_{h+f} versus D_{h+g}
 EDGE: def:E-bar-nm | source/paper.txt#proof-lem-5.15@L2629-L2631 | the function f
 EDGE: ext:dg-dgamma-gt-two | source/paper.txt#proof-lem-5.15@L2638-L2638 | needed for e^{4 xi} < 100 (the printed 'xi < 1/2' is not available; S3-14b)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1867,9 +1878,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.15#circle-path | source/paper.txt#proof-lem-5.15@L2639-L2671 | the short path P° with the (*) length bound
 EDGE: asm:setting | source/paper.txt#proof-lem-5.15@L2639-L2650 | D_{h+g}-length of paths; length-space structure
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1890,14 +1901,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.15#concatenation, asm:setting
+DEPS: lem:5.15#concatenation, asm:setting, ext:dg-dgamma-gt-two
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.15#concatenation | source/paper.txt#proof-lem-5.15@L2672-L2682 | length of the surgered path
 EDGE: asm:setting | source/paper.txt#proof-lem-5.15@L2672-L2682 | Axiom III simultaneous in g: D_{h+g} >= e^{-xi} D_h for all g with values in [-1,1] on one a.s. event
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:dg-dgamma-gt-two | source/paper.txt#proof-lem-5.15@L2672-L2682 | delta = (1 - e^{4 xi}/100) e^{-xi} D_h(...) is positive only if e^{4 xi} < 100; the printed xi < 1/2 is replaced by xi < 1 from d_gamma > 2 (S3-14b)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1927,9 +1939,9 @@ EDGE: def:G-n | source/paper.txt#lem-5.16@L2806-L2809 | the event G^n(z)
 EDGE: lem:5.16#one-point-upper | source/paper.txt#proof-lem-5.16@L2810-L2817 | P[G^n(z;h~)] <= c eps_n^beta P[E_3^n(z)] (5.42)
 EDGE: lem:5.16#rn-upper | source/paper.txt#proof-lem-5.16@L2820-L2824 | P[G^n(z)] <= c P[G^n(z;h~)] by an RN calculation
 EDGE: lem:4.12 | source/paper.txt#proof-lem-5.16@L2818-L2820 | P[E_3^n(z)] <= c P[E^n(z)]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1950,15 +1962,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.14, def:E-bar-nm, lem:5.12#inclusion
+DEPS: lem:5.14, def:E-bar-nm, def:E-bar-nm#measurable-superset, lem:5.14#hyp-monotone, lem:5.12#inclusion
 ROUTES: -
 ROUTE_FOR: -
-EDGE: lem:5.14 | source/paper.txt#eq-5.41@L2810-L2813 | conditional bound with m = 1
-EDGE: def:E-bar-nm | source/paper.txt#eq-5.41@L2813-L2817 | E^n(z;h~) implies Ebar^{n,1}(z)
-EDGE: lem:5.12#inclusion | source/paper.txt#eq-5.41@L2813-L2817 | inclusion of Ebar^{n,1}(z) in a measurable event of the E_j^n family
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:5.14 | source/paper.txt#eq-5.41@L2810-L2813 | (5.41) is Lemma 5.14 with m = 1
+EDGE: def:E-bar-nm | source/paper.txt#eq-5.41@L2813-L2817 | E^n(z; h~) implies Ebar^{n,1}(z)
+EDGE: lem:5.12#inclusion | source/paper.txt#eq-5.41@L2813-L2817 | Ebar^{n,1} is contained in E_3^0 intersect E_4^n (S3-10(b) repair of (5.42))
+EDGE: def:E-bar-nm#measurable-superset | source/paper.txt#eq-5.41@L2810-L2817 | the bound is conditioned on 1_{Ebar^{n,1}(z)}, which must be measurable
+EDGE: lem:5.14#hyp-monotone | source/paper.txt#eq-5.41@L2810-L2813 | Lemma 5.14 has hypothesis Ebar^{1,1}(z), here applied under Ebar^{n,1}(z)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1985,9 +1999,9 @@ ROUTE_FOR: -
 EDGE: lem:5.5#rn-density | source/paper.txt#proof-lem-5.16@L2820-L2822 | 'Radon-Nikodym derivative calculation as in the proof of Lemma 5.11' (the upper bound on M_X)
 EDGE: lem:A.2 | source/paper.txt#proof-lem-5.16@L2820-L2822 | Cameron-Martin change of measure
 EDGE: def:E-zj | source/paper.txt#proof-lem-5.16@L2820-L2822 | condition 5: abs((h~, phi_{z,1})_grad) <= K
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2008,14 +2022,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:Z-n, prop:5.2
+DEPS: def:Z-n, prop:5.2, def:eps-j
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Z-n | source/paper.txt#rem-5.17@L2843-L2856 | the lattice points and their mutual distances
 EDGE: prop:5.2 | source/paper.txt#rem-5.17@L2850-L2862 | the two-point estimate applied for each distinct pair with m determined by abs(z-w)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:eps-j | source/paper.txt#rem-5.17@L2843-L2856 | the ratios eps_{m+1}/eps_{m+2} = m+2 and the bounds eps_{n-3} >= eps_{n-2}, 2 eps_6 < eps_5 decide the range of m
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2040,9 +2055,9 @@ DEPS: rem:5.17
 ROUTES: -
 ROUTE_FOR: -
 EDGE: rem:5.17 | source/paper.txt#eq-5.45@L2857-L2862 | pair geometry and Prop 5.2 applied to each distinct pair
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2073,9 +2088,9 @@ EDGE: def:metricThickPts | source/paper.txt#lem-5.18@L2865-L2866 | T-hat^alpha o
 EDGE: lem:5.18#in-sphere | source/paper.txt#proof-lem-5.18@L2868-L2870 | P subset partial B_s
 EDGE: lem:5.18#thick | source/paper.txt#proof-lem-5.18@L2871-L2889 | P subset T^alpha
 EDGE: lem:5.18#metric-thick | source/paper.txt#proof-lem-5.18@L2890-L2925 | P subset T-hat^alpha
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2103,9 +2118,9 @@ EDGE: def:perfect-pts | source/paper.txt#proof-lem-5.18@L2868-L2870 | characteri
 EDGE: eq:5.1 | source/paper.txt#proof-lem-5.18@L2868-L2870 | G_{z,n}: D_h(0, B_{eps_n}(z)) in [s, s + eps_n^beta]
 EDGE: def:ballBdy | source/paper.txt#proof-lem-5.18@L2868-L2870 | boundary of B_s
 EDGE: asm:setting | source/paper.txt#proof-lem-5.18@L2868-L2870 | D_h induces the Euclidean topology and is a length metric
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2132,9 +2147,9 @@ ROUTE_FOR: -
 EDGE: ext:hmp10-prop2.1 | source/paper.txt#eq-5.47@L2871-L2876 | circle-average modulus of continuity for a zero-boundary GFF
 EDGE: lem:A.1 | source/paper.txt#eq-5.47@L2871-L2876 | transfer from the zero-boundary GFF to the whole-plane GFF via the Markov property decomposition h = zero-boundary GFF on B_3(0) + harmonic function
 EDGE: ext:base-circleavg-version | source/paper.txt#eq-5.47@L2871-L2876 | existence of a continuous circle-average version
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2159,9 +2174,9 @@ DEPS: lem:5.18#circle-avg-modulus
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.18#circle-avg-modulus | source/paper.txt#eq-5.48@L2877-L2881 | (5.47) applied to (w, r) and (z, r)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2182,16 +2197,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:4.14, lem:5.18#circle-avg-transfer, def:perfect-pts, aux:thickpts-version
+DEPS: lem:4.14, lem:5.18#circle-avg-transfer, def:perfect-pts, aux:thickpts-version, def:G-n
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.14 | source/paper.txt#eq-5.49@L2884-L2887 | (4.39): h_r(z) = (alpha + o_r(1)) log r^{-1} on E^n(z)
 EDGE: lem:5.18#circle-avg-transfer | source/paper.txt#eq-5.49@L2884-L2887 | abs(h_r(w) - h_r(z)) = o_r(log r^{-1})
 EDGE: def:perfect-pts | source/paper.txt#eq-5.49@L2879-L2883 | every w in P is approximated by z in Z'_n
 EDGE: aux:thickpts-version | source/paper.txt#eq-5.49@L2887-L2889 | the modification used in (5.47) gives the same thick-point set as any continuous version (S1-05)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:G-n | source/paper.txt#eq-5.49@L2879-L2883 | z in Z'_n means G^n(z) occurs, hence E^n(z), the event of Lemma 4.14
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2217,9 +2233,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.50@L2890-L2900 | D_h induces the Euclidean topology; uniform continuity on compacts
 EDGE: def:perfect-pts | source/paper.txt#eq-5.50@L2900-L2905 | existence of n >= N+1, z in Z'_n with abs(z-w) <= eps_N/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2246,9 +2262,9 @@ ROUTE_FOR: -
 EDGE: lem:4.15 | source/paper.txt#eq-5.51@L2905-L2915 | (4.46) lower bound for the sup over the annulus A_{eps_N,eps_{m+2}}(z) on E^N(z)
 EDGE: lem:5.18#N-choice | source/paper.txt#eq-5.51@L2905-L2915 | B_{eps_{m+2}}(z) subset B_r(w) so sup over the annulus is a lower bound
 EDGE: def:G-n | source/paper.txt#eq-5.51@L2905-L2915 | z in Z'_n: G^n(z) occurs so E^n(z) subset E^N(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2275,9 +2291,9 @@ ROUTE_FOR: -
 EDGE: lem:4.15 | source/paper.txt#eq-5.52@L2916-L2922 | (4.46) upper bound on E^N(z), with condition 6 (AUTO-4)
 EDGE: lem:5.18#N-choice | source/paper.txt#eq-5.52@L2916-L2922 | (5.50) bound on sup over B_{eps_N}(z)
 EDGE: def:supDistBall | source/paper.txt#eq-5.52@L2916-L2925 | S_r(w) as the sup of D_h over u, v in B_r(w)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2304,9 +2320,9 @@ ROUTE_FOR: -
 EDGE: lem:5.18#metric-lower | source/paper.txt#proof-lem-5.18@L2905-L2915 | (5.51)
 EDGE: lem:5.18#metric-upper | source/paper.txt#proof-lem-5.18@L2916-L2925 | (5.52)
 EDGE: def:metricThickPts | source/paper.txt#proof-lem-5.18@L2925-L2925 | definition (1.10) of T-hat^alpha
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2327,7 +2343,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support
+DEPS: asm:setting, def:S-threshold, def:K-choice, def:perfect-pts, def:Gamma-n, prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#dim-conclusion
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#prop-5.19@L2926-L2934 | h, D, B_s of the standing setting
@@ -2345,9 +2361,10 @@ EDGE: prop:5.19#limsup-event | source/paper.txt#proof-prop-5.19@L3063-L3066 | P[
 EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3064-L3070 | Prokhorov weak limit nu, nontrivial
 EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3066-L3071 | Portmanteau: I_Delta(nu) <= liminf < infinity
 EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3074 | supp nu subset P
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:5.19#dim-conclusion | source/paper.txt#proof-prop-5.19@L3072-L3075 | closing sentence: with positive probability dim_H P >= Delta and F_C occurs
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2371,9 +2388,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2399,9 +2416,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:mp10-thm4.27 | source/paper.txt#proof-prop-5.19@L2940-L2942 | energy method for the lower bound dim_H X >= Delta
 EDGE: eq:5.54 | source/paper.txt#proof-prop-5.19@L2935-L2939 | definition of I_Delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2428,9 +2445,9 @@ ROUTE_FOR: -
 EDGE: prop:5.3 | source/paper.txt#eq-5.56@L2956-L2962 | P[G^n(z) cap F_C] >= c P[G^n(z)] for each z
 EDGE: def:nu-n | source/paper.txt#eq-5.56@L2956-L2962 | the measures nu_n
 EDGE: def:Z-n | source/paper.txt#eq-5.56@L2956-L2962 | number of lattice points
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2451,20 +2468,21 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:5.1, eq:5.45, def:nu-n, prop:5.19#exponent-ineq
+DEPS: prop:5.1, eq:5.45, def:nu-n, def:Z-n, prop:5.19#exponent-ineq
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.1 | source/paper.txt#eq-5.57@L2963-L2975 | diagonal terms: 1/P[G^n(z)] <= eps_n^{-alpha^2/2-beta-o_n(1)}
 EDGE: eq:5.45 | source/paper.txt#eq-5.57@L2976-L2995 | off-diagonal terms via the two-point kernel (5.45) (Prop 5.2 for distinct pairs)
 EDGE: def:nu-n | source/paper.txt#eq-5.57@L2963-L2975 | expansion of nu_n(B)^2 as a double sum over lattice cells
 EDGE: prop:5.19#exponent-ineq | source/paper.txt#eq-5.57@L2998-L3003 | the exponents are below 2, so the sum and the double integral are finite
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:Z-n | source/paper.txt#eq-5.57@L2963-L2975 | the sums run over the lattice points z, w in Z_n, counted against the integral over D x D
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Step (second-moment estimate; Riemann-sum to integral comparison). S3-23(i)-(ii): sum over distinct pairs <= eps_{n-3}^4 sum abs(z-w)^{-kappa-o} <~ integral over D x D of abs(u-v)^{-kappa-o} du dv with kappa = alpha^2/2 + xi(Q-alpha) < 2 (o is a deterministic rate, m = m(abs(z-w)) >= 5; finite since kappa + sup over abs(u-v) <= rho of o < 2 for small rho, far pairs bounded by a constant: the '+1'-type constant of the KPZ kernel pattern); diagonal: #Z_n eps_{n-3}^4 P[G^n]^{-1} ~ eps_n^{2-alpha^2/2-beta+o(1)} bounded since alpha^2/2 + beta < 2. This display is not in the inventory list (an unnumbered-in-inventory (5.57)).
+NOTE: Step (second-moment estimate; Riemann-sum to integral comparison). S3-23(i)-(ii): off-diagonal sum <= eps_{n-3}^4 sum abs(z-w)^{-kappa-o} <~ integral of abs(u-v)^{-kappa-o} over D x D with kappa = alpha^2/2 + xi(Q-alpha) < 2, where o is a deterministic rate and m = m(abs(z-w)) >= 5; diagonal: #Z_n eps_{n-3}^4 P[G^n]^{-1} ~ eps_n^{2-alpha^2/2-beta+o(1)} bounded since alpha^2/2 + beta < 2. No separated case (S2-P4, abs(z-w) >= eps_1) occurs: Z_n is inside B_{eps_6}(z_0), so every distinct pair has abs(z-w) <= 2 eps_6 < eps_5, and no far-pair estimate is needed or supplied. This display (5.57) is not in the mechanical inventory.
 
 NODE: prop:5.19#energy-moment
 KIND: step
@@ -2481,7 +2499,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:5.1, eq:5.45, eq:5.54, def:nu-n, prop:5.19#exponent-ineq
+DEPS: prop:5.1, eq:5.45, eq:5.54, def:nu-n, def:Z-n, prop:5.19#exponent-ineq
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.1 | source/paper.txt#eq-5.58@L3004-L3030 | diagonal term: P[G^n(z)]^{-1} lower bound
@@ -2489,9 +2507,10 @@ EDGE: eq:5.45 | source/paper.txt#eq-5.58@L3030-L3041 | off-diagonal terms via th
 EDGE: eq:5.54 | source/paper.txt#eq-5.58@L3004-L3010 | the energy I_Delta(nu_n) integrated against nu_n x nu_n
 EDGE: def:nu-n | source/paper.txt#eq-5.58@L3004-L3010 | nu_n expanded over lattice cells
 EDGE: prop:5.19#exponent-ineq | source/paper.txt#eq-5.58@L3040-L3045 | exponent sums below 2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:Z-n | source/paper.txt#eq-5.58@L3004-L3010 | the energy sum runs over lattice points z, w in Z_n
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2518,9 +2537,9 @@ ROUTE_FOR: -
 EDGE: prop:5.19#first-moment | source/paper.txt#proof-prop-5.19@L3050-L3051 | mean bounded below independently of n
 EDGE: prop:5.19#second-moment | source/paper.txt#proof-prop-5.19@L3050-L3052 | variance bounded above independently of n
 EDGE: ext:standard-paley-zygmund | source/paper.txt#proof-prop-5.19@L3051-L3053 | Paley-Zygmund inequality for the lower bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2547,9 +2566,9 @@ ROUTE_FOR: -
 EDGE: prop:5.19#paley-zygmund | source/paper.txt#eq-5.59@L3058-L3062 | P[C^{-1} <= 1_{F_C} nu_n(B) <= C] >= 1/C
 EDGE: prop:5.19#energy-moment | source/paper.txt#eq-5.59@L3058-L3062 | E[I_Delta(nu_n)] <~ 1, Markov inequality
 EDGE: def:Gamma-n | source/paper.txt#eq-5.59@L3058-L3062 | the event Gamma_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2575,9 +2594,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.19#gamma-n | source/paper.txt#eq-5.59@L3063-L3066 | P[Gamma_n] >= 1/C
 EDGE: def:Gamma-n | source/paper.txt#eq-5.59@L3063-L3066 | Gamma = limsup Gamma_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2598,15 +2617,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:Gamma-n, ext:standard-prokhorov, ext:mww16-prop4.8
+DEPS: def:Gamma-n, ext:standard-prokhorov, ext:mww16-prop4.8, def:nu-n, def:Z-n, eq:5.54
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Gamma-n | source/paper.txt#proof-prop-5.19@L3064-L3066 | on Gamma the nu_n satisfy the bounds along a subsequence
 EDGE: ext:standard-prokhorov | source/paper.txt#proof-prop-5.19@L3064-L3066 | Prokhorov: tightness/weak compactness of measures on a fixed compact set
 EDGE: ext:mww16-prop4.8 | source/paper.txt#proof-prop-5.19@L3046-L3049 | the paper constructs the Frostman measure 'as in the proof of [MWW16, Prop 4.8]'
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:nu-n | source/paper.txt#proof-prop-5.19@L3064-L3070 | nu_n supported on cells inside a fixed compact set, so Prokhorov applies
+EDGE: def:Z-n | source/paper.txt#proof-prop-5.19@L3064-L3070 | the cells lie in a ball of diameter <= 4 eps_4 (indeed inside B_{eps_6}(z_0) plus a cell)
+EDGE: eq:5.54 | source/paper.txt#proof-prop-5.19@L3064-L3070 | total mass nu_n(C)^2 <= diam^Delta I_Delta(nu_n) <= C (S3-17(c)) bounds the mass uniformly
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2633,9 +2655,9 @@ ROUTE_FOR: -
 EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3066-L3068 | the weak limit nu
 EDGE: ext:standard-portmanteau | source/paper.txt#proof-prop-5.19@L3066-L3070 | Portmanteau: integral of a lower semicontinuous function bounded below is lsc under weak convergence
 EDGE: eq:5.54 | source/paper.txt#proof-prop-5.19@L3068-L3071 | I_Delta(nu_{n_k}) <= C on Gamma_{n_k}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2662,9 +2684,9 @@ ROUTE_FOR: -
 EDGE: def:nu-n | source/paper.txt#proof-prop-5.19@L3072-L3074 | support of nu_n is in the union of cells of Z'_n
 EDGE: def:perfect-pts | source/paper.txt#proof-prop-5.19@L3072-L3075 | the 'Equivalently' characterization of P by sequences
 EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3072-L3075 | nu is a weak limit
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2692,9 +2714,9 @@ EDGE: asm:setting | source/paper.txt#prop-5.20@L3076-L3079 | h, D, B_s of the st
 EDGE: prop:5.20#large-s | source/paper.txt#proof-prop-5.20@L3080-L3086 | case s > S via Lemma 5.18 and Prop 5.19 with C = s
 EDGE: prop:5.20#weyl-reduction | source/paper.txt#proof-prop-5.20@L3087-L3094 | reduction of s in (0,S] to the level 2S
 EDGE: prop:5.20#abs-cont | source/paper.txt#proof-prop-5.20@L3095-L3104 | locality plus absolute continuity of law(h) and law(h~) on B_{7/8}(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2722,9 +2744,9 @@ EDGE: prop:5.19 | source/paper.txt#proof-prop-5.20@L3080-L3084 | Prop 5.19 with 
 EDGE: lem:5.18 | source/paper.txt#proof-prop-5.20@L3080-L3084 | P subset partial B_s cap T^alpha cap T-hat^alpha, so dim^0_H of the latter is at least dim_H P
 EDGE: def:F-C | source/paper.txt#proof-prop-5.20@L3084-L3086 | F_s: D_h(partial B_{5/6}, partial B_{7/8}) >= s
 EDGE: asm:setting | source/paper.txt#proof-prop-5.20@L3084-L3086 | D_h length metric: a path from 0 to partial B_{7/8}(0) crosses the annulus A_{5/6,7/8}(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2751,9 +2773,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-5.61@L3087-L3094 | Axiom III Weyl scaling for the added constant
 EDGE: def:metricThickPts | source/paper.txt#eq-5.61@L3090-L3092 | T-hat^alpha unaffected by D -> lambda D
 EDGE: aux:thickpts-version | source/paper.txt#eq-5.61@L3090-L3092 | T^alpha for h~ = h + c: the circle-average version of h + c is H + c, the thick-point set is unchanged
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2774,16 +2796,19 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:A.2, prop:5.20#weyl-reduction, prop:5.20#large-s, asm:setting
+DEPS: lem:A.2, prop:5.20#weyl-reduction, prop:5.20#large-s, asm:setting, def:F-C, def:metricThickPts, aux:thickpts-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.2 | source/paper.txt#proof-prop-5.20@L3095-L3104 | Cameron-Martin with the bump psi: mutual absolute continuity of law(h) and law(h + psi)
 EDGE: prop:5.20#weyl-reduction | source/paper.txt#proof-prop-5.20@L3095-L3104 | the level-2S statement for h~ = h + c
 EDGE: prop:5.20#large-s | source/paper.txt#proof-prop-5.20@L3095-L3104 | the event at level 2S > S
 EDGE: asm:setting | source/paper.txt#proof-prop-5.20@L3095-L3104 | locality (Axiom II) and Weyl scaling (Axiom III) of the internal metric
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:F-C | source/paper.txt#proof-prop-5.20@L3095-L3104 | F_{2S}(h + psi) holds on A_s, which gives the ball containment
+EDGE: def:metricThickPts | source/paper.txt#proof-prop-5.20@L3095-L3104 | T-hat^alpha agrees for h and h + psi on B_{7/8}(0) (invariance under D -> lambda D, locality)
+EDGE: aux:thickpts-version | source/paper.txt#proof-prop-5.20@L3095-L3104 | the circle-average version of h + psi is H + circleAvg psi; T^alpha is version independent
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2809,9 +2834,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.20 | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | the Euclidean lower bound on an event of positive probability
 EDGE: aux:thickpts-version | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Prop 5.20 and Lemma 5.18 are about T^alpha for one continuous modification; the anchors quantify over every continuous version H (AUTO-2), related by version independence
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2837,9 +2862,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.20 | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Prop 5.20 gives positive probability for each Delta below the value
 EDGE: thm:1.2#proof-lower-event | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | measurable form of the event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2852,7 +2877,7 @@ STATEMENT_SOURCE: source/paper.txt#thm1.2-proof-lower@L3109-L3117
 PROOF_SOURCE: source/paper.txt#thm1.2-proof-lower@L3109-L3117
 CONTRACT_ID: D.thm.1.2.proof-lower-alpha-range
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: alpha in (xi - sqrt(4 - 2 xi Q + xi^2), xi + sqrt(4 - 2 xi Q + xi^2)); Q = 2/gamma + gamma/2 >= 2 with Q > 2 for gamma < 2
+SOURCE_HYPOTHESES: alpha in (xi - sqrt(4 - 2 xi Q + xi^2), xi + sqrt(4 - 2 xi Q + xi^2)); Q = 2/gamma + gamma/2 > 2 for gamma in (0,2); xi = gamma/d_gamma in (0,2) (d_gamma > 2)
 SOURCE_QUANTIFIERS: alpha in I
 SOURCE_CONCLUSION: alpha_max = xi + sqrt(4 - 2 xi Q + xi^2) < 2 iff Q > 2 and alpha_min > -2; hence alpha in [-2,2]
 CONSTANT_SCOPE: none (gamma-only arithmetic)
@@ -2860,12 +2885,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: -
+DEPS: ext:dg-dgamma-gt-two
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:dg-dgamma-gt-two | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | alpha_max < 2 iff Q > 2 only when 0 < xi < 2, i.e. d_gamma > gamma/2, supplied by d_gamma > 2
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2894,9 +2920,9 @@ EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.2-proof-lower@L3109-L31
 EDGE: thm:1.2#proof-lower-alpha-range | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | premise alpha in [-2,2]
 EDGE: def:metricThickPts | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | T-hat^alpha is the set whose intersection with the sphere is X
 EDGE: thm:1.2#proof-lower-event | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | the same measurable event, intersected with the a.s. event of Prop 2.5
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2922,9 +2948,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.2-proof-lower@L3105-L3108 | Euclidean case
 EDGE: thm:1.2#proof-lower-quantum | source/paper.txt#thm1.2-proof-lower@L3109-L3117 | quantum case
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2949,9 +2975,9 @@ DEPS: def:ballBdy
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:ballBdy | source/paper.txt#thm1.1-proof-lower@L3118-L3121 | B = the boundary of the D_h-ball B_s
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2978,9 +3004,9 @@ ROUTE_FOR: -
 EDGE: thm:1.2#proof-lower-euclid | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | Thm 1.2 lower bound at alpha = xi
 EDGE: aux:xi-mem-interval | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | alpha = xi lies in the open interval I (r = 4 - 2 xi Q + xi^2 > 0 uses d_gamma > 1)
 EDGE: thm:1.1#proof-lower-monotone | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | partial B_s cap T^xi cap T-hat^xi subset partial B_s
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3007,9 +3033,9 @@ ROUTE_FOR: -
 EDGE: thm:1.2#proof-lower-quantum | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | Thm 1.2 quantum lower bound at alpha = gamma
 EDGE: aux:xi-mem-interval | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | alpha = gamma lies in I iff d_gamma > 1 (S1-10b)
 EDGE: thm:1.1#proof-lower-monotone | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | partial B_s cap T-hat^gamma cap T^gamma subset partial B_s
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3035,9 +3061,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.1#proof-lower-euclid | source/paper.txt#thm1.1-proof-lower@L3118-L3120 | alpha = xi
 EDGE: thm:1.1#proof-lower-quantum | source/paper.txt#thm1.1-proof-lower@L3119-L3121 | alpha = gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3061,9 +3087,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3087,9 +3113,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3113,9 +3139,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3139,9 +3165,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3165,9 +3191,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3191,9 +3217,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3217,13 +3243,74 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Named at L3066 ('By the Portmanteau theorem'); applied with f(z,w) = abs(z-w)^{-Delta} (lsc, bounded below on D x D) and mu_k = nu_{n_k} tensor nu_{n_k} -> nu tensor nu.
+
+NODE: prop:5.19#dim-conclusion
+KIND: step
+TITLE: Frostman closure: on Gamma, nu is a nontrivial finite measure on P of finite Delta-energy, so dim_H P >= Delta and F_C holds
+STATEMENT_SOURCE: source/paper.txt#proof-prop-5.19@L3072-L3075
+PROOF_SOURCE: source/paper.txt#proof-prop-5.19@L3072-L3075
+CONTRACT_ID: D.prop.5.19.dim-conclusion
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: omega in Gamma; nu the weak subsequential limit: nontrivial, finite, I_Delta(nu) < infinity, supp nu subset P
+SOURCE_QUANTIFIERS: omega in Gamma
+SOURCE_CONCLUSION: ofReal Delta <= dim_H P and F_C holds on Gamma; since P[Gamma] >= 1/C > 0 this is the conclusion (5.53) in measurable form
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: prop:5.19#energy-method, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#limsup-event, def:perfect-pts
+ROUTES: -
+ROUTE_FOR: -
+EDGE: prop:5.19#energy-method | source/paper.txt#proof-prop-5.19@L3072-L3075 | Frostman's lemma applied with X = P and the measure nu
+EDGE: prop:5.19#weak-limit | source/paper.txt#proof-prop-5.19@L3072-L3075 | nu is non-trivial and finite
+EDGE: prop:5.19#finite-energy | source/paper.txt#proof-prop-5.19@L3072-L3075 | I_Delta(nu) is finite
+EDGE: prop:5.19#support | source/paper.txt#proof-prop-5.19@L3072-L3075 | nu is supported on P
+EDGE: prop:5.19#limsup-event | source/paper.txt#proof-prop-5.19@L3072-L3075 | Gamma has positive probability and F_C occurs on it
+EDGE: def:perfect-pts | source/paper.txt#proof-prop-5.19@L3072-L3075 | the set P whose dimension is bounded
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-D/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Application step discharging the premises of prop:5.19#energy-method (nontrivial finite measure, finite energy, supported on X). P is the closed cluster-point set of def:perfect-pts, so the printed hypothesis "X closed" also holds.
+
+NODE: lem:5.14#hyp-monotone
+KIND: step
+TITLE: Index monotonicity of the hypothesis event of Lemma 5.14 and 5.15
+STATEMENT_SOURCE: source/paper.txt#eq-5.41@L2810-L2817
+PROOF_SOURCE: source/paper.txt#eq-5.41@L2810-L2817
+CONTRACT_ID: D.lem.5.14.hyp-monotone
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: z in A_{1/4,1/3}(0); n >= m >= 1; 1 <= m' <= m
+SOURCE_QUANTIFIERS: z, m, n, m'
+SOURCE_CONCLUSION: Ebar^{n,m}(z) implies Ebar^{m',m'}(z) (the support clause of (5.24) being immaterial, S3-08(b)), because E^n(z; h+f) is contained in E^{m'}(z; h+f) for m' <= n
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: def:E-bar-nm, def:E-n
+ROUTES: -
+ROUTE_FOR: -
+EDGE: def:E-bar-nm | source/paper.txt#eq-5.41@L2810-L2817 | definition of Ebar^{n,m} by a shift f
+EDGE: def:E-n | source/paper.txt#eq-5.41@L2810-L2817 | E^n(z) is contained in E^{m'}(z) for m' <= n
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-D/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Monotonicity claim used in a reduction (spec section 6). Lemmas 5.14 and 5.15 are stated under Ebar^{m,m}(z) but Lemma 5.16 (m = 1) and Lemma 5.13 (first factor, m = 1) apply them under Ebar^{n,1}(z) and Ebar^{n,m}(z); the source never says so. Unlabeled bridge, no audit finding.
+
 
 ## Coverage
 
@@ -3232,1143 +3319,1143 @@ KIND: heading
 SOURCE: source/paper.txt#heading@L2193-L2193
 DISPOSITION: EXCLUDED
 REASON: section heading (5 Long-range events); content mapped item by item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:heading:L2307
 KIND: heading
 SOURCE: source/paper.txt#heading@L2307-L2307
 DISPOSITION: EXCLUDED
 REASON: section heading (5.1 One-point estimate); content mapped item by item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:heading:L2518
 KIND: heading
 SOURCE: source/paper.txt#heading@L2518-L2518
 DISPOSITION: EXCLUDED
 REASON: section heading (5.2 Two-point estimate); content mapped item by item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:heading:L2827
 KIND: heading
 SOURCE: source/paper.txt#heading@L2827-L2827
 DISPOSITION: EXCLUDED
 REASON: section heading (5.3 Lower bounds for Hausdorff dimension); content mapped item by item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.1
 KIND: display
 SOURCE: source/paper.txt#eq-5.1@L2198-L2198
 DISPOSITION: NODE eq:5.1
 REASON: event G_{z,n} of (5.1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.2
 KIND: display
 SOURCE: source/paper.txt#eq-5.2@L2200-L2200
 DISPOSITION: NODE def:G-n
 REASON: definition of G^n(z) (5.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proposition:5.1
 KIND: proposition
 SOURCE: source/paper.txt#prop-5.1@L2211-L2219
 DISPOSITION: NODE prop:5.1, def:S-threshold, def:K-choice
 REASON: statement, with the threshold S and the choice of K as separate parameter nodes
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.3
 KIND: display
 SOURCE: source/paper.txt#eq-5.3@L2217-L2218
 DISPOSITION: NODE prop:5.1
 REASON: conclusion (5.3) of Prop 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proposition:5.2
 KIND: proposition
 SOURCE: source/paper.txt#prop-5.2@L2222-L2230
 DISPOSITION: NODE prop:5.2
 REASON: statement (m >= 5 by AUTO-8 / S3-13)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.4
 KIND: display
 SOURCE: source/paper.txt#eq-5.4@L2228-L2229
 DISPOSITION: NODE prop:5.2
 REASON: conclusion (5.4) of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proposition:5.3
 KIND: proposition
 SOURCE: source/paper.txt#prop-5.3@L2236-L2242
 DISPOSITION: NODE prop:5.3, prop:5.3#C-monotone
 REASON: statement; C > 0 versus C > 1 bridge
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.5
 KIND: display
 SOURCE: source/paper.txt#eq-5.5@L2241-L2241
 DISPOSITION: NODE prop:5.3
 REASON: conclusion (5.5) of Prop 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:notation:5.4
 KIND: definition
 SOURCE: source/paper.txt#notn-5.4@L2253-L2257
 DISPOSITION: NODE notn:5.4
 REASON: Notation 5.4 (h~ and E(h~))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.6
 KIND: display
 SOURCE: source/paper.txt#eq-5.6@L2310-L2311
 DISPOSITION: NODE def:F-C
 REASON: event F_C (5.6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.5
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.5@L2314-L2319
 DISPOSITION: NODE lem:5.5
 REASON: Lemma 5.5 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.7
 KIND: display
 SOURCE: source/paper.txt#eq-5.7@L2317-L2317
 DISPOSITION: NODE lem:5.5
 REASON: conclusion (5.7) of Lemma 5.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.8
 KIND: display
 SOURCE: source/paper.txt#eq-5.8@L2325-L2327
 DISPOSITION: NODE def:E-lower
 REASON: definition of E_low and the inclusions (5.8)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.6
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.6@L2329-L2335
 DISPOSITION: NODE lem:5.6
 REASON: Lemma 5.6 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2337
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.6@L2337-L2358
 DISPOSITION: NODE lem:5.6#unaffected, lem:5.6#weyl-comparison, lem:5.6#cond4, lem:5.6#cond6, lem:5.6#cond2-5
 REASON: proof of Lemma 5.6: unaffected conditions (S3-04 gap), Weyl comparison, conditions 4, 6, 2 and 5 (AUTO-4 for 6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.9
 KIND: display
 SOURCE: source/paper.txt#eq-5.9@L2348-L2348
 DISPOSITION: NODE lem:5.6#weyl-comparison
 REASON: Weyl comparison (5.9)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.7
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.7@L2360-L2364
 DISPOSITION: NODE lem:5.7
 REASON: Lemma 5.7 statement (with the K-independence remark L2365-L2368)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.10
 KIND: display
 SOURCE: source/paper.txt#eq-5.10@L2363-L2363
 DISPOSITION: NODE lem:5.7
 REASON: conclusion (5.10) of Lemma 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.8
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.8@L2370-L2379
 DISPOSITION: NODE lem:5.8
 REASON: Lemma 5.8 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.11
 KIND: display
 SOURCE: source/paper.txt#eq-5.11@L2373-L2373
 DISPOSITION: NODE lem:5.8
 REASON: definition of theta (5.11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.12
 KIND: display
 SOURCE: source/paper.txt#eq-5.12@L2378-L2378
 DISPOSITION: NODE lem:5.8, lem:5.8#cond4
 REASON: derivative bound (5.12)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2380
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.8@L2380-L2389
 DISPOSITION: NODE lem:5.8#apply-2.5, lem:5.8#cond4
 REASON: proof of Lemma 5.8: Lemma 2.5 application and condition 4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.13
 KIND: display
 SOURCE: source/paper.txt#eq-5.13@L2382-L2382
 DISPOSITION: NODE lem:5.8#apply-2.5
 REASON: (5.13) from Lemma 2.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2391
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.7@L2391-L2429
 DISPOSITION: NODE lem:5.7#theta0-bound, lem:5.7#theta-upper, lem:5.7#measure-lower, lem:5.7#R-choice
 REASON: proof of Lemma 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.14
 KIND: display
 SOURCE: source/paper.txt#eq-5.14@L2394-L2394
 DISPOSITION: NODE lem:5.7#theta0-bound
 REASON: (5.14)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.15
 KIND: display
 SOURCE: source/paper.txt#eq-5.15@L2400-L2400
 DISPOSITION: NODE lem:5.7#theta-upper
 REASON: (5.15)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.16
 KIND: display
 SOURCE: source/paper.txt#eq-5.16@L2407-L2407
 DISPOSITION: NODE lem:5.7#measure-lower
 REASON: (5.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.17
 KIND: display
 SOURCE: source/paper.txt#eq-5.17@L2420-L2420
 DISPOSITION: NODE lem:5.7#R-choice
 REASON: (5.17)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.9@L2435-L2441
 DISPOSITION: NODE lem:5.9
 REASON: Lemma 5.9 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.18
 KIND: display
 SOURCE: source/paper.txt#eq-5.18@L2437-L2437
 DISPOSITION: NODE lem:5.9
 REASON: conclusion (5.18)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.10
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.10@L2442-L2447
 DISPOSITION: NODE lem:5.10
 REASON: Lemma 5.10 statement (S3-07 gap)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.19
 KIND: display
 SOURCE: source/paper.txt#eq-5.19@L2446-L2446
 DISPOSITION: NODE lem:5.10
 REASON: conclusion (5.19)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2453
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.10@L2453-L2462
 DISPOSITION: NODE lem:5.10#one-point, lem:5.10#FC-positive, lem:5.10#markov-ac
 REASON: proof of Lemma 5.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2463
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.9@L2463-L2471
 DISPOSITION: NODE lem:5.9#determined, lem:5.9#conditional
 REASON: proof of Lemma 5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2472
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.5@L2472-L2514
 DISPOSITION: NODE lem:5.5#FC-invariance, lem:5.5#shifted-lower, lem:5.5#rn-density, lem:5.5#transfer
 REASON: proof of Lemma 5.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.20
 KIND: display
 SOURCE: source/paper.txt#eq-5.20@L2477-L2477
 DISPOSITION: NODE lem:5.5#shifted-lower
 REASON: conditional bound (5.20)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.21
 KIND: display
 SOURCE: source/paper.txt#eq-5.21@L2483-L2483
 DISPOSITION: NODE lem:5.5#shifted-lower
 REASON: averaged bound (5.21)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.22
 KIND: display
 SOURCE: source/paper.txt#eq-5.22@L2491-L2491
 DISPOSITION: NODE lem:5.5#rn-density
 REASON: RN derivative (5.22)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2515
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.1@L2515-L2517
 DISPOSITION: NODE prop:5.1
 REASON: proof of Prop 5.1 (immediate from Lemmas 4.9 and 5.5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.11
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.11@L2522-L2530
 DISPOSITION: NODE lem:5.11
 REASON: Lemma 5.11 statement (m >= 5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.23
 KIND: display
 SOURCE: source/paper.txt#eq-5.23@L2527-L2527
 DISPOSITION: NODE lem:5.11
 REASON: conclusion (5.23)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.24
 KIND: display
 SOURCE: source/paper.txt#eq-5.24@L2534-L2537
 DISPOSITION: NODE def:E-bar-nm, def:E-bar-nm#measurable-superset
 REASON: event Ebar^{n,m} (5.24); S3-09 measurability gap
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.12
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.12@L2539-L2546
 DISPOSITION: NODE lem:5.12
 REASON: Lemma 5.12 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.25
 KIND: display
 SOURCE: source/paper.txt#eq-5.25@L2544-L2544
 DISPOSITION: NODE lem:5.12
 REASON: conclusion (5.25)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2547
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.12@L2547-L2556
 DISPOSITION: NODE lem:5.12#inclusion
 REASON: proof of Lemma 5.12 (inclusion plus Lemma 4.10)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.26
 KIND: display
 SOURCE: source/paper.txt#eq-5.26@L2554-L2554
 DISPOSITION: NODE lem:5.12#inclusion
 REASON: inclusion (5.26)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.13
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.13@L2558-L2570
 DISPOSITION: NODE lem:5.13
 REASON: Lemma 5.13 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.27
 KIND: display
 SOURCE: source/paper.txt#eq-5.27@L2568-L2568
 DISPOSITION: NODE lem:5.13, lem:5.13#product
 REASON: conclusion (5.27)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.14
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.14@L2576-L2583
 DISPOSITION: NODE lem:5.14
 REASON: Lemma 5.14 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.28
 KIND: display
 SOURCE: source/paper.txt#eq-5.28@L2581-L2581
 DISPOSITION: NODE lem:5.14
 REASON: conclusion (5.28)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2584
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.14@L2584-L2622
 DISPOSITION: NODE lem:5.14#deriv-bound, lem:5.14#measure-upper, lem:5.14#circle-average
 REASON: proof of Lemma 5.14
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.29
 KIND: display
 SOURCE: source/paper.txt#eq-5.29@L2598-L2598
 DISPOSITION: NODE lem:5.14#deriv-bound
 REASON: (5.29)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.30
 KIND: display
 SOURCE: source/paper.txt#eq-5.30@L2611-L2611
 DISPOSITION: NODE lem:5.14#measure-upper
 REASON: (5.30)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.15
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.15@L2623-L2628
 DISPOSITION: NODE lem:5.15
 REASON: Lemma 5.15 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2629
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.15@L2629-L2682
 DISPOSITION: NODE lem:5.15#circle-path, lem:5.15#concatenation, lem:5.15#delta
 REASON: proof of Lemma 5.15 (S3-14 notes)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.31
 KIND: display
 SOURCE: source/paper.txt#eq-5.31@L2642-L2642
 DISPOSITION: NODE lem:5.15#concatenation
 REASON: (5.31)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:figure:5
 KIND: display
 SOURCE: source/paper.txt#fig-5@L2654-L2654
 DISPOSITION: EXCLUDED
 REASON: Figure 5 illustrates the proof of Lemma 5.15; the argument is in the text and fully modelled by the three step nodes
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2683
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.13@L2683-L2715
 DISPOSITION: NODE lem:5.13#geometry, lem:5.13#remove-Xw, lem:5.13#first-factor, lem:5.13#second-factor, lem:5.13#product
 REASON: proof of Lemma 5.13 (S3-11/12/13 notes)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.32
 KIND: display
 SOURCE: source/paper.txt#eq-5.32@L2694-L2694
 DISPOSITION: NODE lem:5.13#remove-Xw
 REASON: (5.32)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.33
 KIND: display
 SOURCE: source/paper.txt#eq-5.33@L2700-L2700
 DISPOSITION: NODE lem:5.13#first-factor
 REASON: (5.33)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.34
 KIND: display
 SOURCE: source/paper.txt#eq-5.34@L2710-L2710
 DISPOSITION: NODE lem:5.13#second-factor
 REASON: (5.34)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2719
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.11@L2719-L2796
 DISPOSITION: NODE lem:5.11#product-bound, lem:5.11#support-inclusion, lem:5.11#rn-two, lem:5.11#transfer
 REASON: proof of Lemma 5.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.35
 KIND: display
 SOURCE: source/paper.txt#eq-5.35@L2726-L2726
 DISPOSITION: NODE lem:5.11#product-bound
 REASON: (5.35)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.36
 KIND: display
 SOURCE: source/paper.txt#eq-5.36@L2733-L2733
 DISPOSITION: NODE lem:5.11#product-bound
 REASON: (5.36)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.37
 KIND: display
 SOURCE: source/paper.txt#eq-5.37@L2740-L2740
 DISPOSITION: NODE lem:5.11#product-bound
 REASON: (5.37)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.38
 KIND: display
 SOURCE: source/paper.txt#eq-5.38@L2759-L2759
 DISPOSITION: NODE lem:5.11#support-inclusion
 REASON: (5.38)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.39
 KIND: display
 SOURCE: source/paper.txt#eq-5.39@L2770-L2770
 DISPOSITION: NODE lem:5.11#rn-two
 REASON: (5.39)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2797
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.2@L2797-L2799
 DISPOSITION: NODE prop:5.2
 REASON: proof of Prop 5.2 (Lemma 5.11 plus Lemma 5.5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.16
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.16@L2806-L2809
 DISPOSITION: NODE lem:5.16
 REASON: Lemma 5.16 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.40
 KIND: display
 SOURCE: source/paper.txt#eq-5.40@L2807-L2807
 DISPOSITION: NODE lem:5.16
 REASON: conclusion (5.40)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2810
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.16@L2810-L2824
 DISPOSITION: NODE lem:5.16#one-point-upper, lem:5.16#rn-upper
 REASON: proof of Lemma 5.16 (S3-10(b) gap)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.41
 KIND: display
 SOURCE: source/paper.txt#eq-5.41@L2812-L2812
 DISPOSITION: NODE lem:5.16#one-point-upper
 REASON: (5.41)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.42
 KIND: display
 SOURCE: source/paper.txt#eq-5.42@L2817-L2817
 DISPOSITION: NODE lem:5.16#one-point-upper
 REASON: (5.42)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2825
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.3@L2825-L2826
 DISPOSITION: NODE prop:5.3, prop:5.3#C-monotone
 REASON: proof of Prop 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.43
 KIND: display
 SOURCE: source/paper.txt#eq-5.43@L2830-L2832
 DISPOSITION: NODE def:Z-n
 REASON: lattice sets Z_n
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.44
 KIND: display
 SOURCE: source/paper.txt#eq-5.44@L2833-L2836
 DISPOSITION: NODE def:perfect-pts
 REASON: perfect points P
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:remark:5.17
 KIND: claim
 SOURCE: source/paper.txt#rem-5.17@L2843-L2856
 DISPOSITION: NODE rem:5.17
 REASON: pair geometry and (5.45) are used by Prop 5.19 (spec exclusion of remark 5.17 overridden: a proof uses a claim proved only there)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.45
 KIND: display
 SOURCE: source/paper.txt#eq-5.45@L2857-L2857
 DISPOSITION: NODE eq:5.45
 REASON: two-point kernel for distinct lattice pairs
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:lemma:5.18
 KIND: lemma
 SOURCE: source/paper.txt#lem-5.18@L2865-L2866
 DISPOSITION: NODE lem:5.18
 REASON: Lemma 5.18 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.46
 KIND: display
 SOURCE: source/paper.txt#eq-5.46@L2866-L2866
 DISPOSITION: NODE lem:5.18
 REASON: conclusion (5.46)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2868
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.18@L2868-L2925
 DISPOSITION: NODE lem:5.18#in-sphere, lem:5.18#circle-avg-modulus, lem:5.18#circle-avg-transfer, lem:5.18#thick, lem:5.18#N-choice, lem:5.18#metric-lower, lem:5.18#metric-upper, lem:5.18#metric-thick
 REASON: proof of Lemma 5.18, three parts
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:cite:L2871:HMP10
 KIND: citation
 SOURCE: source/paper.txt#cite-hmp10@L2871-L2871
 DISPOSITION: NODE ext:hmp10-prop2.1
 REASON: cited result applied in the proof of Lemma 5.18
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.47
 KIND: display
 SOURCE: source/paper.txt#eq-5.47@L2877-L2877
 DISPOSITION: NODE lem:5.18#circle-avg-modulus
 REASON: (5.47)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.48
 KIND: display
 SOURCE: source/paper.txt#eq-5.48@L2882-L2882
 DISPOSITION: NODE lem:5.18#circle-avg-transfer
 REASON: (5.48), S3-19 (F)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.49
 KIND: display
 SOURCE: source/paper.txt#eq-5.49@L2887-L2887
 DISPOSITION: NODE lem:5.18#thick
 REASON: (5.49)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.50
 KIND: display
 SOURCE: source/paper.txt#eq-5.50@L2894-L2894
 DISPOSITION: NODE lem:5.18#N-choice
 REASON: (5.50)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.51
 KIND: display
 SOURCE: source/paper.txt#eq-5.51@L2908-L2908
 DISPOSITION: NODE lem:5.18#metric-lower
 REASON: (5.51)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.52
 KIND: display
 SOURCE: source/paper.txt#eq-5.52@L2924-L2924
 DISPOSITION: NODE lem:5.18#metric-upper
 REASON: (5.52)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proposition:5.19
 KIND: proposition
 SOURCE: source/paper.txt#prop-5.19@L2926-L2934
 DISPOSITION: NODE prop:5.19
 REASON: Prop 5.19 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.53
 KIND: display
 SOURCE: source/paper.txt#eq-5.53@L2933-L2933
 DISPOSITION: NODE prop:5.19
 REASON: conclusion (5.53)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L2935
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.19@L2935-L3075
 DISPOSITION: NODE prop:5.19#energy-method, prop:5.19#first-moment, prop:5.19#second-moment, prop:5.19#energy-moment, prop:5.19#paley-zygmund, prop:5.19#gamma-n, prop:5.19#limsup-event, prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, prop:5.19#exponent-ineq, def:nu-n, def:Gamma-n
 REASON: proof of Prop 5.19: Frostman measure construction and weak limit
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.54
 KIND: display
 SOURCE: source/paper.txt#eq-5.54@L2938-L2938
 DISPOSITION: NODE eq:5.54
 REASON: Delta-energy (5.54)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:cite:L2940:MP10
 KIND: citation
 SOURCE: source/paper.txt#cite-mp10@L2940-L2942
 DISPOSITION: NODE ext:mp10-thm4.27
 REASON: cited energy method
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:cite:L2944:Bef08
 KIND: citation
 SOURCE: source/paper.txt#cite-bef08@L2944-L2945
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution of the construction ('as is done, e.g., in [Bef08, HMP10, MWW16]'); the construction itself is modelled in prop:5.19 steps, with ext:mww16-prop4.8 the single cited reference used
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.55
 KIND: display
 SOURCE: source/paper.txt#eq-5.55@L2951-L2951
 DISPOSITION: NODE def:nu-n
 REASON: measures nu_n (5.55)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.56
 KIND: display
 SOURCE: source/paper.txt#eq-5.56@L2959-L2959
 DISPOSITION: NODE prop:5.19#first-moment
 REASON: (5.56)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.58
 KIND: display
 SOURCE: source/paper.txt#eq-5.58@L3042-L3042
 DISPOSITION: NODE prop:5.19#energy-moment
 REASON: (5.58) expected energy
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:cite:L3047:MWW16
 KIND: citation
 SOURCE: source/paper.txt#cite-mww16@L3047-L3047
 DISPOSITION: NODE ext:mww16-prop4.8
 REASON: cited proof of the Frostman construction (SOURCE_GAP S3-22)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.59
 KIND: display
 SOURCE: source/paper.txt#eq-5.59@L3062-L3062
 DISPOSITION: NODE def:Gamma-n, prop:5.19#gamma-n
 REASON: events Gamma_n (5.59)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proposition:5.20
 KIND: proposition
 SOURCE: source/paper.txt#prop-5.20@L3076-L3079
 DISPOSITION: NODE prop:5.20
 REASON: Prop 5.20 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.60
 KIND: display
 SOURCE: source/paper.txt#eq-5.60@L3078-L3078
 DISPOSITION: NODE prop:5.20
 REASON: conclusion (5.60)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L3080
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.20@L3080-L3104
 DISPOSITION: NODE prop:5.20#large-s, prop:5.20#weyl-reduction, prop:5.20#abs-cont
 REASON: proof of Prop 5.20 (AUTO-8, S3-24, S3-25)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:eq:5.61
 KIND: display
 SOURCE: source/paper.txt#eq-5.61@L3094-L3094
 DISPOSITION: NODE prop:5.20#weyl-reduction
 REASON: (5.61)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L3105
 KIND: proof-region
 SOURCE: source/paper.txt#thm1.2-proof-lower@L3105-L3117
 DISPOSITION: NODE thm:1.2#proof-lower, thm:1.2#proof-lower-euclid, thm:1.2#proof-lower-quantum, thm:1.2#proof-lower-event, thm:1.2#proof-lower-alpha-range
 REASON: proof of Thm 1.2, lower bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:cite:L3112:GP19b
 KIND: citation
 SOURCE: source/paper.txt#cite-gp19b@L3112-L3113
 DISPOSITION: NODE ext:gp19b-prop2.5
 REASON: cited comparison of dimensions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:proof:L3118
 KIND: proof-region
 SOURCE: source/paper.txt#thm1.1-proof-lower@L3118-L3121
 DISPOSITION: NODE thm:1.1#proof-lower, thm:1.1#proof-lower-euclid, thm:1.1#proof-lower-quantum, thm:1.1#proof-lower-monotone
 REASON: proof of Thm 1.1, lower bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2201:parameter-recall
 KIND: proof-region
 SOURCE: source/paper.txt#S-threshold@L2201-L2210
 DISPOSITION: NODE def:S-threshold
 REASON: recall of A, L, K and of S = S_A (Lemma 4.15); parameter-choice node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2232:frostman-remark
 KIND: proof-region
 SOURCE: source/paper.txt#remark-frostman@L2231-L2234
 DISPOSITION: EXCLUDED
 REASON: exposition: announces the Frostman argument of Section 5.3 and the case s > S
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2244:prop53-motivation
 KIND: proof-region
 SOURCE: source/paper.txt#prop53-motivation@L2244-L2251
 DISPOSITION: EXCLUDED
 REASON: exposition: purpose of Prop 5.3 and the reason for B_{7/8}(0); the argument is Prop 5.20
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2258:proof-outline
 KIND: proof-region
 SOURCE: source/paper.txt#sec5-outline@L2258-L2306
 DISPOSITION: EXCLUDED
 REASON: outline of Sections 5.1 and 5.2 (spec section 7: outline text); each claim is proved and modelled in the nodes of the lemmas (5.5-5.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2365:K-independence
 KIND: proof-region
 SOURCE: source/paper.txt#K-independence@L2365-L2368
 DISPOSITION: NODE lem:5.7
 REASON: remark that R does not depend on K (truncation on E_low); recorded in the statement of lem:5.7 and in def:K-choice
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2430:K-choice
 KIND: proof-region
 SOURCE: source/paper.txt#K-choice@L2430-L2434
 DISPOSITION: NODE def:K-choice
 REASON: choice of K after R
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2837:perfect-point-char
 KIND: claim
 SOURCE: source/paper.txt#eq-5.44@L2837-L2841
 DISPOSITION: NODE def:perfect-pts
 REASON: sequence characterization of P
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2871:thick-part
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.18@L2871-L2889
 DISPOSITION: NODE lem:5.18#circle-avg-modulus, lem:5.18#circle-avg-transfer, lem:5.18#thick
 REASON: second part of Lemma 5.18: P subset T^alpha
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2890:metric-thick-part
 KIND: proof-region
 SOURCE: source/paper.txt#proof-lem-5.18@L2890-L2925
 DISPOSITION: NODE lem:5.18#N-choice, lem:5.18#metric-lower, lem:5.18#metric-upper, lem:5.18#metric-thick
 REASON: third part of Lemma 5.18: P subset T-hat^alpha
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2996:eq-5.57
 KIND: display
 SOURCE: source/paper.txt#eq-5.57@L2962-L3003
 DISPOSITION: NODE prop:5.19#second-moment, prop:5.19#exponent-ineq
 REASON: second moment (5.57) (not in the mechanical inventory) and the exponent inequality L3000-L3003
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3046:frostman-glue
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.19@L3046-L3049
 DISPOSITION: NODE prop:5.19#weak-limit, ext:mww16-prop4.8
 REASON: 'the usual argument' reference to [MWW16, Prop 4.8] (SOURCE_GAP S3-22)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3050:paley-zygmund
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.19@L3050-L3057
 DISPOSITION: NODE prop:5.19#paley-zygmund, ext:standard-paley-zygmund
 REASON: Chebyshev and Paley-Zygmund
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3063:gamma-limsup
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.19@L3063-L3066
 DISPOSITION: NODE prop:5.19#limsup-event
 REASON: Gamma_n infinitely often has positive probability, F_C on Gamma
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3064:prokhorov-limit
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.19@L3064-L3075
 DISPOSITION: NODE prop:5.19#weak-limit, prop:5.19#finite-energy, prop:5.19#support, ext:standard-prokhorov, ext:standard-portmanteau
 REASON: weak limit, finite energy and support in P
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3084:ball-containment
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.20@L3084-L3086
 DISPOSITION: NODE prop:5.20#large-s
 REASON: F_s implies B_s subset B_{7/8}(0)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L3095:abs-cont-paragraph
 KIND: proof-region
 SOURCE: source/paper.txt#proof-prop-5.20@L3095-L3104
 DISPOSITION: NODE prop:5.20#abs-cont
 REASON: locality and absolute continuity paragraph (S3-25 gap)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ITEM: inv:L2686:geometry-claim
 KIND: claim
 SOURCE: source/paper.txt#proof-lem-5.13@L2686-L2690
 DISPOSITION: NODE lem:5.13#geometry
 REASON: disjointness claim of Lemma 5.13 (S3-13 F)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 
 ## Report
 
