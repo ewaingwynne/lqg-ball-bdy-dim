@@ -47,7 +47,7 @@ theorem thm_2_9_full {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → C
         ENNReal.ofReal (max 0 (⨆ α : Icc (-2 : ℝ) 2,
           ((2 - (α : ℝ) ^ 2 / 2 - q α) / (xiGamma γ * (Q γ - α)) - 1))) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_2_9_full hγ0 hγ2 hD P hh F hFm q hq h1 h2 hs
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

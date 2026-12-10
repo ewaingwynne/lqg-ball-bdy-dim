@@ -3,7 +3,7 @@
 Phase: M4 (proofs), 2026-12-09. Statement surface approved (R5–R7) and frozen: tag `surface-v1`. Dependency graph
 `DEPGRAPH.md` (428 nodes, 498 coverage items, all REVIEWED; all linter gates pass): tag `depgraph-v1`.
 
-DRAFT_ANCHORS: 16 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
+DRAFT_ANCHORS: 13 (all theorem anchors under `LQGBallBdyDim/Frozen/Anchors/`)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
 SEALED_THIS_TURN: 3
@@ -37,7 +37,7 @@ SEALED_THIS_TURN: 3
 | `thm_1_2_quantum_metric_ae_le` | theorem | PROVED | paper.txt:L327-L340 | AU-3 ACCEPT |
 | `thm_1_2_quantum_metric_lower` | theorem | DRAFT_SORRY | paper.txt:L327-L340 | – |
 | `thm_1_5` | theorem | PROVED | paper.txt:L423-L426 | AU-1 ACCEPT |
-| `thm_2_9_alpha` | theorem | DRAFT_SORRY | paper.txt:L1027-L1070 | – |
-| `thm_2_9_full` | theorem | DRAFT_SORRY | paper.txt:L1027-L1070 | – |
-| `thm_2_9_hyp_satisfiable` | theorem | DRAFT_SORRY | paper.txt:L1027-L1050 | – |
+| `thm_2_9_alpha` | theorem | SEALED | paper.txt:L1027-L1070 | AU-4 pending |
+| `thm_2_9_full` | theorem | SEALED | paper.txt:L1027-L1070 | AU-4 pending |
+| `thm_2_9_hyp_satisfiable` | theorem | SEALED | paper.txt:L1027-L1050 | AU-4 pending |
 | `xi_gamma_mem_interval` | theorem | PROVED | paper.txt:L346-L352 | AU-1 ACCEPT |

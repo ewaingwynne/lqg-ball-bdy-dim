@@ -46,7 +46,7 @@ theorem thm_2_9_alpha {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → 
       LQGMetricKPZ.dimQ (D (h ω)) (genBdySet (D (h ω)) s F (h ω) ∩ metricThickPts γ (D (h ω)) α) ≤
         ENNReal.ofReal (max 0 ((2 - α ^ 2 / 2 - q α) / (xiGamma γ * (Q γ - α)) - 1)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGBallBdyDim.Internal.thm_2_9_alpha hγ0 hγ2 hD P hh F hFm q hq h1 h2 hs α
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
