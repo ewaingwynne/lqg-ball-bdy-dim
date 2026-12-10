@@ -56,9 +56,10 @@ theorem exists_scale_of_pair {d : ℝ} {n : ℕ} (hd0 : 0 < d) (hlow : epsJ (n -
   · have := Nat.find_min hex (show j₀ - 1 < j₀ by omega)
     exact (not_le.1 this).le
 
-theorem htwo_of_prop52 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
-    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
-    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
+theorem htwo_of_prop52_pkg {γ α β A₀ L₀ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) (hA₀ : 0 < A₀) (hL₀ : 1 ≤ L₀)
+    (hpkg : ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → A₀ ≤ p.K → Prop48Lower p L₀) :
+    ∃ S : ℝ, 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
       ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → kZero A₀ γ R ≤ p.K →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
         IsNormalizedWPGFF h P → ∀ (ε : ℕ → ℝ), ε 0 = 1 / 3 →
@@ -71,8 +72,8 @@ theorem htwo_of_prop52 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : Di
               ENNReal.ofReal (dist z w ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α)) - ρ (dist z w))) *
                 (P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z) *
                   P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w)) := by
-  obtain ⟨A₀, L₀, S, hA₀, hL₀, hS1, H⟩ := prop_5_2 hγ0 hγ2 hD hα hβ
-  refine ⟨A₀, L₀, S, hA₀, hL₀, hS1, fun s hs => ?_⟩
+  obtain ⟨S, hS1, H⟩ := prop_5_2_of_pkg hγ0 hγ2 hD hα hβ hA₀ hL₀ hpkg
+  refine ⟨S, hS1, fun s hs => ?_⟩
   obtain ⟨R, hR, H2⟩ := H s hs
   refine ⟨R, hR, fun p hpγ hpD hpα hpA hK Ω _ P _ h hh ε hε0 hεs z₀ hz₀ => ?_⟩
   have hε : ε = epsJ := by
@@ -126,5 +127,25 @@ theorem htwo_of_prop52 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : Di
         rwa [show -(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ) = -(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ) from rfl] at this
     _ = dist z w ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α)) - rhoOf Cf (dist z w)) := by
         congr 1; ring
+
+
+theorem htwo_of_prop52 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
+    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
+      ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → kZero A₀ γ R ≤ p.K →
+      ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
+        IsNormalizedWPGFF h P → ∀ (ε : ℕ → ℝ), ε 0 = 1 / 3 →
+        (∀ j, ε (j + 1) = 1 / (100 * (((j + 19).factorial : ℕ) : ℝ))) → ∀ z₀ : ℂ,
+        (∀ z : ℂ, dist z z₀ ≤ ε 6 → z ∈ (annulus 0 (1 / 4) (1 / 3) : Set ℂ)) →
+        ∃ ρ : ℝ → ℝ, Tendsto ρ (𝓝[>] 0) (𝓝 0) ∧ (∃ B, ∀ t, |ρ t| ≤ B) ∧
+          ∀ᶠ n in atTop, ∀ z ∈ frostmanLattice ε z₀ n, ∀ w ∈ frostmanLattice ε z₀ n, z ≠ w →
+            P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z ∩
+                h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w) ≤
+              ENNReal.ofReal (dist z w ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α)) - ρ (dist z w))) *
+                (P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z) *
+                  P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w)) := by
+  obtain ⟨A₀, L₀, hA₀, hL₀, H⟩ := section4_package hγ0 hγ2 hD hα
+  obtain ⟨S, hS1, hS⟩ := htwo_of_prop52_pkg hγ0 hγ2 hD hα hβ hA₀ hL₀ (fun p a b c d e => (H p a b c d e).1)
+  exact ⟨A₀, L₀, S, hA₀, hL₀, hS1, hS⟩
 
 end LQGBallBdyDim

@@ -46,9 +46,10 @@ theorem rpow_ident (q ξχ s' t : ℝ) (m : ℕ) :
   congr 1
   ring
 
-theorem prop_5_2 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
-    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
-    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
+theorem prop_5_2_of_pkg {γ α β A₀ L₀ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) (hA₀ : 0 < A₀) (hL₀ : 1 ≤ L₀)
+    (H : ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → A₀ ≤ p.K → Prop48Lower p L₀) :
+    ∃ S : ℝ, 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
       ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → kZero A₀ γ R ≤ p.K →
       ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
         IsNormalizedWPGFF h P → ∀ ζ : ℝ, 0 < ζ → ∃ C : ℝ, 0 < C ∧
@@ -59,16 +60,15 @@ theorem prop_5_2 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC �
           ENNReal.ofReal (C * epsJ m ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ))) *
             (P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z) *
               P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w)) := by
-  obtain ⟨A₀, L₀, hA₀, hL₀, H⟩ := section4_package hγ0 hγ2 hD hα
   obtain ⟨S, hS1, hS⟩ := lemma_5_5_of_prop48 (α := α) (A := A₀) (β := β) hγ0 hγ2 hA₀ hα hβ
-  refine ⟨A₀, L₀, S, hA₀, hL₀, hS1, fun s hs => ?_⟩
+  refine ⟨S, hS1, fun s hs => ?_⟩
   obtain ⟨R, hR, hR5⟩ := hS 0 s hs
   refine ⟨R, hR, fun p hpγ hpD hpα hpA hK Ω _ P _ h hh ζ hζ => ?_⟩
   have hD' : IsStrongLQGMetric p.γ p.D := by rw [hpγ, hpD]; exact hD
   have hKA : A₀ ≤ p.K := le_trans (by have := kZero_ge_one A₀ γ R; linarith) hK
   have hK0 : 0 ≤ p.K := le_trans hA₀.le hKA
-  have hP : Prop48Lower p L₀ := (H p hpγ hpD hpα hpA hKA).1
-  have hPK : Prop48Lower p.withK L₀ := (H p.withK hpγ hpD hpα hpA (by show A₀ ≤ p.A; rw [hpA])).1
+  have hP : Prop48Lower p L₀ := H p hpγ hpD hpα hpA hKA
+  have hPK : Prop48Lower p.withK L₀ := H p.withK hpγ hpD hpα hpA (by show A₀ ≤ p.A; rw [hpA])
   have hL0 : 0 < L₀ := lt_of_lt_of_le one_pos hL₀
   have hM := meas410 hD' hh (P.map h) L₀
   have hMK : Meas410 p.withK (P.map h) (Trace.c7can p.A L₀) P h := meas410 (p := p.withK) hD' hh (P.map h) L₀
@@ -172,5 +172,23 @@ theorem prop_5_2 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC �
           xiGamma γ * χ (m + 2) * Lscale (m + 2) - ζ / 2 * Lscale m)) *
         epsJ m ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ)) := by ring
     _ ≤ C * epsJ m ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ)) := mul_le_mul_of_nonneg_right hb hpos.le
+
+
+theorem prop_5_2 {γ α β : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {Dm : DistC → ContMetric}
+    (hD : IsStrongLQGMetric γ Dm) (hα : α < Q γ) (hβ : 0 ≤ β) :
+    ∃ A₀ L₀ S : ℝ, 0 < A₀ ∧ 1 ≤ L₀ ∧ 1 < S ∧ ∀ s : ℝ, S < s → ∃ R : ℝ, 0 < R ∧
+      ∀ p : EvPar, p.γ = γ → p.D = Dm → p.α = α → p.A = A₀ → kZero A₀ γ R ≤ p.K →
+      ∀ {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P] (h : Ω → DistC),
+        IsNormalizedWPGFF h P → ∀ ζ : ℝ, 0 < ζ → ∃ C : ℝ, 0 < C ∧
+        ∀ (z w : ℂ) (m n : ℕ), 5 ≤ m → m + 2 ≤ n → z ∈ (annulus 0 (1 / 4) (1 / 3) : Set ℂ) →
+          w ∈ (annulus 0 (1 / 4) (1 / 3) : Set ℂ) → epsJ (m + 1) ≤ ‖z - w‖ → ‖z - w‖ ≤ epsJ m →
+        P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z ∩
+            h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w) ≤
+          ENNReal.ofReal (C * epsJ m ^ (-(α ^ 2 / 2 + xiGamma γ * (Q γ - α) + ζ))) *
+            (P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n z) *
+              P (h ⁻¹' calGn p (P.map h) (Trace.c7can p.A L₀) s β n w)) := by
+  obtain ⟨A₀, L₀, hA₀, hL₀, H⟩ := section4_package hγ0 hγ2 hD hα
+  obtain ⟨S, hS1, hS⟩ := prop_5_2_of_pkg hγ0 hγ2 hD hα hβ hA₀ hL₀ (fun p a b c d e => (H p a b c d e).1)
+  exact ⟨A₀, L₀, S, hA₀, hL₀, hS1, hS⟩
 
 end LQGBallBdyDim
